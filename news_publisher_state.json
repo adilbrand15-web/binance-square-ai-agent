@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/01/a-stolen-iphone-usd14-000-in-losses-and-london-s-crypto-theft-problem",
-      "title": "A stolen iPhone, $14,000 in losses and London's crypto theft problem",
-      "source": "CoinDesk",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nA stolen iPhone, $14,000 in losses and London's crypto theft problem\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/01/a-stolen-iphone-usd14-000-in-losses-and-london-s-crypto-theft-problem\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-10-31T19:29:16.225812+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/binance-hack-90-percent-replenished",
       "title": "Binance says 90% of stolen assets replenished, targets Sunday withdrawals",
       "source": "Cointelegraph",
@@ -2447,6 +2438,42 @@
       "post_text": "📰 Crypto News Update\n\nTrump-linked crypto token WLFI plunges 50% to record lows\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-11-28T13:53:01.195621+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "source": "CoinDesk",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-28T21:32:27.505238+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599",
+      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nCZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599\n\n#CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-28T21:32:27.505253+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602",
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "source": "The Block",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nWLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-28T21:32:27.505257+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nLatvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-28T21:32:27.505259+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -3916,10 +3943,19 @@
       "post_id": "393145475060679",
       "post_link": "https://app.binance.com/uni-qr/cpos/393145475060679?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/01/a-stolen-iphone-usd14-000-in-losses-and-london-s-crypto-theft-problem": {
+      "title": "A stolen iPhone, $14,000 in losses and London's crypto theft problem",
+      "source": "CoinDesk",
+      "importance_score": 9,
+      "published_at": "2026-11-28T21:32:28.355201+00:00",
+      "post_id": "393258386386229",
+      "post_link": "https://app.binance.com/uni-qr/cpos/393258386386229?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-11-28T13:53:02.124071+00:00",
+  "last_run_at": "2026-11-28T21:32:28.360469+00:00",
   "last_run_published_count": 1
 }
