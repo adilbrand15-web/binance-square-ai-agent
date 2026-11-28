@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T13:52:44.030363+00:00",
+  "updated_at": "2026-11-28T21:32:05.824103+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -10181,6 +10181,41 @@
       "status": "draft_created",
       "score": 6,
       "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop": {
+      "processed_at": "2026-11-28T21:32:05.823806+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it": {
+      "processed_at": "2026-11-28T21:32:05.824035+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-11-28-cz-says-netflixs-the-altruists-is-basically-defamation-says-he-is-talking-to-lawyers-447599": {
+      "processed_at": "2026-11-28T21:32:05.824063+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "CZ says Netflix’s ‘The Altruists’ is ‘basically defamation,’ says he is talking to lawyers",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/defi/2026-11-28-wlfi-plunges-to-record-low-as-trump-backed-project-props-up-loan-on-protocol-co-founded-by-its-cto-447602": {
+      "processed_at": "2026-11-28T21:32:05.824086+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "WLFI plunges to record low as Trump-backed project props up loan on protocol co-founded by its CTO",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization": {
+      "processed_at": "2026-11-28T21:32:05.824101+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "source": "CoinDesk"
     }
   }
