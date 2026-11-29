@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T21:32:05.824103+00:00",
+  "updated_at": "2026-11-29T02:48:35.433700+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -10217,6 +10217,13 @@
       "score": 6,
       "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
       "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-11-28-russian-venture-capitalist-revealed-as-multibillion-dollar-stakeholder-in-tether-ft-447607": {
+      "processed_at": "2026-11-29T02:48:35.433689+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Russian venture capitalist revealed as multibillion-dollar stakeholder in Tether: FT",
+      "source": "The Block"
     }
   }
 }
