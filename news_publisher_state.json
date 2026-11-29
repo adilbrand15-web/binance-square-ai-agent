@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/fbi-blames-north-korea-for-record-63b-binance-hack",
-      "title": "FBI blames North Korea for record $6.3B Binance hack",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nFBI blames North Korea for record $6.3B Binance hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/fbi-blames-north-korea-for-record-63b-binance-hack\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-01T08:42:09.477273+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/01/binance-opens-crypto-withdrawals-in-phases-starting-with-bitcoin-following-usd6-3-billion-hack",
       "title": "Binance opens crypto withdrawals in phases starting with bitcoin following $6.3 billion hack",
       "source": "CoinDesk",
@@ -2465,6 +2456,24 @@
       "post_text": "📰 Crypto News Update\n\nPots Money IBS exploit drains $5.71M in USDT on BNB Chain\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-11-29T11:30:27.506127+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists",
+      "title": "Binance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBinance founder CZ blasts ‘outrageously false’ Netflix FTX show ‘The Altruists’\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/29/former-binance-boss-cz-blasts-outrageously-false-netflix-ftx-show-the-altruists\n\n#Binance #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-29T19:31:38.196011+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
+      "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nTop cryptographers form review group as rumors swirl over AI breakthroughs in encryption\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-29T19:31:38.196024+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -3961,10 +3970,19 @@
       "post_id": "393464333262107",
       "post_link": "https://app.binance.com/uni-qr/cpos/393464333262107?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/fbi-blames-north-korea-for-record-63b-binance-hack": {
+      "title": "FBI blames North Korea for record $6.3B Binance hack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-11-29T19:31:39.198740+00:00",
+      "post_id": "393582588180089",
+      "post_link": "https://app.binance.com/uni-qr/cpos/393582588180089?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-11-29T11:30:28.339866+00:00",
+  "last_run_at": "2026-11-29T19:31:39.205778+00:00",
   "last_run_published_count": 1
 }
