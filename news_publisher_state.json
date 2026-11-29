@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/binance-hack-90-percent-replenished",
-      "title": "Binance says 90% of stolen assets replenished, targets Sunday withdrawals",
-      "source": "Cointelegraph",
-      "importance_score": 7,
-      "post_text": "📰 Crypto News Update\n\nBinance says 90% of stolen assets replenished, targets Sunday withdrawals\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/binance-hack-90-percent-replenished\n\n#Binance #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-10-31T19:29:16.225816+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/policy/2026/10/31/fbi-confirms-north-korea-s-role-in-usd6-billion-binance-hack-asks-defi-community-to-block-btc-eth-sol-addresses",
       "title": "FBI confirms North Korea's role in $6 billion Binance hack, asks DeFi community to block BTC, ETH, SOL addresses",
       "source": "CoinDesk",
@@ -3952,10 +3943,19 @@
       "post_id": "393258386386229",
       "post_link": "https://app.binance.com/uni-qr/cpos/393258386386229?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/binance-hack-90-percent-replenished": {
+      "title": "Binance says 90% of stolen assets replenished, targets Sunday withdrawals",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "published_at": "2026-11-29T02:49:04.101503+00:00",
+      "post_id": "393336193011434",
+      "post_link": "https://app.binance.com/uni-qr/cpos/393336193011434?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-11-28T21:32:28.360469+00:00",
+  "last_run_at": "2026-11-29T02:49:04.106248+00:00",
   "last_run_published_count": 1
 }
