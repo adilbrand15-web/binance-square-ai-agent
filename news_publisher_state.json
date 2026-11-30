@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack",
-      "title": "Binance says phase one of withdrawals opens after $6.3B hack",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance says phase one of withdrawals opens after $6.3B hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-01T15:45:06.455820+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/defi/2026-11-01-north-korean-hackers-launder-242-million-of-binance-loot-via-tron-as-fbi-presses-thorchain-analyst-432257",
       "title": "North Korean hackers launder $242 million of Binance loot via Tron as FBI presses THORChain: analyst",
       "source": "The Block",
@@ -2474,6 +2465,33 @@
       "post_text": "📰 Crypto News Update\n\nAnthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-11-30T01:48:00.158399+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
+      "title": "Bitcoin ETFs near $6B in outflows before November’s final session",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs near $6B in outflows before November’s final session\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-30T11:04:06.646315+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password",
+      "title": "Buda says hacker accessed 190K customers’ data by guessing a password",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nBuda says hacker accessed 190K customers’ data by guessing a password\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-30T11:04:06.646333+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "title": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nRipple's lending system wins enough votes to bring interest payments to XRP Ledger\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger\n\n#XRP #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-11-30T11:04:06.646337+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -3988,10 +4006,19 @@
       "post_id": "393675083343528",
       "post_link": "https://app.binance.com/uni-qr/cpos/393675083343528?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack": {
+      "title": "Binance says phase one of withdrawals opens after $6.3B hack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-11-30T11:04:07.547091+00:00",
+      "post_id": "393811752614122",
+      "post_link": "https://app.binance.com/uni-qr/cpos/393811752614122?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-11-30T01:48:01.026486+00:00",
+  "last_run_at": "2026-11-30T11:04:07.551834+00:00",
   "last_run_published_count": 1
 }
