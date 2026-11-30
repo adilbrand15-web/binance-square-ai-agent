@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-29T19:31:20.357054+00:00",
+  "updated_at": "2026-11-30T01:47:32.496832+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -10252,6 +10252,41 @@
       "score": 6,
       "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
       "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says": {
+      "processed_at": "2026-11-30T01:47:32.496602+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto": {
+      "processed_at": "2026-11-30T01:47:32.496678+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Prediction market court moves will take some time: State of Crypto",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/deals/2026-11-29-cz-backed-yzi-labs-sent-more-capital-to-robotics-startups-than-crypto-firms-over-the-last-two-years-447626": {
+      "processed_at": "2026-11-30T01:47:32.496720+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "CZ-backed YZi Labs sent more capital to robotics startups than crypto firms over the last two years",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-11-29-leading-cryptography-researchers-launch-group-for-disclosing-cryptographic-breaks-447622": {
+      "processed_at": "2026-11-30T01:47:32.496755+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Leading cryptography researchers launch group for disclosing cryptographic breaks",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/anthropic-lattice-breakthrough-report-but-many-rumors-wrong-hodlers-digest": {
+      "processed_at": "2026-11-30T01:47:32.496830+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Anthropic lattice breakthrough report, K-shaped crypto recovery: Hodler’s Digest",
+      "source": "Cointelegraph"
     }
   }
 }
