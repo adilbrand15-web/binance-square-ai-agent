@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T00:14:18.232336+00:00",
+  "updated_at": "2026-12-01T16:27:00.795010+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -10532,6 +10532,181 @@
       "score": 7,
       "title": "Anthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe",
       "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement": {
+      "processed_at": "2026-12-01T16:27:00.793411+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-12-01-uphold-acquires-dlt-finance-tokenized-securities-europe-448261": {
+      "processed_at": "2026-12-01T16:27:00.793488+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Uphold acquires Germany’s DLT Finance to expand tokenized securities in Europe",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/01/ripple-s-dollar-stablecoin-overtakes-trump-linked-equivalent-builds-a-usd280-million-lead": {
+      "processed_at": "2026-12-01T16:27:00.793542+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Ripple’s dollar stablecoin overtakes Trump-linked equivalent, builds a $280 million lead",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/web3/2026-12-01-moonpays-dflow-api-tokenized-stock-trading-solana-448231": {
+      "processed_at": "2026-12-01T16:27:00.793588+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "MoonPay’s DFlow launches API to expand tokenized stock trading on Solana",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-01-eric-trump-backed-american-bitcoin-shares-rise-following-hut-8-deal-worth-up-to-460-million-448230": {
+      "processed_at": "2026-12-01T16:27:00.793631+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Eric Trump-backed American Bitcoin shares rise following Hut 8 deal worth up to $460 million",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/policy/2026/12/01/las-vegas-fraudster-gets-12-years-in-prison-for-usd24-million-fake-ai-crypto-mining-scheme": {
+      "processed_at": "2026-12-01T16:27:00.793670+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Las Vegas fraudster gets 12 years in prison for $24 million fake AI crypto mining scheme",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/web3/2026-12-01-fireblocks-quantum-safe-bitcoin-transactions-cheap-as-coffee-446110": {
+      "processed_at": "2026-12-01T16:27:00.793708+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Fireblocks makes quantum-safe bitcoin transactions cheap as coffee in new open-source research",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/what-if-ai-breaks-bitcoins-sha-256-satoshi-had-a-plan": {
+      "processed_at": "2026-12-01T16:27:00.793747+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "What if AI breaks Bitcoin’s SHA-256? Satoshi had a plan",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-01-a-complete-nothingburger-anthropic-releases-lattice-cryptography-research-says-findings-pose-no-practical-threat-today-448218": {
+      "processed_at": "2026-12-01T16:27:00.794038+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "‘A complete nothingburger’: Anthropic releases lattice cryptography research, says findings pose no practical threat today",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream": {
+      "processed_at": "2026-12-01T16:27:00.794185+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/policy/2026/12/01/russia-blocks-crypto-purchases-by-investors-from-unfriendly-countries-for-six-months": {
+      "processed_at": "2026-12-01T16:27:00.794255+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Russia blocks crypto purchases by investors from 'unfriendly' countries for six months",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022": {
+      "processed_at": "2026-12-01T16:27:00.794307+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-01-las-vegas-businessman-sentenced-12-years-crypto-fraud-448207": {
+      "processed_at": "2026-12-01T16:27:00.794486+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Las Vegas businessman sentenced to 12 years over $24 million AI-crypto fraud",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales": {
+      "processed_at": "2026-12-01T16:27:00.794559+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-01-netmarble-kakao-stablecoin-448201": {
+      "processed_at": "2026-12-01T16:27:00.794602+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "South Korean gaming giant Netmarble teams up with Kakao to build stablecoin payment ecosystem for games",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/tech/2026/12/01/bitcoin-reclaims-usd60-000-zcash-jumps-10-as-anthropic-s-encryption-scare-proves-theoretical": {
+      "processed_at": "2026-12-01T16:27:00.794644+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin reclaims $61,000, Zcash jumps 10% as Anthropic's encryption scare proves theoretical",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/tech/2026/12/01/zcash-holders-favor-faster-20-second-blocks-as-foundry-seeks-mining-fixes-first": {
+      "processed_at": "2026-12-01T16:27:00.794682+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Zcash holders favor faster 20-second blocks as Foundry seeks mining fixes first",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/crypto-exchanges-hold-139b-in-bitcoin-outside-of-cold-storage": {
+      "processed_at": "2026-12-01T16:27:00.794753+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Crypto exchanges hold $13.9B in Bitcoin outside of cold storage: CryptoQuant",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc": {
+      "processed_at": "2026-12-01T16:27:00.794831+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Trump Media borrows $450 million against its bitcoin to pay off debt used to buy BTC",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors": {
+      "processed_at": "2026-12-01T16:27:00.794871+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Anthropic tests 14-day ‘speed limit’ on AI models building successors",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack": {
+      "processed_at": "2026-12-01T16:27:00.794944+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Judge backs six-week deadline to return crypto from Binance hack",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day": {
+      "processed_at": "2026-12-01T16:27:00.794964+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider": {
+      "processed_at": "2026-12-01T16:27:00.794978+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts": {
+      "processed_at": "2026-12-01T16:27:00.794996+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow": {
+      "processed_at": "2026-12-01T16:27:00.795008+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "source": "Cointelegraph"
     }
   }
 }
