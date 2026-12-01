@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/business/2026-11-01-binance-sees-3-64-billion-in-net-outflows-after-reopening-withdrawals-following-record-hack-432259",
-      "title": "Binance sees $3.64 billion in net outflows after reopening withdrawals following record hack",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance sees $3.64 billion in net outflows after reopening withdrawals following record hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-11-01-binance-sees-3-64-billion-in-net-outflows-after-reopening-withdrawals-following-record-hack-432259\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-01T20:10:32.389571+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/magazine/36b-flees-binance-on-reopen-thorchain-co-founder-opposes-coin-freeze-hodlers-digest",
       "title": "$3.6B flees Binance on reopen, THORChain co-founder opposes coin freeze: Hodler’s Digest",
       "source": "Cointelegraph",
@@ -2528,6 +2519,51 @@
       "post_text": "📰 Crypto News Update\n\nAnthropic's Claude discovers major cryptography breakthrough, but researchers say Bitcoin and Ethereum are safe\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/tech/2026/11/30/anthropic-s-claude-discovers-major-cryptography-breakthrough-but-researchers-say-bitcoin-and-ethereum-are-safe\n\n#Bitcoin #Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-01T00:14:37.391265+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack",
+      "title": "Judge backs six-week deadline to return crypto from Binance hack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nJudge backs six-week deadline to return crypto from Binance hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-01T16:27:22.162039+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+      "title": "Bitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin bounces to $61,000 after worst month since 2022; ETF outflows hit ninth straight day\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-01T16:27:22.162056+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider",
+      "title": "WisdomTree wins UK regulatory approval to operate as a registered crypto provider",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nWisdomTree wins UK regulatory approval to operate as a registered crypto provider\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/policy/2026/12/01/wisdomtree-wins-uk-regulatory-approval-to-operate-as-a-registered-crypto-provider\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-01T16:27:22.162061+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts",
+      "title": "French bank’s $133M hack tops November crypto-linked thefts: PeckShield",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nFrench bank’s $133M hack tops November crypto-linked thefts: PeckShield\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-01T16:27:22.162064+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow",
+      "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs post worst month on record with $6.2B in outflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-01T16:27:22.162067+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4060,10 +4096,19 @@
       "post_id": "394006029972139",
       "post_link": "https://app.binance.com/uni-qr/cpos/394006029972139?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/business/2026-11-01-binance-sees-3-64-billion-in-net-outflows-after-reopening-withdrawals-following-record-hack-432259": {
+      "title": "Binance sees $3.64 billion in net outflows after reopening withdrawals following record hack",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-01T16:27:23.131369+00:00",
+      "post_id": "394245091387678",
+      "post_link": "https://app.binance.com/uni-qr/cpos/394245091387678?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-01T00:14:38.525440+00:00",
+  "last_run_at": "2026-12-01T16:27:23.137981+00:00",
   "last_run_published_count": 1
 }
