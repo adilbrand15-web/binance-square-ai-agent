@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T16:27:00.795010+00:00",
+  "updated_at": "2026-12-02T14:02:47.603962+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -10707,6 +10707,202 @@
       "score": 10,
       "title": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016": {
+      "processed_at": "2026-12-02T14:02:47.601740+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/bitcoin-just-touched-the-price-level-to-go-long-again-kaizens-brian-jung": {
+      "processed_at": "2026-12-02T14:02:47.601832+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin just touched the price level to go long again: Kaizen’s Brian Jung",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/french-crypto-adoption-amf-study-2026": {
+      "processed_at": "2026-12-02T14:02:47.601929+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "At least a fifth of French adults have dabbled in crypto, AMF finds",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/daybook-us/2026/12/02/bitcoin-hobbled-as-u-s-10-year-yield-tops-5-nasdaq-nvidia-stabilize": {
+      "processed_at": "2026-12-02T14:02:47.601965+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin hobbled as U.S. 10-year yield tops 5%, Nasdaq, Nvidia stabilize",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/dutch-police-sentenced-six-months-stealing-crypto": {
+      "processed_at": "2026-12-02T14:02:47.602015+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Dutch cop jailed for stealing crypto using police records",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/business/2026/12/02/russia-s-top-stock-exchange-logs-only-50-crypto-trades-on-day-one": {
+      "processed_at": "2026-12-02T14:02:47.602060+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Russia's top stock exchange logs only 50 crypto trades on first day",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant": {
+      "processed_at": "2026-12-02T14:02:47.602154+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-02-fdic-chair-says-insurance-fund-should-not-cover-uninsured-stablecoin-issuing-bank-failures-449003": {
+      "processed_at": "2026-12-02T14:02:47.602200+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny": {
+      "processed_at": "2026-12-02T14:02:47.602250+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95": {
+      "processed_at": "2026-12-02T14:02:47.602347+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-02-amc-ceo-adam-aron-targets-robinhood-new-sec-letter-448992": {
+      "processed_at": "2026-12-02T14:02:47.602397+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "‘I am not going away’: AMC CEO Adam Aron targets Robinhood with new SEC letter regarding tokenized stocks",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/02/world-s-second-largest-perp-dex-opens-registrations-for-its-var-token-airdrop": {
+      "processed_at": "2026-12-02T14:02:47.602482+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "World’s second-largest Perp DEX opens registrations for its VAR token airdrop",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986": {
+      "processed_at": "2026-12-02T14:02:47.602533+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "US OCC will examine World Liberty Financial’s USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/new-york-judge-bars-kalshi-from-offering-sports-contracts-to-under-21s": {
+      "processed_at": "2026-12-02T14:02:47.602798+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "New York judge bars Kalshi from offering sports contracts to under-21s",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-funding/2026-12-01-tether-ceo-paolo-ardoino-20-billion-investment-portfolio-whats-next-447630": {
+      "processed_at": "2026-12-02T14:02:47.603032+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Paolo Ardoino on Tether’s $20 billion-plus investment portfolio and what’s next",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date": {
+      "processed_at": "2026-12-02T14:02:47.603119+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/binance-admits-delay-firing-executive-suspicious-transfers": {
+      "processed_at": "2026-12-02T14:02:47.603235+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Binance admits delay in firing executive over suspicious transfers",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/cftcs-new-commissioner-picks-mean-crypto-regulation": {
+      "processed_at": "2026-12-02T14:02:47.603338+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "New CFTC picks, old hurdles: Can bipartisan leadership deliver for crypto?",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/cypherpunk-zcash-mining-tennessee-8m-data-center-deal": {
+      "processed_at": "2026-12-02T14:02:47.603435+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Cypherpunk brings Zcash mining home with $8M data center deal",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/nvidia-ceo-faces-closed-door-congressional-panel-china-security-concerns": {
+      "processed_at": "2026-12-02T14:02:47.603525+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Nvidia CEO faces closed-door congressional panel over China security concerns",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-01-52-week-lows-last-bidder-standing-448193": {
+      "processed_at": "2026-12-02T14:02:47.603631+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "52 Week Lows; Last Bidder Standing",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool": {
+      "processed_at": "2026-12-02T14:02:47.603677+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/markets/2026-12-01-world-liberty-financial-clears-dolomite-loan-debt-wlfi-token-rebounds-448257": {
+      "processed_at": "2026-12-02T14:02:47.603721+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "World Liberty Financial clears remaining Dolomite loan debt as WLFI token rebounds 33%",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet": {
+      "processed_at": "2026-12-02T14:02:47.603880+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/markets/2026/12/02/binance-serves-north-korean-hackers-a-court-order-via-23-444-tiny-bitcoin-payments": {
+      "processed_at": "2026-12-02T14:02:47.603909+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Binance serves North Korean hackers a court order via 23,444 tiny bitcoin payments",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-02-bitcoin-etfs-record-6-2-billion-outflows-november-fidelity-hyperliquid-fund-trust-more-crypto-news-448336": {
+      "processed_at": "2026-12-02T14:02:47.603929+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin ETFs bleed record $6.2 billion in November, Fidelity confirms Hyperliquid Fund trust, and more",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/02/bitcoin-whipsaws-around-usd60-000-as-nvidia-scrutiny-stalls-the-ai-rebound": {
+      "processed_at": "2026-12-02T14:02:47.603947+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin whipsaws around $60,000 as Nvidia scrutiny stalls the AI rebound",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-01-binance-dusts-thousands-bitcoin-addresses-court-orders-tied-6-4-billion-hack-448314": {
+      "processed_at": "2026-12-02T14:02:47.603960+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
+      "source": "The Block"
     }
   }
 }
