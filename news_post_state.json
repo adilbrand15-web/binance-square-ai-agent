@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-02T14:02:47.603962+00:00",
+  "updated_at": "2026-12-03T16:45:47.292897+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -10903,6 +10903,286 @@
       "score": 10,
       "title": "Binance dusts thousands of bitcoin addresses with court orders tied to $6.4 billion hack",
       "source": "The Block"
+    },
+    "https://www.coindesk.com/coindesk-indices/2026/12/03/crypto-for-advisors-crypto-markets-priced-anthropic-before-wall-street-did": {
+      "processed_at": "2026-12-03T16:45:47.290595+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Crypto for Advisors: Crypto markets priced Anthropic before Wall Street did",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-03-tokenized-gold-keeps-adding-ounces-price-falls-448304": {
+      "processed_at": "2026-12-03T16:45:47.290669+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Tokenized Gold Keeps Adding Ounces as the Price Falls",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-03-william-blair-initiates-figure-technology-figr-outperform-35-target-449670": {
+      "processed_at": "2026-12-03T16:45:47.290713+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Figure stock trades at 40% discount to fintech peers, William Blair says in Outperform initiation",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-03-strategy-coinbase-shares-plunge-bitcoin-hits-realized-price-first-time-since-2023-449656": {
+      "processed_at": "2026-12-03T16:45:47.290826+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Strategy, Coinbase shares plunge as bitcoin hits realized price for first time since 2023",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/03/saylor-s-strategy-is-feeling-the-heat-but-its-real-test-comes-in-september-2027": {
+      "processed_at": "2026-12-03T16:45:47.290870+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Saylor's Strategy has the cash to survive bitcoin's plunge, but the real test comes in September 2027",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-12-03-wintermute-joins-alpaca-network-to-mint-and-redeem-tokenized-us-equities-24-7-449634": {
+      "processed_at": "2026-12-03T16:45:47.290906+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Wintermute joins Alpaca network to mint and redeem tokenized US equities 24/7",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/business/2026/12/03/sequoia-backs-new-crypto-trading-platform-twilight": {
+      "processed_at": "2026-12-03T16:45:47.290939+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Sequoia backs new crypto trading tech platform Twilight",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning": {
+      "processed_at": "2026-12-03T16:45:47.291008+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/business/2026/12/03/polygon-brings-payments-to-rival-base-even-though-its-pol-token-gets-no-fees": {
+      "processed_at": "2026-12-03T16:45:47.291041+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Polygon brings payments to rival Base, even though its POL token gets no fees",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/tech/2026/12/03/zcash-developers-line-up-quantum-resistant-upgrades-as-nsa-urges-faster-shift": {
+      "processed_at": "2026-12-03T16:45:47.291168+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Zcash moves closer to quantum-safe transactions with new upgrade targeted in weeks",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk": {
+      "processed_at": "2026-12-03T16:45:47.291205+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns": {
+      "processed_at": "2026-12-03T16:45:47.291276+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/business/2026/12/03/south-korea-delays-crypto-income-tax-for-fourth-time": {
+      "processed_at": "2026-12-03T16:45:47.291309+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "South Korea delays crypto income tax for fourth time",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-03-upbit-co-founder-to-resign-449619": {
+      "processed_at": "2026-12-03T16:45:47.291349+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Upbit co-founder to resign over ‘excessive’ regulations blocking innovation in South Korea: report",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-03-elon-musk-says-bitcoin-is-safe-for-now-as-cryptography-concerns-spread-449614": {
+      "processed_at": "2026-12-03T16:45:47.291388+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Elon Musk says Bitcoin is safe ‘for now’ as cryptography concerns spread",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/03/u-s-government-urges-faster-move-to-quantum-resistant-encryption-bitcoin-crashes-to-usd52-000": {
+      "processed_at": "2026-12-03T16:45:47.291461+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "U.S. government urges faster move to quantum-resistant encryption, bitcoin crashes to $52,000",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/markets/2026/12/03/live-updates-bitcoin-nosedives-below-usd53-000-as-quantum-fears-grip-crypto": {
+      "processed_at": "2026-12-03T16:45:47.291509+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Live updates: Bitcoin sharply lower on AI/quantum fears, as experts debate what is and what isn't fud",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/defi/2026-12-03-bitcoin-og-miners-wake-up-from-17-year-dormancy-ai-quantum-449608": {
+      "processed_at": "2026-12-03T16:45:47.291558+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin OG addresses wake up from decade-plus dormancy as analysts link activity to AI-quantum concerns",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography": {
+      "processed_at": "2026-12-03T16:45:47.291605+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/03/four-satoshi-era-wallets-move-50-btc-each-after-nearly-17-years": {
+      "processed_at": "2026-12-03T16:45:47.291659+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Four wallets dormant for 17 years move 50 BTC each after NSA quantum alert",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605": {
+      "processed_at": "2026-12-03T16:45:47.291813+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Trump Media borrowed $450 million from Coinbase and Blockchain.com to pay off $883.5 million in debt: filing",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work": {
+      "processed_at": "2026-12-03T16:45:47.291853+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/ex-white-house-crypto-adviser-leaves-door-open-to-partial-clarity-revival": {
+      "processed_at": "2026-12-03T16:45:47.291892+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Ex-White House crypto adviser leaves door open to partial CLARITY revival",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/03/bitcoin-falls-under-usd58-000-as-50-basis-point-fed-hike-talk-resurfaces": {
+      "processed_at": "2026-12-03T16:45:47.291928+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin falls under $57,000 on quantum fears, renewed 50bps Fed hike talk",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-03-cryptoquant-50000-bitcoin-occ-world-liberty-usd1-more-crypto-news-449566": {
+      "processed_at": "2026-12-03T16:45:47.291964+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "CryptoQuant warns of $50,000 bitcoin, OCC plans to examine World Liberty’s USD1, and more",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-02-our-focus-now-with-regulators-ripples-alderoty-says-crypto-recalibrates-washington-strategy-449554": {
+      "processed_at": "2026-12-03T16:45:47.292170+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "‘Our focus right now is with the regulators,’ Ripple’s Alderoty says as crypto recalibrates its Washington strategy",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-02-california-ag-sues-kalshi-accusing-prediction-market-putting-casino-inside-consumers-pockets-449540": {
+      "processed_at": "2026-12-03T16:45:47.292251+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "California AG sues Kalshi, accusing the prediction market of putting ‘a casino inside consumers’ pockets’",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534": {
+      "processed_at": "2026-12-03T16:45:47.292326+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "NSA urges faster post-quantum shift as crypto weighs Anthropic’s lattice research",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet": {
+      "processed_at": "2026-12-03T16:45:47.292367+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Metaplanet expands into US as Bitcoin treasury firms face growing pressure",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/business/2026/12/02/crypto-prime-broker-falconx-weighs-capital-raise-ahead-of-potential-u-s-listing": {
+      "processed_at": "2026-12-03T16:45:47.292401+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Crypto prime broker FalconX weighs capital raise ahead of potential U.S. listing",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/policy/2026/12/02/california-calls-out-kalshi-as-illegal-gambling-operation-in-latest-state-lawsuit": {
+      "processed_at": "2026-12-03T16:45:47.292471+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "California calls out Kalshi as illegal gambling operation in latest state lawsuit",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/markets/2026-12-02-cryptoquant-bitcoin-price-could-fall-50000-if-demand-stays-weak-449531": {
+      "processed_at": "2026-12-03T16:45:47.292515+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "CryptoQuant says bitcoin price could fall toward $50,000 if demand stays weak",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029": {
+      "processed_at": "2026-12-03T16:45:47.292557+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "South Korean parliament passes bill delaying crypto tax until 2029",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-02-b2c2-wins-bitlicense-for-new-york-otc-crypto-trading-449011": {
+      "processed_at": "2026-12-03T16:45:47.292623+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "B2C2 wins BitLicense for New York OTC crypto trading",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-drops-below-60k-nvidia-chip-controversy-weighs-stocks": {
+      "processed_at": "2026-12-03T16:45:47.292688+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin drops further below $60K as Nvidia chip controversy weighs on stocks",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-03-bitcoin-plunges-15-amid-renewed-cryptography-warnings-as-liquidations-top-2-billion-449627": {
+      "processed_at": "2026-12-03T16:45:47.292836+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin plunges 15% amid renewed cryptography warnings as liquidations top $2 billion",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-price-drops-56-us-fuels-crypto-quantum-security-nerves": {
+      "processed_at": "2026-12-03T16:45:47.292853+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin breaks below $56K after NSA urges quantum security upgrade",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/tech/2026/12/03/u-s-says-ai-discoveries-affect-cryptography-in-use-is-bitcoin-s-math-at-risk": {
+      "processed_at": "2026-12-03T16:45:47.292871+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "The U.S. just issued a quantum security warning that could put bitcoin’s math to the test",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/frozen-usd1-binance-hack-returned-exchange": {
+      "processed_at": "2026-12-03T16:45:47.292883+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Frozen USD1 from Binance hack returned to exchange",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open": {
+      "processed_at": "2026-12-03T16:45:47.292895+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "source": "CoinDesk"
     }
   }
 }
