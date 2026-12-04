@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-03T16:45:47.292897+00:00",
+  "updated_at": "2026-12-04T09:06:02.287049+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11183,6 +11183,167 @@
       "score": 10,
       "title": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
       "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales": {
+      "processed_at": "2026-12-04T09:06:02.285316+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130": {
+      "processed_at": "2026-12-04T09:06:02.285394+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock": {
+      "processed_at": "2026-12-04T09:06:02.285481+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold": {
+      "processed_at": "2026-12-04T09:06:02.285534+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "source": "CoinDesk"
+    },
+    "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning": {
+      "processed_at": "2026-12-04T09:06:02.285603+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode": {
+      "processed_at": "2026-12-04T09:06:02.285779+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid ‘cryptographic war mode’",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs": {
+      "processed_at": "2026-12-04T09:06:02.285882+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Trump signs law making data centers pay their own grid costs",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/metaplanet-expands-to-us-and-plunges-15-nvidias-chinese-chips-asia-express": {
+      "processed_at": "2026-12-04T09:06:02.285938+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Metaplanet expands to US and plunges 15%, Nvidia’s Chinese chips: Asia Express",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/strk-jumps-starknet-quantum-resistant-l1-nikita-bier": {
+      "processed_at": "2026-12-04T09:06:02.286085+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "STRK jumps over 40% as Starknet unveils quantum-resistant L1 plans, adds Nikita Bier",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/03/bitcoin-core-developers-promise-quantum-fix-proposals-by-end-january-2027": {
+      "processed_at": "2026-12-04T09:06:02.286126+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin Core developers promise quantum fix proposals by end of January 2027",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-03-cftc-targets-influencer-marketing-gambling-like-trading-proposed-prediction-market-rules-449724": {
+      "processed_at": "2026-12-04T09:06:02.286317+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "CFTC targets influencer marketing, gambling-like trading in proposed prediction market rules",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/crypto-stocks-plunge-cybersecurity-shares-rally-ai-security-fears": {
+      "processed_at": "2026-12-04T09:06:02.286366+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Crypto stocks plunge as cybersecurity shares rally on AI security fears",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12": {
+      "processed_at": "2026-12-04T09:06:02.286414+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Trump Media reveals Bitcoin loan terms as sell-off pressures collateral",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-03-cz-saylor-crypto-leaders-push-back-post-quantum-fears-bitcoin-449700": {
+      "processed_at": "2026-12-04T09:06:02.286517+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "‘No need to panic’: CZ, Saylor and crypto leaders push back against post-quantum fears as bitcoin tumbles",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-03-sec-chair-atkins-signals-broader-tokenized-securities-rulemaking-in-coming-months-449709": {
+      "processed_at": "2026-12-04T09:06:02.286579+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "SEC Chair Atkins signals broader tokenized securities rulemaking in coming months",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/who-gets-paid-when-stablecoins-reach-jamaica": {
+      "processed_at": "2026-12-04T09:06:02.286637+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Who gets paid when stablecoins reach Jamaica?",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk": {
+      "processed_at": "2026-12-04T09:06:02.286702+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin slid on a cryptography warning that never said which systems were at risk",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels": {
+      "processed_at": "2026-12-04T09:06:02.286773+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin bounces 8% from $50.7K low as analyst lays out key support levels",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target": {
+      "processed_at": "2026-12-04T09:06:02.286909+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades": {
+      "processed_at": "2026-12-04T09:06:02.286952+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739": {
+      "processed_at": "2026-12-04T09:06:02.286983+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720": {
+      "processed_at": "2026-12-04T09:06:02.287016+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707": {
+      "processed_at": "2026-12-04T09:06:02.287045+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+      "source": "The Block"
     }
   }
 }
