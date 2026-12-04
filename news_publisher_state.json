@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/thorchain-halts-swaps-after-block-reorg-bug-slowing-binance-hackers",
-      "title": "THORChain halts swaps after block reorg bug, slowing Binance hackers",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nTHORChain halts swaps after block reorg bug, slowing Binance hackers\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/thorchain-halts-swaps-after-block-reorg-bug-slowing-binance-hackers\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-02T04:28:40.448992+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/binance-net-outflows-surge-to-58b-as-withdrawals-resume-after-record-hack",
       "title": "Binance net outflows surge to $5.8B as withdrawals resume after record hack",
       "source": "Cointelegraph",
@@ -2636,6 +2627,51 @@
       "post_text": "📰 Crypto News Update\n\nBinance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-03T16:46:10.621907+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target",
+      "title": "Japan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nJapan's Metaplanet may sell $400 million bitcoin, abandons 100,000 BTC target\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/12/04/japan-s-metaplanet-may-sell-usd400-million-bitcoin-abandons-100-000-btc-target\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-04T09:06:20.575714+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+      "title": "Coinbase declares ‘Code Red’ as quantum fears could reshape crypto investing",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCoinbase declares ‘Code Red’ as quantum fears could reshape crypto investing\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-04T09:06:20.575727+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739",
+      "title": "JPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nJPMorgan says bitcoin short covering has begun after ‘extreme’ bearish positioning\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-03-jpmorgan-bitcoin-short-covering-after-extreme-bearish-positioning-449739\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-04T09:06:20.575731+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720",
+      "title": "Mark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nMark Cuban says ‘BTC and most of crypto have lost their way,’ calls smart contracts a bust\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-03-mark-cuban-says-bitcoin-crypto-lost-their-way-449720\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-04T09:06:20.575733+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+      "title": "Solana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nSolana, Ethereum and other major blockchains advance post-quantum roadmaps amid fresh cryptography scares\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707\n\n#Ethereum #Solana #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-04T09:06:20.575734+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4195,10 +4231,19 @@
       "post_id": "394957502678212",
       "post_link": "https://app.binance.com/uni-qr/cpos/394957502678212?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/thorchain-halts-swaps-after-block-reorg-bug-slowing-binance-hackers": {
+      "title": "THORChain halts swaps after block reorg bug, slowing Binance hackers",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-04T09:06:21.605414+00:00",
+      "post_id": "395198388170904",
+      "post_link": "https://app.binance.com/uni-qr/cpos/395198388170904?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-03T16:46:11.677473+00:00",
+  "last_run_at": "2026-12-04T09:06:21.609578+00:00",
   "last_run_published_count": 1
 }
