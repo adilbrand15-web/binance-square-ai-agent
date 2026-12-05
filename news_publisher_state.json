@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/tech/2026/11/02/no-proof-of-ai-in-north-korean-hackers-move-of-stolen-binance-funds-through-thousands-of-wallets",
-      "title": "No proof of AI in North Korean hackers move of stolen Binance funds",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nNo proof of AI in North Korean hackers move of stolen Binance funds\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/tech/2026/11/02/no-proof-of-ai-in-north-korean-hackers-move-of-stolen-binance-funds-through-thousands-of-wallets\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-02T12:48:15.413917+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/okx-leads-crypto-exchanges-445m-inflows",
       "title": "OKX draws $445M in net inflows as Binance outflows exceed $7B",
       "source": "Cointelegraph",
@@ -2744,6 +2735,15 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-05T01:12:07.495523+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says",
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "source": "CoinDesk",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nMargin calls are going out across the industry as bitcoin nosedives, Maple Finance says\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-05T09:32:06.752138+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4330,10 +4330,19 @@
       "post_id": "395435738656766",
       "post_link": "https://app.binance.com/uni-qr/cpos/395435738656766?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/tech/2026/11/02/no-proof-of-ai-in-north-korean-hackers-move-of-stolen-binance-funds-through-thousands-of-wallets": {
+      "title": "No proof of AI in North Korean hackers move of stolen Binance funds",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-05T09:32:07.719870+00:00",
+      "post_id": "395558615465398",
+      "post_link": "https://app.binance.com/uni-qr/cpos/395558615465398?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-05T01:12:08.510674+00:00",
+  "last_run_at": "2026-12-05T09:32:07.724111+00:00",
   "last_run_published_count": 1
 }
