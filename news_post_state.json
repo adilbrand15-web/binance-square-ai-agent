@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-04T18:14:36.527649+00:00",
+  "updated_at": "2026-12-05T01:11:50.782686+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11511,6 +11511,104 @@
       "status": "draft_created",
       "score": 9,
       "title": "Ripple CEO says firm ‘moving faster’ to make XRP ‘quantum-safe’ as crypto scrambles to upgrade security",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan": {
+      "processed_at": "2026-12-05T01:11:50.782035+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/why-metaplanet-might-sell-bitcoin-to-buy-back-its-stock": {
+      "processed_at": "2026-12-05T01:11:50.782141+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Why Metaplanet might sell Bitcoin to buy back its stock",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-04-strategy-mstr-stock-lowest-since-2024-bitcoin-unrealized-losses-450739": {
+      "processed_at": "2026-12-05T01:11:50.782184+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Strategy’s MSTR stock continues fall as unrealized bitcoin losses near $23 billion",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/fincen-delays-mexc-transfer-ban-30-days-exchange-seeks-resolution": {
+      "processed_at": "2026-12-05T01:11:50.782224+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "FinCEN delays MEXC transfer ban by 30 days as exchange seeks resolution",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/binance-warns-chrome-flaw-could-expose-android-users-saved-passwords": {
+      "processed_at": "2026-12-05T01:11:50.782296+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Binance warns Chrome flaw could expose Android users’ saved passwords",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/interview/memecoins-had-to-walk-so-tokenized-rwas-could-run-solana-exec": {
+      "processed_at": "2026-12-05T01:11:50.782333+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "‘Memecoins had to walk’ so tokenized RWAs could run: Solana exec",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-04-democrats-push-to-block-world-liberty-financial-bank-charter-after-crypto-turmoil-450714": {
+      "processed_at": "2026-12-05T01:11:50.782368+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Democrats push to block World Liberty Financial bank charter after crypto turmoil",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/token-terminal-acquire-artemis-crypto-data-business": {
+      "processed_at": "2026-12-05T01:11:50.782469+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Token Terminal to acquire Artemis’ crypto data business",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663": {
+      "processed_at": "2026-12-05T01:11:50.782572+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-04-wall-street-giant-fidelity-files-for-near-and-hyperliquid-etfs-450740": {
+      "processed_at": "2026-12-05T01:11:50.782637+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Wall Street giant Fidelity files for NEAR and Hyperliquid ETFs",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses": {
+      "processed_at": "2026-12-05T01:11:50.782651+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin exchange inflows reach highest level since FTX collapse",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/04/custody-firm-anchorage-says-it-was-never-trump-media-s-bitcoin-custodian-despite-sec-filings": {
+      "processed_at": "2026-12-05T01:11:50.782664+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Custody firm Anchorage says it was never Trump Media's bitcoin custodian, despite SEC filings",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-12-04-twenty-one-capital-leapfrogs-metaplanet-second-largest-bitcoin-treasury-btc-sinks-48000-450750": {
+      "processed_at": "2026-12-05T01:11:50.782673+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Twenty One Capital leapfrogs Metaplanet as second-largest bitcoin treasury as BTC sinks to $48,000",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-04-bitcoin-falls-under-49000-first-time-february-2024-liquidations-near-1-billion-450679": {
+      "processed_at": "2026-12-05T01:11:50.782685+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
       "source": "The Block"
     }
   }
