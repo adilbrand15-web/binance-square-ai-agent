@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T01:11:50.782686+00:00",
+  "updated_at": "2026-12-05T09:31:51.490342+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11610,6 +11610,48 @@
       "score": 9,
       "title": "Bitcoin falls under $49,000 for the first time since February 2024 as liquidations top $1 billion",
       "source": "The Block"
+    },
+    "https://www.coindesk.com/business/2026/12/05/lottura-unveils-blockchain-based-transparent-global-lottery-powered-by-crypto": {
+      "processed_at": "2026-12-05T09:31:51.489952+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Lottura unveils blockchain-based transparent global lottery powered by crypto",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report": {
+      "processed_at": "2026-12-05T09:31:51.490028+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-04-stanchart-bitcoin-price-targets-metaplanet-btc-more-crypto-news-450718": {
+      "processed_at": "2026-12-05T09:31:51.490086+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "StanChart slashes bitcoin price targets, Metaplanet could sell $320 million of its BTC, and more",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed": {
+      "processed_at": "2026-12-05T09:31:51.490144+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin falls below $42,000, leaving leveraged traders and bitcoin-backed borrowers exposed",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-12-04-trump-media-25-million-margin-call-blockchain-com-bitcoin-loan-450761": {
+      "processed_at": "2026-12-05T09:31:51.490200+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin’s drop forces Trump Media to send $25M to cover Blockchain.com margin call: Reuters",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says": {
+      "processed_at": "2026-12-05T09:31:51.490339+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Margin calls are going out across the industry as bitcoin nosedives, Maple Finance says",
+      "source": "CoinDesk"
     }
   }
 }
