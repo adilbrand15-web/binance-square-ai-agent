@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/okx-leads-crypto-exchanges-445m-inflows",
-      "title": "OKX draws $445M in net inflows as Binance outflows exceed $7B",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nOKX draws $445M in net inflows as Binance outflows exceed $7B\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/okx-leads-crypto-exchanges-445m-inflows\n\n#Binance #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-02T12:48:15.413921+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/02/why-crypto-exchange-hacks-can-be-harder-to-contain-versus-global-banks",
       "title": "Why stealing billions from a crypto exchange can be harder to stop than a bank theft",
       "source": "CoinDesk",
@@ -2744,6 +2735,42 @@
       "post_text": "📰 Crypto News Update\n\nMargin calls are going out across the industry as bitcoin nosedives, Maple Finance says\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/12/04/margin-calls-are-going-out-across-the-industry-as-bitcoin-nosedives-maple-finance-says\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-05T09:32:06.752138+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud",
+      "title": "Bronx man charged with $6M crypto theft in Coinbase impersonation fraud",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBronx man charged with $6M crypto theft in Coinbase impersonation fraud\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bronx-man-charged-with-6m-crypto-theft-in-coinbase-impersonation-fraud\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-05T18:37:17.457182+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security",
+      "title": "Binance announces post-quantum upgrade for blockchain security",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nBinance announces post-quantum upgrade for blockchain security\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/binance-announces-post-quantum-upgrade-for-blockchain-security\n\n#Binance #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-05T18:37:17.457193+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
+      "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nIran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-05T18:37:17.457209+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns",
+      "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nFinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/12/05/fincen-delays-u-s-transfer-ban-on-crypto-exchange-mexc-over-money-laundering-concerns\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-05T18:37:17.457211+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4339,10 +4366,19 @@
       "post_id": "395558615465398",
       "post_link": "https://app.binance.com/uni-qr/cpos/395558615465398?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/okx-leads-crypto-exchanges-445m-inflows": {
+      "title": "OKX draws $445M in net inflows as Binance outflows exceed $7B",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-05T18:37:18.437426+00:00",
+      "post_id": "395692598502940",
+      "post_link": "https://app.binance.com/uni-qr/cpos/395692598502940?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-05T09:32:07.724111+00:00",
+  "last_run_at": "2026-12-05T18:37:18.443636+00:00",
   "last_run_published_count": 1
 }
