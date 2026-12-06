@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T17:39:15.872012+00:00",
+  "updated_at": "2026-12-06T23:55:45.952411+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11750,6 +11750,41 @@
       "score": 6,
       "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
       "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest": {
+      "processed_at": "2026-12-06T23:55:45.952056+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Crypto fights back! Did AI find a secret NSA backdoor? Hodler’s Digest",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823": {
+      "processed_at": "2026-12-06T23:55:45.952190+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816": {
+      "processed_at": "2026-12-06T23:55:45.952251+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Vitalik Buterin says cryptography behind Ethereum’s validators is ‘no longer comfortably safe’",
+      "source": "The Block"
+    },
+    "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto": {
+      "processed_at": "2026-12-06T23:55:45.952307+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824": {
+      "processed_at": "2026-12-06T23:55:45.952406+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "source": "The Block"
     }
   }
 }
