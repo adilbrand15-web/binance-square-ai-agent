@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T08:32:09.442798+00:00",
+  "updated_at": "2026-12-06T17:39:15.872012+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11714,6 +11714,41 @@
       "status": "ignored_low_importance",
       "score": 1,
       "title": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811": {
+      "processed_at": "2026-12-06T17:39:15.871687+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Ethereum Foundation says widely used cryptography is weak, urges Tornado Cash users to withdraw funds",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying": {
+      "processed_at": "2026-12-06T17:39:15.871854+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "France’s DeFi liability proposal could leave platforms paying",
+      "source": "Cointelegraph"
+    },
+    "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week": {
+      "processed_at": "2026-12-06T17:39:15.871977+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse this week",
+      "source": "CoinDesk"
+    },
+    "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank": {
+      "processed_at": "2026-12-06T17:39:15.871995+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Payward wins conditional OCC approval for US national trust bank",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters": {
+      "processed_at": "2026-12-06T17:39:15.872010+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Meta has cut 1.5M teen accounts following Australia social media ban: Reuters",
       "source": "Cointelegraph"
     }
   }
