@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/morgan-stanley-cuts-coinbase-target-to-120-as-earnings-recovery-outlook-weakens",
-      "title": "Coinbase hit with 50% price target cut as post-earnings rout deepens",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nCoinbase hit with 50% price target cut as post-earnings rout deepens\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/morgan-stanley-cuts-coinbase-target-to-120-as-earnings-recovery-outlook-weakens\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-02T22:10:17.587803+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/defi/2026-11-02-mercado-bitcoin-hack-46-million-brazil-exchange-432333",
       "title": "Mercado Bitcoin, Brazil’s largest crypto exchange, hit by $46 million security breach",
       "source": "The Block",
@@ -2771,6 +2762,15 @@
       "post_text": "📰 Crypto News Update\n\nMeta has cut 1.5M teen accounts following Australia social media ban: Reuters\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-06T17:39:36.442686+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824",
+      "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nSaylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-06T23:56:02.321116+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4402,10 +4402,19 @@
       "post_id": "396032316502411",
       "post_link": "https://app.binance.com/uni-qr/cpos/396032316502411?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/morgan-stanley-cuts-coinbase-target-to-120-as-earnings-recovery-outlook-weakens": {
+      "title": "Coinbase hit with 50% price target cut as post-earnings rout deepens",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-06T23:56:03.546958+00:00",
+      "post_id": "396124829465464",
+      "post_link": "https://app.binance.com/uni-qr/cpos/396124829465464?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-06T17:39:37.386478+00:00",
+  "last_run_at": "2026-12-06T23:56:03.551082+00:00",
   "last_run_published_count": 1
 }
