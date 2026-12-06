@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T18:37:04.118656+00:00",
+  "updated_at": "2026-12-06T00:46:03.683834+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11694,6 +11694,20 @@
       "score": 6,
       "title": "FinCEN delays U.S. transfer ban on crypto exchange MEXC over money laundering concerns",
       "source": "CoinDesk"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786": {
+      "processed_at": "2026-12-06T00:46:03.683746+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "OpenAI, Anthropic say their AI models found weaknesses in internet cryptography as Binance, River move coins",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-05-414-million-of-the-earliest-bitcoin-ever-mined-started-moving-for-the-first-time-this-week-450781": {
+      "processed_at": "2026-12-06T00:46:03.683825+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "$414 million of the earliest bitcoin ever mined started moving for the first time this week",
+      "source": "The Block"
     }
   }
 }
