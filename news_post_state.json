@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T06:30:39.581326+00:00",
+  "updated_at": "2026-12-07T20:30:13.319666+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11813,6 +11813,146 @@
       "score": 8,
       "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
       "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/kalshi-supreme-court-new-jersey-sports-betting-case": {
+      "processed_at": "2026-12-07T20:30:13.318655+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Kalshi asks Supreme Court to hold off on sports betting case",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-defi-development-extends-solana-buying-streak-13-weeks-dfdv-shares-fall-451134": {
+      "processed_at": "2026-12-07T20:30:13.318791+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "DeFi Development extends Solana buying streak to 13 weeks as DFDV shares fall",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/cz-quantum-security-deadlines-warns-short-term-disruption": {
+      "processed_at": "2026-12-07T20:30:13.318830+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "CZ urges clear quantum security deadlines, warns of short-term disruption",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/nyse-parent-ice-usdc-as-collateral-crypto-futures": {
+      "processed_at": "2026-12-07T20:30:13.318899+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "NYSE parent ICE to allow USDC as collateral for crypto futures",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-dtcc-broadridge-onchain-proxy-voting-tokenized-equities-451118": {
+      "processed_at": "2026-12-07T20:30:13.318931+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "DTCC, Broadridge to bring onchain proxy voting to tokenized stocks in 2027",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115": {
+      "processed_at": "2026-12-07T20:30:13.318987+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Strive scoops up another 758 BTC for $35 million, becomes largest public company bitcoin holder after Strategy",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-07-elon-musk-bitcoin-plenty-of-time-to-address-cryptographic-threats-tesla-spacex-merger-end-451105": {
+      "processed_at": "2026-12-07T20:30:13.319073+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Elon Musk says Bitcoin has ‘plenty of time’ to address cryptographic threats as Tesla-SpaceX merger talks end",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-tom-lee-calls-crypto-selloff-over-ai-and-quantum-fears-a-fire-ready-aim-reaction-as-bitmine-adds-8623-eth-450927": {
+      "processed_at": "2026-12-07T20:30:13.319116+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Tom Lee calls crypto selloff over AI and quantum fears a ‘fire, ready, aim’ reaction as Bitmine adds 8,623 ETH",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/uk-project-athena-accelerate-financial-markets-tokenization": {
+      "processed_at": "2026-12-07T20:30:13.319153+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "UK to extend digital securities sandbox to 2032 under Project Athena",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses": {
+      "processed_at": "2026-12-07T20:30:13.319189+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Strategy buys 500 Bitcoin despite $24B in unrealized losses",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894": {
+      "processed_at": "2026-12-07T20:30:13.319225+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Michael Saylor’s Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoins-ai-security-risk-vs-quantum-threat": {
+      "processed_at": "2026-12-07T20:30:13.319263+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin’s AI security risks are harder to predict than quantum threats",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/btc-price-rebounds-low-three-things-know-bitcoin-week": {
+      "processed_at": "2026-12-07T20:30:13.319364+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "BTC price rebounds 19% from $40.8K low: Three things to know in Bitcoin this week",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872": {
+      "processed_at": "2026-12-07T20:30:13.319436+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Lloyds launches blockchain wallet for tokenized deposits and money market funds",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/uk-plans-tokenized-securities-framework-mid-2028": {
+      "processed_at": "2026-12-07T20:30:13.319468+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "UK targets near-final tokenized securities framework by mid-2028",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack": {
+      "processed_at": "2026-12-07T20:30:13.319601+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113": {
+      "processed_at": "2026-12-07T20:30:13.319620+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears": {
+      "processed_at": "2026-12-07T20:30:13.319633+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886": {
+      "processed_at": "2026-12-07T20:30:13.319648+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877": {
+      "processed_at": "2026-12-07T20:30:13.319664+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+      "source": "The Block"
     }
   }
 }
