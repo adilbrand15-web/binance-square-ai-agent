@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/mercado-bitcoin-hack",
-      "title": "Mercado Bitcoin wallets show post-hack transfers after $46M theft",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nMercado Bitcoin wallets show post-hack transfers after $46M theft\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/mercado-bitcoin-hack\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-02T22:10:17.587811+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/business/2026-11-02-binance-zero-knowledge-proof-of-reserves-snapshot-hack-recovery-432321",
       "title": "Binance completes latest proof of reserves as it works to restore assets, withdrawals after record hack",
       "source": "The Block",
@@ -2780,6 +2771,51 @@
       "post_text": "📰 Crypto News Update\n\nCryptography behind Tornado Cash can ‘no longer be trusted,’ EF says\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-07T06:30:57.132607+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack",
+      "title": "BlackRock, Fidelity back plan to shield Bitcoin from quantum attacks",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBlackRock, Fidelity back plan to shield Bitcoin from quantum attacks\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/blackrock-fidelity-back-plan-bitcoin-quantum-attack\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-07T20:30:37.169491+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+      "title": "BlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBlackRock, Coinbase and Strategy back Bitcoin developers’ quantum security push\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-07T20:30:37.169511+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears",
+      "title": "Bitcoin ETF assets plunge 21% in a week amid quantum, AI scare",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETF assets plunge 21% in a week amid quantum, AI scare\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-etf-assets-56-billion-quantum-fears\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-07T20:30:37.169515+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+      "title": "Smarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nSmarter Web sells 805 BTC, cutting bitcoin treasury by 28% to clear Coinbase debt\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-07T20:30:37.169517+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877",
+      "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nJapan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-07T20:30:37.169519+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4429,10 +4465,19 @@
       "post_id": "396221882759965",
       "post_link": "https://app.binance.com/uni-qr/cpos/396221882759965?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/mercado-bitcoin-hack": {
+      "title": "Mercado Bitcoin wallets show post-hack transfers after $46M theft",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-07T20:30:38.103162+00:00",
+      "post_id": "396428238752228",
+      "post_link": "https://app.binance.com/uni-qr/cpos/396428238752228?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-07T06:30:58.235290+00:00",
+  "last_run_at": "2026-12-07T20:30:38.108689+00:00",
   "last_run_published_count": 1
 }
