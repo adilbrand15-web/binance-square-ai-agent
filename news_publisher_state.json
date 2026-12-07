@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/defi/2026-11-02-mercado-bitcoin-hack-46-million-brazil-exchange-432333",
-      "title": "Mercado Bitcoin, Brazil’s largest crypto exchange, hit by $46 million security breach",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nMercado Bitcoin, Brazil’s largest crypto exchange, hit by $46 million security breach\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-11-02-mercado-bitcoin-hack-46-million-brazil-exchange-432333\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-02T22:10:17.587807+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/mercado-bitcoin-hack",
       "title": "Mercado Bitcoin wallets show post-hack transfers after $46M theft",
       "source": "Cointelegraph",
@@ -2771,6 +2762,24 @@
       "post_text": "📰 Crypto News Update\n\nSaylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-06T23:56:02.321116+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nSpot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864\n\n#Bitcoin #CryptoETF #CryptoRegulation #CryptoNews #Cryptocurrency",
+      "added_at": "2026-12-07T06:30:57.132583+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says",
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nCryptography behind Tornado Cash can ‘no longer be trusted,’ EF says\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-07T06:30:57.132607+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4411,10 +4420,19 @@
       "post_id": "396124829465464",
       "post_link": "https://app.binance.com/uni-qr/cpos/396124829465464?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/defi/2026-11-02-mercado-bitcoin-hack-46-million-brazil-exchange-432333": {
+      "title": "Mercado Bitcoin, Brazil’s largest crypto exchange, hit by $46 million security breach",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-07T06:30:58.228832+00:00",
+      "post_id": "396221882759965",
+      "post_link": "https://app.binance.com/uni-qr/cpos/396221882759965?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-06T23:56:03.551082+00:00",
+  "last_run_at": "2026-12-07T06:30:58.235290+00:00",
   "last_run_published_count": 1
 }
