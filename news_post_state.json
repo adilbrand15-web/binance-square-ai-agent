@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T23:55:45.952411+00:00",
+  "updated_at": "2026-12-07T06:30:39.581326+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11785,6 +11785,34 @@
       "score": 8,
       "title": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto": {
+      "processed_at": "2026-12-07T06:30:39.581116+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "BN254 explained: What Ethereum’s warning means for crypto",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters": {
+      "processed_at": "2026-12-07T06:30:39.581173+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "NSA mulls restrictions on AI-powered cryptography research: Reuters",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864": {
+      "processed_at": "2026-12-07T06:30:39.581298+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Spot bitcoin ETFs shed $1.8 billion in second-largest weekly outflow on record",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says": {
+      "processed_at": "2026-12-07T06:30:39.581323+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Cryptography behind Tornado Cash can ‘no longer be trusted,’ EF says",
+      "source": "Cointelegraph"
     }
   }
 }
