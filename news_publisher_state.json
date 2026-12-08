@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/south-korea-urges-exchanges-to-boost-cold-storage-after-binance-hack",
-      "title": "South Korea urges exchanges to boost cold storage after Binance hack",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nSouth Korea urges exchanges to boost cold storage after Binance hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/south-korea-urges-exchanges-to-boost-cold-storage-after-binance-hack\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T03:35:47.413516+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/regulation/2026-11-02-kim-jong-un-sister-rejects-fbi-claims-linking-north-korea-binance-hack-432344",
       "title": "Kim Jong-Un’s sister rejects FBI claims linking North Korea to record $6 billion Binance hack: reports",
       "source": "The Block",
@@ -2852,6 +2843,51 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-08T06:52:59.791216+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures",
+      "title": "Should Bitcoin honor old keys if quantum computers can forge signatures?",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nShould Bitcoin honor old keys if quantum computers can forge signatures?\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/should-bitcoin-honor-old-keys-if-quantum-computers-can-forge-signatures\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T19:18:46.689391+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi",
+      "title": "Crypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCrypto hacks nearly triple as AI reshapes the hunt for security flaws: Immunefi\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/crypto-hacks-nearly-triple-ai-hunt-security-flaws-immunefi\n\n#CryptoRegulation #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T19:18:46.689408+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks",
+      "title": "ApeChain plans restart after $9.9M exploit and OpenAI security checks",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nApeChain plans restart after $9.9M exploit and OpenAI security checks\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/apechain-restart-following-ai-cybersecurity-checks\n\n#CryptoRegulation #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T19:18:46.689413+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
+      "title": "Fidelity’s $340M haul drags Bitcoin ETFs out of slump",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nFidelity’s $340M haul drags Bitcoin ETFs out of slump\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T19:18:46.689415+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491",
+      "title": "Ethena to lend USDT against bitcoin, ether and gold as Tether plans investment",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nEthena to lend USDT against bitcoin, ether and gold as Tether plans investment\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491\n\n#Bitcoin #Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T19:18:46.689418+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4519,10 +4555,19 @@
       "post_id": "396581195805039",
       "post_link": "https://app.binance.com/uni-qr/cpos/396581195805039?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/south-korea-urges-exchanges-to-boost-cold-storage-after-binance-hack": {
+      "title": "South Korea urges exchanges to boost cold storage after Binance hack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-08T19:18:47.940161+00:00",
+      "post_id": "396764478845130",
+      "post_link": "https://app.binance.com/uni-qr/cpos/396764478845130?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-08T06:53:01.165454+00:00",
+  "last_run_at": "2026-12-08T19:18:47.951443+00:00",
   "last_run_published_count": 1
 }
