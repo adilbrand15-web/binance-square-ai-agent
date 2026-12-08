@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07T20:30:13.319666+00:00",
+  "updated_at": "2026-12-08T06:52:39.720812+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -11952,6 +11952,69 @@
       "status": "draft_created",
       "score": 8,
       "title": "Japan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/web3/2026-12-08-anthropic-openai-weakness-elliptic-curve-cryptography-nyt-451185": {
+      "processed_at": "2026-12-08T06:52:39.720381+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Anthropic, OpenAI discover ‘serious’ weakness in elliptic-curve cryptography: NYT",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoin-devs-pitch-high-level-design-for-upgrading-bitcoins-cryptography": {
+      "processed_at": "2026-12-08T06:52:39.720468+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin devs pitch high-level design for upgrading Bitcoin’s cryptography",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bank-backs-maxine-waters-house-committee-chair": {
+      "processed_at": "2026-12-08T06:52:39.720623+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bank lobby backs Maxine Waters’ bid to reclaim House committee chair: Bloomberg",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-07-td-cowen-crypto-slump-2008-financial-crisis-clarity-act-451159": {
+      "processed_at": "2026-12-08T06:52:39.720691+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "TD Cowen says crypto slump, unlike 2008 financial crisis, puts no pressure on Congress to pass Clarity Act",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade": {
+      "processed_at": "2026-12-08T06:52:39.720755+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174": {
+      "processed_at": "2026-12-08T06:52:39.720775+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning": {
+      "processed_at": "2026-12-08T06:52:39.720789+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision": {
+      "processed_at": "2026-12-08T06:52:39.720802+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186": {
+      "processed_at": "2026-12-08T06:52:39.720810+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
       "source": "The Block"
     }
   }
