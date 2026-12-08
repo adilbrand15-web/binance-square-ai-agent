@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/business/2026-11-02-binance-zero-knowledge-proof-of-reserves-snapshot-hack-recovery-432321",
-      "title": "Binance completes latest proof of reserves as it works to restore assets, withdrawals after record hack",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance completes latest proof of reserves as it works to restore assets, withdrawals after record hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-11-02-binance-zero-knowledge-proof-of-reserves-snapshot-hack-recovery-432321\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-02T22:10:17.587813+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/south-korea-urges-exchanges-to-boost-cold-storage-after-binance-hack",
       "title": "South Korea urges exchanges to boost cold storage after Binance hack",
       "source": "Cointelegraph",
@@ -2816,6 +2807,51 @@
       "post_text": "📰 Crypto News Update\n\nJapan’s SBI joins Nasdaq Ventures-led funding round for European tokenized settlement platform Seturion\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-07-japans-sbi-seturion-450877\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-07T20:30:37.169519+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade",
+      "title": "Can Bitcoin ETFs meet redemptions during a quantum upgrade?",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCan Bitcoin ETFs meet redemptions during a quantum upgrade?\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/can-bitcoin-etfs-meet-redemptions-during-a-quantum-upgrade\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T06:52:59.791186+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174",
+      "title": "Musk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nMusk says bitcoin holders needn’t panic over quantum threats, BlackRock and others back Bitcoin’s security push, and more\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/the-daily/2026-12-08-musk-says-bitcoin-holders-neednt-panic-over-quantum-threats-blackrock-and-others-back-bitcoins-security-push-and-more-451174\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T06:52:59.791205+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning",
+      "title": "Tornado Cash bleeds $44M after Ethereum’s cryptography warning",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nTornado Cash bleeds $44M after Ethereum’s cryptography warning\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/tornado-cash-bleeds-44m-after-ethereums-cryptography-warning\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T06:52:59.791210+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision",
+      "title": "Bitcoin regains ground as investors weigh quantum risks, Fed decision",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin regains ground as investors weigh quantum risks, Fed decision\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitcoin-regains-ground-investors-weigh-quantum-risks-fed-decision\n\n#Bitcoin #FederalReserve #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T06:52:59.791214+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+      "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-08T06:52:59.791216+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4474,10 +4510,19 @@
       "post_id": "396428238752228",
       "post_link": "https://app.binance.com/uni-qr/cpos/396428238752228?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/business/2026-11-02-binance-zero-knowledge-proof-of-reserves-snapshot-hack-recovery-432321": {
+      "title": "Binance completes latest proof of reserves as it works to restore assets, withdrawals after record hack",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-08T06:53:01.153898+00:00",
+      "post_id": "396581195805039",
+      "post_link": "https://app.binance.com/uni-qr/cpos/396581195805039?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-07T20:30:38.108689+00:00",
+  "last_run_at": "2026-12-08T06:53:01.165454+00:00",
   "last_run_published_count": 1
 }
