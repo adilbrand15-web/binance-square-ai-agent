@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-09T04:14:25.768803+00:00",
+  "updated_at": "2026-12-09T18:14:32.384872+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12233,6 +12233,153 @@
       "score": 4,
       "title": "Tether plans stake in Ethena Labs to widen its DeFi reach",
       "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/wall-street-already-has-the-customers-crypto-wants": {
+      "processed_at": "2026-12-09T18:14:32.383391+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Wall Street already has the customers crypto wants",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-09-cryptos-quantum-selloff-452615": {
+      "processed_at": "2026-12-09T18:14:32.383469+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Crypto’s Quantum Selloff",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-09-coinbase-stock-rewards-one-credit-card-bitcoin-452656": {
+      "processed_at": "2026-12-09T18:14:32.383522+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Coinbase now offers stock rewards on credit card purchases, expanding beyond bitcoin",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-09-cboe-ondo-finance-tokenized-equities-etfs-mou-452638": {
+      "processed_at": "2026-12-09T18:14:32.383571+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Cboe and Ondo Finance sign MOU to explore tokenized equities and ETFs",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision": {
+      "processed_at": "2026-12-09T18:14:32.383617+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin reclaims $50K as markets await Fed rate decision",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/polymarket-raise-delay-concerns-mount-report": {
+      "processed_at": "2026-12-09T18:14:32.383671+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Polymarket says secured funds and pledges top fundraising target",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/google-researchers-bitcoin-attack-needs-up-to-37-hypothetical-machines": {
+      "processed_at": "2026-12-09T18:14:32.383744+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Google researchers’ Bitcoin quantum attack scenario needs up to 37 machines",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-09-bitcoin-likely-hit-cycle-low-in-last-weeks-selloff-k33-says-as-price-rebounds-toward-50000-ahead-of-fed-decision-452605": {
+      "processed_at": "2026-12-09T18:14:32.383851+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin likely hit cycle low in last week’s selloff, K33 says, as price rebounds toward $50,000 ahead of Fed decision",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/bitcoins-race-to-pqai-will-it-upgrade-in-time": {
+      "processed_at": "2026-12-09T18:14:32.383902+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin’s race to PQAI: Will it upgrade in time?",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash": {
+      "processed_at": "2026-12-09T18:14:32.384012+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-09-broadridge-tokenizes-its-own-shares-claiming-sp-500-first-452597": {
+      "processed_at": "2026-12-09T18:14:32.384053+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Broadridge tokenizes its own shares, claiming S&P 500 first",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline": {
+      "processed_at": "2026-12-09T18:14:32.384097+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-09-senate-defense-bill-prediction-markets-452589": {
+      "processed_at": "2026-12-09T18:14:32.384143+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Senate defense bill seeks to bar military, intelligence personnel from insider trading on prediction markets",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue": {
+      "processed_at": "2026-12-09T18:14:32.384185+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-09-david-tse-bitcoin-encryption-scheme-praxis-452558": {
+      "processed_at": "2026-12-09T18:14:32.384287+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Stanford’s David Tse says new encryption scheme could let Bitcoin enforce complex rules without soft forks",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/ethereums-post-quantum-testnet-hums-along-for-18-hours-and-counting": {
+      "processed_at": "2026-12-09T18:14:32.384436+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Ethereum’s post-quantum testnet hums along 18 hours after launch",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566": {
+      "processed_at": "2026-12-09T18:14:32.384695+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling": {
+      "processed_at": "2026-12-09T18:14:32.384753+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665": {
+      "processed_at": "2026-12-09T18:14:32.384790+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620": {
+      "processed_at": "2026-12-09T18:14:32.384826+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585": {
+      "processed_at": "2026-12-09T18:14:32.384868+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+      "source": "The Block"
     }
   }
 }
