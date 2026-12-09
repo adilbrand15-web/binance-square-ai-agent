@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/regulation/2026-11-02-kim-jong-un-sister-rejects-fbi-claims-linking-north-korea-binance-hack-432344",
-      "title": "Kim Jong-Un’s sister rejects FBI claims linking North Korea to record $6 billion Binance hack: reports",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nKim Jong-Un’s sister rejects FBI claims linking North Korea to record $6 billion Binance hack: reports\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-11-02-kim-jong-un-sister-rejects-fbi-claims-linking-north-korea-binance-hack-432344\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T03:35:47.413529+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/north-korea-denies-role-in-63b-binance-hack-points-finger-at-us",
       "title": "North Korea denies role in $6.3B Binance hack, points finger at US",
       "source": "Cointelegraph",
@@ -4564,10 +4555,19 @@
       "post_id": "396764478845130",
       "post_link": "https://app.binance.com/uni-qr/cpos/396764478845130?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/regulation/2026-11-02-kim-jong-un-sister-rejects-fbi-claims-linking-north-korea-binance-hack-432344": {
+      "title": "Kim Jong-Un’s sister rejects FBI claims linking North Korea to record $6 billion Binance hack: reports",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-09T04:14:53.142578+00:00",
+      "post_id": "396896227519438",
+      "post_link": "https://app.binance.com/uni-qr/cpos/396896227519438?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-08T19:18:47.951443+00:00",
+  "last_run_at": "2026-12-09T04:14:53.148073+00:00",
   "last_run_published_count": 1
 }
