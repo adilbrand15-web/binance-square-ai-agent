@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/north-korea-denies-role-in-63b-binance-hack-points-finger-at-us",
-      "title": "North Korea denies role in $6.3B Binance hack, points finger at US",
-      "source": "Cointelegraph",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nNorth Korea denies role in $6.3B Binance hack, points finger at US\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/north-korea-denies-role-in-63b-binance-hack-points-finger-at-us\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T03:35:47.413533+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/binance-begins-second-withdrawal-phase-following-record-hack",
       "title": "Binance begins second withdrawal phase, exchange outflows slow",
       "source": "Cointelegraph",
@@ -2879,6 +2870,51 @@
       "post_text": "📰 Crypto News Update\n\nEthena to lend USDT against bitcoin, ether and gold as Tether plans investment\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-08-ethena-to-lend-usdt-against-bitcoin-ether-and-gold-as-tether-plans-investment-451491\n\n#Bitcoin #Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-08T19:18:46.689418+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566",
+      "title": "Spot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nSpot bitcoin ETFs scoop up $418 million in biggest daily inflow in over a month\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-09-spot-bitcoin-etfs-418-million-inflow-452566\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-09T18:14:54.824313+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling",
+      "title": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs draw $632M after six weeks of $7.8B in outflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-09T18:14:54.824333+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665",
+      "title": "Binance patches security flaw that let outsiders see users’ trades and positions in real time",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBinance patches security flaw that let outsiders see users’ trades and positions in real time\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-09-binance-patches-security-flaw-let-outsiders-see-users-trades-positions-real-time-452665\n\n#Binance #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-09T18:14:54.824339+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620",
+      "title": "Anthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nAnthropic bars Claude from cryptography-breaking work, Bitcoin developers outline post-quantum plan, and more\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/the-daily/2026-12-09-anthropic-claude-cryptography-bitcoin-developers-outline-post-quantum-plan-more-crypto-news-451620\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-09T18:14:54.824341+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585",
+      "title": "Ethereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nEthereum Foundation and Bitmine back DC policy group as quantum fears put Ethereum in ‘war mode’\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-09-ethereum-foundation-bitmine-fund-decentralization-research-center-2027-451585\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-09T18:14:54.824343+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4564,10 +4600,19 @@
       "post_id": "396896227519438",
       "post_link": "https://app.binance.com/uni-qr/cpos/396896227519438?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/north-korea-denies-role-in-63b-binance-hack-points-finger-at-us": {
+      "title": "North Korea denies role in $6.3B Binance hack, points finger at US",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "published_at": "2026-12-09T18:14:56.015829+00:00",
+      "post_id": "397102677556477",
+      "post_link": "https://app.binance.com/uni-qr/cpos/397102677556477?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-09T04:14:53.148073+00:00",
+  "last_run_at": "2026-12-09T18:14:56.025423+00:00",
   "last_run_published_count": 1
 }
