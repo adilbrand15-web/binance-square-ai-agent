@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/03/bitcoin-steadies-after-dip-to-usd76-300-as-etf-outflows-and-midterm-elections-weigh-on-crypto",
-      "title": "Bitcoin steadies after dip to $76,300 as ETF outflows and midterm elections weigh on crypto",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin steadies after dip to $76,300 as ETF outflows and midterm elections weigh on crypto\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/03/bitcoin-steadies-after-dip-to-usd76-300-as-etf-outflows-and-midterm-elections-weigh-on-crypto\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T11:37:39.388609+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/03/liquid-s-bitcoin-ious-are-fully-backed-again-after-a-usd320-million-exploit",
       "title": "Liquid’s bitcoin IOUs are fully backed again after a $320 million exploit",
       "source": "CoinDesk",
@@ -2987,6 +2978,33 @@
       "post_text": "📰 Crypto News Update\n\nUS inflation holds at 3.7%, offers little relief for battered crypto markets\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-11T01:05:46.412249+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november",
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nLedger says Bitcoin Taproot flaw was patched in November\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T16:53:54.967939+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665",
+      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T16:53:54.967967+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689",
+      "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+      "source": "The Block",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nJapanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689\n\n#XRP #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T16:53:54.967973+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4699,10 +4717,19 @@
       "post_id": "397557544377926",
       "post_link": "https://app.binance.com/uni-qr/cpos/397557544377926?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/03/bitcoin-steadies-after-dip-to-usd76-300-as-etf-outflows-and-midterm-elections-weigh-on-crypto": {
+      "title": "Bitcoin steadies after dip to $76,300 as ETF outflows and midterm elections weigh on crypto",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-11T16:53:56.248308+00:00",
+      "post_id": "397790560812811",
+      "post_link": "https://app.binance.com/uni-qr/cpos/397790560812811?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-11T01:05:47.488187+00:00",
+  "last_run_at": "2026-12-11T16:53:56.256187+00:00",
   "last_run_published_count": 1
 }
