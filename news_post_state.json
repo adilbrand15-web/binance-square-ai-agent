@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T01:05:32.040234+00:00",
+  "updated_at": "2026-12-11T16:53:35.534464+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12597,6 +12597,104 @@
       "score": 9,
       "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-11-td-cowen-cuts-year-end-2027-bitcoin-forecast-to-104000-lowers-crypto-treasury-stock-targets-after-quantum-selloff-454733": {
+      "processed_at": "2026-12-11T16:53:35.533774+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "TD Cowen cuts year-end 2027 bitcoin forecast to $104,000, lowers crypto treasury stock targets after quantum selloff",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/robinhood-event-contracts-rise-117-crypto-trading-halves": {
+      "processed_at": "2026-12-11T16:53:35.533848+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Robinhood event contracts increase 117% as crypto trading volume nearly halves",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-11-ledger-confirms-flaw-in-older-bitcoin-app-versions-urges-affected-taproot-users-to-move-funds-today-454711": {
+      "processed_at": "2026-12-11T16:53:35.533894+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Ledger confirms flaw in older Bitcoin app versions, urges affected Taproot users to move funds today",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-11-three-dormant-ethereum-addresses-wake-up-to-move-133-million-in-eth-after-more-than-10-years-454704": {
+      "processed_at": "2026-12-11T16:53:35.533975+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Three dormant Ethereum addresses wake up to move $133 million in ETH after more than 10 years",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/thorchain-proposal-nodes-turn-away-illicit-funds": {
+      "processed_at": "2026-12-11T16:53:35.534016+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "THORChain proposal offers nodes a way to turn away illicit funds",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/blockchaincom-secures-nigerian-sec-registration": {
+      "processed_at": "2026-12-11T16:53:35.534064+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Blockchain.com among first crypto exchanges registered by Nigerian SEC",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/washington-judge-rules-coinbase-staking-service-not-securities": {
+      "processed_at": "2026-12-11T16:53:35.534105+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Washington state judge rules Coinbase staking is not a security",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-11-fdic-board-approves-final-rule-genius-act-454693": {
+      "processed_at": "2026-12-11T16:53:35.534142+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "FDIC board approves final rule implementing GENIUS Act for payment stablecoins",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-losses-ai-financing-fears-asian-stocks": {
+      "processed_at": "2026-12-11T16:53:35.534221+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin extends losses as AI financing fears hit Asian stocks",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684": {
+      "processed_at": "2026-12-11T16:53:35.534256+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Washington judge rules Coinbase staking is not a security, ends 3.5-year legal battle",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/web3/2026-12-10-bitcoin-developer-security-warning-ledger-devices-454668": {
+      "processed_at": "2026-12-11T16:53:35.534342+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin developer issues ‘urgent security warning’ on older Ledger devices involving Taproot keys",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/ledger-bitcoin-taproot-flaw-patched-november": {
+      "processed_at": "2026-12-11T16:53:35.534418+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Ledger says Bitcoin Taproot flaw was patched in November",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665": {
+      "processed_at": "2026-12-11T16:53:35.534440+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689": {
+      "processed_at": "2026-12-11T16:53:35.534462+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
+      "source": "The Block"
     }
   }
 }
