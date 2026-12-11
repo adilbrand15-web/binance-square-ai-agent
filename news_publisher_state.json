@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/new-jersey-coinbase-staking",
-      "title": "New Jersey drops Coinbase staking order ahead of crypto’s midterm test",
-      "source": "Cointelegraph",
-      "importance_score": 6,
-      "post_text": "📰 Crypto News Update\n\nNew Jersey drops Coinbase staking order ahead of crypto’s midterm test\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/new-jersey-coinbase-staking\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T03:35:47.413537+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/03/bitcoin-steadies-after-dip-to-usd76-300-as-etf-outflows-and-midterm-elections-weigh-on-crypto",
       "title": "Bitcoin steadies after dip to $76,300 as ETF outflows and midterm elections weigh on crypto",
       "source": "CoinDesk",
@@ -2951,6 +2942,51 @@
       "post_text": "📰 Crypto News Update\n\nFed’s Warsh holds hawkish line as inflation outlook shows signs of relief\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027\n\n#FederalReserve #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-10T07:49:02.827163+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats",
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCoinbase sets January deadline for Bitcoin quantum security upgrades\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T01:05:46.412230+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274",
+      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin long liquidations near $10 billion in Q4, second-highest on record\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274\n\n#Bitcoin #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T01:05:46.412242+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading",
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nTriple-leveraged Bitcoin ETF sheds 16.5% on first day of trading\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T01:05:46.412245+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288",
+      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nNestlé confirms data breach as hackers demand $80 million in bitcoin, monero\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T01:05:46.412247+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets",
+      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nUS inflation holds at 3.7%, offers little relief for battered crypto markets\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-11T01:05:46.412249+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4654,10 +4690,19 @@
       "post_id": "397302758218078",
       "post_link": "https://app.binance.com/uni-qr/cpos/397302758218078?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/new-jersey-coinbase-staking": {
+      "title": "New Jersey drops Coinbase staking order ahead of crypto’s midterm test",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "published_at": "2026-12-11T01:05:47.483571+00:00",
+      "post_id": "397557544377926",
+      "post_link": "https://app.binance.com/uni-qr/cpos/397557544377926?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-10T07:49:03.832793+00:00",
+  "last_run_at": "2026-12-11T01:05:47.488187+00:00",
   "last_run_published_count": 1
 }
