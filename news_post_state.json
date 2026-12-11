@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T07:48:42.707801+00:00",
+  "updated_at": "2026-12-11T01:05:32.040234+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12470,6 +12470,132 @@
       "status": "draft_created",
       "score": 6,
       "title": "Fed’s Warsh holds hawkish line as inflation outlook shows signs of relief",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/outdated-ledger-users-warned-of-possible-bitcoin-taproot-security-flaw": {
+      "processed_at": "2026-12-11T01:05:32.039171+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Ledger users warned of potential Bitcoin Taproot security flaw",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/hong-kongs-quantum-warning-wh-asia-express": {
+      "processed_at": "2026-12-11T01:05:32.039218+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Hong Kong’s quantum warning, 7 blockchains already PQAI: Asia Express",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/nasdaq-tokenization-plans-q2-2027-stock-trading-venue": {
+      "processed_at": "2026-12-11T01:05:32.039471+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Nasdaq steps up tokenization push with plans for 2027 stock trading venue",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/defi/2026-12-10-navra-figure-aaa-onchain-heloc-bonds-custody-financing-454237": {
+      "processed_at": "2026-12-11T01:05:32.039507+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Cagney’s Navra says investors bought and financed AAA-rated onchain bonds in Figure’s $261M HELOC deal",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-10-maxine-waters-retakes-house-financial-services-lead-democrats-eye-crypto-scrutiny-reports-454256": {
+      "processed_at": "2026-12-11T01:05:32.039566+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Maxine Waters retakes House Financial Services lead as Democrats eye crypto scrutiny: reports",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239": {
+      "processed_at": "2026-12-11T01:05:32.039664+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Strategy and Strive executives say Bitcoin’s quantum threat is overblown: StoneX",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-10-nyse-taps-clear-street-as-clearing-broker-on-upcoming-tokenized-stock-platform-avalanche-453180": {
+      "processed_at": "2026-12-11T01:05:32.039749+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "NYSE taps Clear Street as clearing broker for planned tokenized stock platform using Avalanche",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/ethereum-foundation-framework-funding-critical-infrastructure": {
+      "processed_at": "2026-12-11T01:05:32.039818+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Ethereum Foundation sets first Kernel funding review for Q2 2027",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-10-bitgo-launches-ai-assisted-security-service-for-businesses-in-and-beyond-crypto-453222": {
+      "processed_at": "2026-12-11T01:05:32.039869+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "BitGo launches AI-assisted security service for businesses in and beyond crypto",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/dolomite-no-bad-debt-usd1-withdrawal-crunch": {
+      "processed_at": "2026-12-11T01:05:32.039909+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Dolomite’s USD1 pool has less than a cent available for withdrawals",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/wall-street-overnight-trading-vs-crypto": {
+      "processed_at": "2026-12-11T01:05:32.040037+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Wall Street’s longer trading hours won’t erase crypto’s edge: Analysts",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-10-securitize-finstreet-hanwha-tokenization-453201": {
+      "processed_at": "2026-12-11T01:05:32.040068+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Securitize partners with Finstreet, Hanwha to expand tokenization across Middle East and Asia",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183": {
+      "processed_at": "2026-12-11T01:05:32.040126+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Hong Kong passes crypto tax break bill for private funds and family offices",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats": {
+      "processed_at": "2026-12-11T01:05:32.040188+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Coinbase sets January deadline for Bitcoin quantum security upgrades",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274": {
+      "processed_at": "2026-12-11T01:05:32.040202+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin long liquidations near $10 billion in Q4, second-highest on record",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading": {
+      "processed_at": "2026-12-11T01:05:32.040212+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-10-nestle-confirms-data-breach-hackers-demand-80-million-bitcoin-monero-454288": {
+      "processed_at": "2026-12-11T01:05:32.040222+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Nestlé confirms data breach as hackers demand $80 million in bitcoin, monero",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/us-inflation-cpi-november-little-relief-battered-crypto-markets": {
+      "processed_at": "2026-12-11T01:05:32.040233+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "US inflation holds at 3.7%, offers little relief for battered crypto markets",
       "source": "Cointelegraph"
     }
   }
