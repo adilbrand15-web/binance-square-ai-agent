@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-11T16:53:35.534464+00:00",
+  "updated_at": "2026-12-12T08:35:27.001192+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12695,6 +12695,76 @@
       "score": 6,
       "title": "Japanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says": {
+      "processed_at": "2026-12-12T08:35:27.000690+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "ECB considering adaptable digital euro protected by ‘cryptoagility,’ report says",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-12-ledger-confirms-bitcoin-app-flaw-bitgo-ceo-a-satoshi-coin-dump-more-crypto-news-455016": {
+      "processed_at": "2026-12-12T08:35:27.000751+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Ledger confirms Bitcoin app flaw, BitGo CEO on a Satoshi coin dump, and more",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/defi/2026-12-11-feds-waller-says-defi-crypto-bros-cant-escape-the-need-for-trust-454916": {
+      "processed_at": "2026-12-12T08:35:27.000843+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Fed’s Waller says ‘DeFi crypto bros’ can’t escape the need for trust",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-45k-oil-tumbles-tech-stocks-rebound": {
+      "processed_at": "2026-12-12T08:35:27.000985+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin eyes $45K as oil tumbles, tech stocks rebound",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-11-bitcoin-miners-face-revenue-squeeze-hashprice-falls-63-below-2022-bear-market-lows-454729": {
+      "processed_at": "2026-12-12T08:35:27.001056+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin miners face revenue squeeze as hashprice falls 63% below 2022 bear market lows",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761": {
+      "processed_at": "2026-12-12T08:35:27.001133+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin": {
+      "processed_at": "2026-12-12T08:35:27.001152+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762": {
+      "processed_at": "2026-12-12T08:35:27.001166+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions": {
+      "processed_at": "2026-12-12T08:35:27.001177+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network": {
+      "processed_at": "2026-12-12T08:35:27.001190+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "source": "Cointelegraph"
     }
   }
 }
