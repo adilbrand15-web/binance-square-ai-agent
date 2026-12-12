@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/03/liquid-s-bitcoin-ious-are-fully-backed-again-after-a-usd320-million-exploit",
-      "title": "Liquid’s bitcoin IOUs are fully backed again after a $320 million exploit",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nLiquid’s bitcoin IOUs are fully backed again after a $320 million exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/03/liquid-s-bitcoin-ious-are-fully-backed-again-after-a-usd320-million-exploit\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T11:37:39.388626+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/03/north-korea-denies-role-in-usd6-4-billion-binance-hack-after-fbi-points-to-tradertraitor",
       "title": "North Korea denies role in $6.4 billion Binance hack after FBI points to TraderTraitor",
       "source": "CoinDesk",
@@ -3005,6 +2996,51 @@
       "post_text": "📰 Crypto News Update\n\nJapanese conglomerate SBI’s stake in XRP treasury firm Evernorth plunges 57% in value\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-11-japans-sbi-paper-loss-evernorth-454689\n\n#XRP #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-11T16:53:54.967973+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761",
+      "title": "Bitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin would recover ‘pretty fast’ if hackers stole and dumped Satoshi’s coins, BitGo CEO says\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-11-bitgo-ceo-says-bitcoin-would-recover-pretty-fast-hackers-stole-dumped-satoshis-coins-454761\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-12T08:35:42.819645+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin",
+      "title": "Ledger finds 7 more apps affected by private key vulnerability",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nLedger finds 7 more apps affected by private key vulnerability\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/ledger-finds-seven-apps-affected-private-key-vulnerability-bitcoin\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-12T08:35:42.819664+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+      "title": "Goldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nGoldman Sachs drops plans for Bitcoin Premium Income ETF after NEOS acquisition\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-12T08:35:42.819669+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions",
+      "title": "Goldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nGoldman Sachs scraps Bitcoin income ETF as acquisitions change the playbook\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-12T08:35:42.819671+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network",
+      "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nMesh expands into Brazil with Aurex acquisition, tapping Pix payment network\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-12T08:35:42.819677+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4726,10 +4762,19 @@
       "post_id": "397790560812811",
       "post_link": "https://app.binance.com/uni-qr/cpos/397790560812811?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/03/liquid-s-bitcoin-ious-are-fully-backed-again-after-a-usd320-million-exploit": {
+      "title": "Liquid’s bitcoin IOUs are fully backed again after a $320 million exploit",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-12T08:35:43.785145+00:00",
+      "post_id": "398022015663561",
+      "post_link": "https://app.binance.com/uni-qr/cpos/398022015663561?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-11T16:53:56.256187+00:00",
+  "last_run_at": "2026-12-12T08:35:43.792655+00:00",
   "last_run_published_count": 1
 }
