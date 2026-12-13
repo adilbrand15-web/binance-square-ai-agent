@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/03/north-korea-denies-role-in-usd6-4-billion-binance-hack-after-fbi-points-to-tradertraitor",
-      "title": "North Korea denies role in $6.4 billion Binance hack after FBI points to TraderTraitor",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nNorth Korea denies role in $6.4 billion Binance hack after FBI points to TraderTraitor\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/03/north-korea-denies-role-in-usd6-4-billion-binance-hack-after-fbi-points-to-tradertraitor\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T11:37:39.388631+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/03/mercado-bitcoin-pledges-to-cover-all-user-losses-after-near-usd40-million-hack",
       "title": "Mercado Bitcoin pledges to cover all user losses after near $40 million hack",
       "source": "CoinDesk",
@@ -3041,6 +3032,24 @@
       "post_text": "📰 Crypto News Update\n\nMesh expands into Brazil with Aurex acquisition, tapping Pix payment network\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/mesh-brazil-aurex-acquisition-pix-payment-network\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-12T08:35:42.819677+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042",
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-13T00:53:11.466047+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033",
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\n‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033\n\n#CryptoRegulation #Solana #CryptoSecurity #CryptoNews #Cryptocurrency",
+      "added_at": "2026-12-13T00:53:11.466064+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4771,10 +4780,19 @@
       "post_id": "398022015663561",
       "post_link": "https://app.binance.com/uni-qr/cpos/398022015663561?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/03/north-korea-denies-role-in-usd6-4-billion-binance-hack-after-fbi-points-to-tradertraitor": {
+      "title": "North Korea denies role in $6.4 billion Binance hack after FBI points to TraderTraitor",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-13T00:53:12.421777+00:00",
+      "post_id": "398262240492512",
+      "post_link": "https://app.binance.com/uni-qr/cpos/398262240492512?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-12T08:35:43.792655+00:00",
+  "last_run_at": "2026-12-13T00:53:12.429390+00:00",
   "last_run_published_count": 1
 }
