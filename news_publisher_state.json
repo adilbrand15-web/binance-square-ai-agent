@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/03/mercado-bitcoin-pledges-to-cover-all-user-losses-after-near-usd40-million-hack",
-      "title": "Mercado Bitcoin pledges to cover all user losses after near $40 million hack",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nMercado Bitcoin pledges to cover all user losses after near $40 million hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/03/mercado-bitcoin-pledges-to-cover-all-user-losses-after-near-usd40-million-hack\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T11:37:39.388635+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/blackrocks-ibit-biggest-bitcoin-etf-outflow-june",
       "title": "BlackRock’s IBIT sees biggest Bitcoin ETF outflows since June",
       "source": "Cointelegraph",
@@ -3050,6 +3041,24 @@
       "post_text": "📰 Crypto News Update\n\n‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033\n\n#CryptoRegulation #Solana #CryptoSecurity #CryptoNews #Cryptocurrency",
       "added_at": "2026-12-13T00:53:11.466064+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20",
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nAustralian PM to discuss wave of cyberattacks with AI chiefs at G-20\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-13T14:08:38.203800+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit",
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nHylo offers 10% bounty to recover funds after $9.86M Solana exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit\n\n#Solana #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-13T14:08:38.203826+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4789,10 +4798,19 @@
       "post_id": "398262240492512",
       "post_link": "https://app.binance.com/uni-qr/cpos/398262240492512?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/03/mercado-bitcoin-pledges-to-cover-all-user-losses-after-near-usd40-million-hack": {
+      "title": "Mercado Bitcoin pledges to cover all user losses after near $40 million hack",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-13T14:08:39.419954+00:00",
+      "post_id": "398457730204540",
+      "post_link": "https://app.binance.com/uni-qr/cpos/398457730204540?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-13T00:53:12.429390+00:00",
+  "last_run_at": "2026-12-13T14:08:39.430215+00:00",
   "last_run_published_count": 1
 }
