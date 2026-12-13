@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T08:35:27.001192+00:00",
+  "updated_at": "2026-12-13T00:52:55.306608+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12765,6 +12765,41 @@
       "score": 8,
       "title": "Mesh expands into Brazil with Aurex acquisition, tapping Pix payment network",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-12-bitcoin-cryptographer-says-moving-to-new-signature-cryptography-has-to-be-bitcoins-top-priority-455046": {
+      "processed_at": "2026-12-13T00:52:55.306375+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin cryptographer says moving to new signature cryptography ‘has to be Bitcoin’s top priority’",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai": {
+      "processed_at": "2026-12-13T00:52:55.306502+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report": {
+      "processed_at": "2026-12-13T00:52:55.306535+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Scaramucci says Bitcoin’s price may drop into the low-$30,000 range: Report",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": {
+      "processed_at": "2026-12-13T00:52:55.306592+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": {
+      "processed_at": "2026-12-13T00:52:55.306606+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "source": "The Block"
     }
   }
 }
