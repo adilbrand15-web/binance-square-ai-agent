@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T00:52:55.306608+00:00",
+  "updated_at": "2026-12-13T14:08:21.479681+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12800,6 +12800,20 @@
       "score": 10,
       "title": "‘gg no re’: Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20": {
+      "processed_at": "2026-12-13T14:08:21.479651+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Australian PM to discuss wave of cyberattacks with AI chiefs at G-20",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit": {
+      "processed_at": "2026-12-13T14:08:21.479678+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "source": "Cointelegraph"
     }
   }
 }
