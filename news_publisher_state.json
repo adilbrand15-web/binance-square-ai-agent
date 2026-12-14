@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack",
-      "title": "South Korea's president says country needs a ‘cybersecurity czar’ following $6.3 billion Binance hack",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nSouth Korea's president says country needs a ‘cybersecurity czar’ following $6.3 billion Binance hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack\n\n#Binance #CryptoRegulation #CryptoSecurity #CryptoNews #Cryptocurrency",
-      "added_at": "2026-11-03T19:03:37.341603+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/magazine/wall-street-killed-bitcoins-wild-rallies-markus-thielen",
       "title": "Wall Street killed Bitcoin’s wild rallies: 10x’s Markus Thielen",
       "source": "Cointelegraph",
@@ -3059,6 +3050,51 @@
       "post_text": "📰 Crypto News Update\n\nVitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-14T05:13:31.793823+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains",
+      "title": "Bitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin slips below $47K as US stocks rise ahead of Trump-Xi talks\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-hovers-47k-crypto-markets-fall-despite-wall-street-gains\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-14T23:08:24.710703+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks",
+      "title": "Bitcoin ETFs draw $571M in first weekly inflows in seven weeks",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs draw $571M in first weekly inflows in seven weeks\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-14T23:08:24.710718+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization",
+      "title": "UK launches inquiry into stablecoins, digital pound and tokenization",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nUK launches inquiry into stablecoins, digital pound and tokenization\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/uk-inquiry-stablecoins-britcoin-tokenization\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-14T23:08:24.710723+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127",
+      "title": "Etherscan says attackers exploited two Microsoft flaws on some of its servers",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nEtherscan says attackers exploited two Microsoft flaws on some of its servers\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-14-etherscan-microsoft-exploitation-vulnerabilities-455127\n\n#Ethereum #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-14T23:08:24.710725+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+      "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nSouth Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-14T23:08:24.710727+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4816,10 +4852,19 @@
       "post_id": "398680116119114",
       "post_link": "https://app.binance.com/uni-qr/cpos/398680116119114?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack": {
+      "title": "South Korea's president says country needs a ‘cybersecurity czar’ following $6.3 billion Binance hack",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-14T23:08:25.747382+00:00",
+      "post_id": "398944279023856",
+      "post_link": "https://app.binance.com/uni-qr/cpos/398944279023856?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-14T05:13:32.827293+00:00",
+  "last_run_at": "2026-12-14T23:08:25.753680+00:00",
   "last_run_published_count": 1
 }
