@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/blackrocks-ibit-biggest-bitcoin-etf-outflow-june",
-      "title": "BlackRock’s IBIT sees biggest Bitcoin ETF outflows since June",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBlackRock’s IBIT sees biggest Bitcoin ETF outflows since June\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/blackrocks-ibit-biggest-bitcoin-etf-outflow-june\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T11:37:39.388637+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/tech/2026/11/03/south-korea-s-president-says-country-needs-a-cybersecurity-czar-following-usd6-3-billion-binance-hack",
       "title": "South Korea's president says country needs a ‘cybersecurity czar’ following $6.3 billion Binance hack",
       "source": "CoinDesk",
@@ -3059,6 +3050,15 @@
       "post_text": "📰 Crypto News Update\n\nHylo offers 10% bounty to recover funds after $9.86M Solana exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit\n\n#Solana #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-13T14:08:38.203826+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest",
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nVitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-14T05:13:31.793823+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4807,10 +4807,19 @@
       "post_id": "398457730204540",
       "post_link": "https://app.binance.com/uni-qr/cpos/398457730204540?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/blackrocks-ibit-biggest-bitcoin-etf-outflow-june": {
+      "title": "BlackRock’s IBIT sees biggest Bitcoin ETF outflows since June",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-14T05:13:32.820915+00:00",
+      "post_id": "398680116119114",
+      "post_link": "https://app.binance.com/uni-qr/cpos/398680116119114?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-13T14:08:39.430215+00:00",
+  "last_run_at": "2026-12-14T05:13:32.827293+00:00",
   "last_run_published_count": 1
 }
