@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13T14:08:21.479681+00:00",
+  "updated_at": "2026-12-14T05:13:15.316743+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12813,6 +12813,48 @@
       "status": "draft_created",
       "score": 10,
       "title": "Hylo offers 10% bounty to recover funds after $9.86M Solana exploit",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": {
+      "processed_at": "2026-12-14T05:13:15.316426+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin OG wallet moves $186 million worth of BTC after six years of dormancy",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": {
+      "processed_at": "2026-12-14T05:13:15.316484+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin holders moved $30B out of quantum-vulnerable addresses in a week",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": {
+      "processed_at": "2026-12-14T05:13:15.316528+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin snaps 9-week losing streak with nearly 3% gain",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068": {
+      "processed_at": "2026-12-14T05:13:15.316622+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Saylor hints at another bitcoin buy as Strategy’s STRC buybacks top $2 billion this quarter",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": {
+      "processed_at": "2026-12-14T05:13:15.316666+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Sanctioned Russian firm A7 swapped Moscow cash for Tether’s USDT in $10 billion scheme: FT",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": {
+      "processed_at": "2026-12-14T05:13:15.316740+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Vitalik ‘not selling,’ OG Bitcoin devs back urgent fork and P-521: Hodler’s Digest",
       "source": "Cointelegraph"
     }
   }

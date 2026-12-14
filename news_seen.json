@@ -1,14 +1,4 @@
 {
-  "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank": "2026-12-06T17:39:15.788703+00:00",
-  "https://cointelegraph.com/opinion/frances-defi-liability-proposal-could-leave-platforms-paying": "2026-12-06T17:39:15.788703+00:00",
-  "https://cointelegraph.com/news/meta-has-cut-15m-teen-accounts-following-australia-social-media-ban-reuters": "2026-12-06T17:39:15.788703+00:00",
-  "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week": "2026-12-06T17:39:15.788703+00:00",
-  "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811": "2026-12-06T17:39:15.788703+00:00",
-  "https://cointelegraph.com/magazine/crypto-fights-back-did-ai-find-a-secret-nsa-backdoor-hodlers-digest": "2026-12-06T23:55:45.893587+00:00",
-  "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto": "2026-12-06T23:55:45.893587+00:00",
-  "https://www.theblock.co/news/business/2026-12-06-michael-saylor-strategy-bitcoin-purchase-quantum-transition-450824": "2026-12-06T23:55:45.893587+00:00",
-  "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823": "2026-12-06T23:55:45.893587+00:00",
-  "https://www.theblock.co/news/defi/2026-12-06-vitalik-buterin-says-cryptography-behind-ethereums-validators-is-no-longer-comfortably-safe-450816": "2026-12-06T23:55:45.893587+00:00",
   "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto": "2026-12-07T06:30:39.513476+00:00",
   "https://cointelegraph.com/news/nsa-mulls-restrictions-on-ai-powered-cryptography-research-reuters": "2026-12-07T06:30:39.513476+00:00",
   "https://cointelegraph.com/news/cryptography-behind-tornado-cash-can-no-longer-be-trusted-ef-says": "2026-12-07T06:30:39.513476+00:00",
@@ -187,5 +177,11 @@
   "https://www.theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042": "2026-12-13T00:52:55.268353+00:00",
   "https://www.theblock.co/news/defi/2026-12-12-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds-455033": "2026-12-13T00:52:55.268353+00:00",
   "https://cointelegraph.com/news/australian-pm-to-discuss-wave-of-cyberattacks-with-ai-chiefs-at-g-20": "2026-12-13T14:08:21.430455+00:00",
-  "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit": "2026-12-13T14:08:21.430455+00:00"
+  "https://cointelegraph.com/news/hylo-offers-10-bounty-to-recover-funds-after-986m-solana-exploit": "2026-12-13T14:08:21.430455+00:00",
+  "https://cointelegraph.com/news/bitcoin-holders-moved-30b-out-of-quantum-vulnerable-addresses-in-a-week": "2026-12-14T05:13:15.250503+00:00",
+  "https://cointelegraph.com/markets/bitcoin-snaps-9-week-losing-streak-with-nearly-3-gain": "2026-12-14T05:13:15.250503+00:00",
+  "https://cointelegraph.com/magazine/vitalik-not-selling-og-bitcoin-devs-back-urgent-fork-and-p-521-hodlers-digest": "2026-12-14T05:13:15.250503+00:00",
+  "https://www.theblock.co/news/markets/2026-12-13-bitcoin-og-moves-186-million-btc-455073": "2026-12-14T05:13:15.250503+00:00",
+  "https://www.theblock.co/news/business/2026-12-13-saylor-hints-at-another-bitcoin-buy-as-strategys-strc-buybacks-top-2-billion-this-quarter-455068": "2026-12-14T05:13:15.250503+00:00",
+  "https://www.theblock.co/news/regulation/2026-12-13-sanctioned-russian-firm-a7-swapped-moscow-cash-for-tethers-usdt-in-10-billion-scheme-ft-455059": "2026-12-14T05:13:15.250503+00:00"
 }
