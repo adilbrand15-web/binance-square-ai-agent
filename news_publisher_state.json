@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/magazine/wall-street-killed-bitcoins-wild-rallies-markus-thielen",
-      "title": "Wall Street killed Bitcoin’s wild rallies: 10x’s Markus Thielen",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nWall Street killed Bitcoin’s wild rallies: 10x’s Markus Thielen\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/wall-street-killed-bitcoins-wild-rallies-markus-thielen\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T19:03:37.341622+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/binance-fake-job-interviews-compromised-ai-tool-hack",
       "title": "Binance traces $6.3B hack to fake job interviews, compromised AI tool",
       "source": "Cointelegraph",
@@ -3095,6 +3086,51 @@
       "post_text": "📰 Crypto News Update\n\nSouth Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-14T23:08:24.710727+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631",
+      "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCoinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-15T16:55:41.965060+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426",
+      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nRedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426\n\n#Ethereum #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-15T16:55:41.965079+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCrypto hackers shatter theft records with $9.6B haul in 2026: CertiK\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-15T16:55:41.965084+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security",
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\n‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security\n\n#Ethereum #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-15T16:55:41.965088+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica",
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nEU regulator urges crypto users to avoid unauthorized providers\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-15T16:55:41.965091+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4861,10 +4897,19 @@
       "post_id": "398944279023856",
       "post_link": "https://app.binance.com/uni-qr/cpos/398944279023856?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/magazine/wall-street-killed-bitcoins-wild-rallies-markus-thielen": {
+      "title": "Wall Street killed Bitcoin’s wild rallies: 10x’s Markus Thielen",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-15T16:55:42.961507+00:00",
+      "post_id": "399206575507201",
+      "post_link": "https://app.binance.com/uni-qr/cpos/399206575507201?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-14T23:08:25.753680+00:00",
+  "last_run_at": "2026-12-15T16:55:42.969534+00:00",
   "last_run_published_count": 1
 }
