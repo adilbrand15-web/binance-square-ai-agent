@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14T23:08:06.442958+00:00",
+  "updated_at": "2026-12-15T16:55:25.532526+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -12982,6 +12982,153 @@
       "score": 9,
       "title": "South Korea’s Kbank partners with SBI Holdings for stablecoin remittance system: reports",
       "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-15-coinbase-fast-tracks-post-quantum-vault-upgrade-cryptography-chief-says-all-hands-on-deck-455628": {
+      "processed_at": "2026-12-15T16:55:25.531087+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Coinbase fast-tracks post-quantum vault upgrade, cryptography chief says it’s ‘all hands on deck’",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-15-share-bitcoin-supply-held-at-loss-11-year-high-btc-erases-first-weekly-gain-since-october-455632": {
+      "processed_at": "2026-12-15T16:55:25.531164+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Share of bitcoin supply held at a loss hits 11-year high as BTC erases first weekly gain since October",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-15-bank-england-keeps-40-billion-cap-final-uk-stablecoin-framework-455499": {
+      "processed_at": "2026-12-15T16:55:25.531278+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bank of England keeps £40 billion cap in final UK stablecoin framework",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-15-ledger-details-randomness-flaw-affecting-some-bitcoin-taproot-users-and-multiple-wallet-apps-in-postmortem-455465": {
+      "processed_at": "2026-12-15T16:55:25.531333+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Ledger details randomness flaw affecting some Bitcoin Taproot users and multiple wallet apps in postmortem",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-15-chainlink-nyse-market-data-datalink-70-blockchains-455390": {
+      "processed_at": "2026-12-15T16:55:25.531440+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Chainlink brings real-time NYSE stock and ETF data to 70+ blockchains",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/ai-listings-could-suck-oxygen-from-crypto-for-6-months-bybit-ceo": {
+      "processed_at": "2026-12-15T16:55:25.531491+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "AI listings could suck oxygen from crypto for 6 months: Bybit CEO",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/hong-kong-wholesale-cbdc-derivatives-trading": {
+      "processed_at": "2026-12-15T16:55:25.531538+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Hong Kong taps wholesale CBDC for after-hours derivatives trading",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-15-swissquote-taurus-post-quantum-usdc-transaction-circle-arc-455362": {
+      "processed_at": "2026-12-15T16:55:25.531582+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Swiss bank Swissquote signs USDC transfer with NIST post-quantum algorithm",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/defi/2026-12-15-ethereum-staking-queues-tilt-more-than-4-to-1-toward-exits-after-market-selloff-455432": {
+      "processed_at": "2026-12-15T16:55:25.531625+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Ethereum staking queues tilt more than 4 to 1 toward exits after market selloff",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt": {
+      "processed_at": "2026-12-15T16:55:25.531673+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Euroclear, French central bank launch tokenized debt in $322B market",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/perpetuals-crypto-trading-losses-with-mandatory-stop-loss-contracts": {
+      "processed_at": "2026-12-15T16:55:25.531724+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Perpetuals targets perps trading losses with mandatory stop-loss contracts",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-15-circle-march-2027-deadline-quantum-safe-455418": {
+      "processed_at": "2026-12-15T16:55:25.531857+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Circle sets March 2027 target to make USDC, core product keys quantum-safe",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-15-bitcoin-slides-44000-etf-outflows-455411": {
+      "processed_at": "2026-12-15T16:55:25.531944+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin slides to $44,000 amid equities selloff and year-end tax-loss harvesting",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia": {
+      "processed_at": "2026-12-15T16:55:25.532014+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-15-jack-mallers-satoshis-bitcoin-dormant-btc-whale-moves-186-million-more-crypto-news-455359": {
+      "processed_at": "2026-12-15T16:55:25.532194+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Jack Mallers opposes freezing Satoshi’s bitcoin, dormant BTC whale moves $186 million, and more",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/trezor-says-more-data-leaked-from-skladon-affecting-114k-customers": {
+      "processed_at": "2026-12-15T16:55:25.532275+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Trezor says more data leaked from Skladon, affecting 114K customers",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-15-coinbase-stock-perps-the-us-57-listings-jpmorgan-visa-tesla-455631": {
+      "processed_at": "2026-12-15T16:55:25.532407+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Coinbase brings stock perps to the US with 57 listings, including JPMorgan, Visa and Tesla",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/defi/2026-12-15-redstone-securitize-test-post-quantum-signatures-for-data-from-blackrocks-buidl-and-other-tokenized-funds-on-ethereum-455426": {
+      "processed_at": "2026-12-15T16:55:25.532462+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "RedStone, Securitize test post-quantum signatures for data from BlackRock’s BUIDL and other tokenized funds on Ethereum",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik": {
+      "processed_at": "2026-12-15T16:55:25.532483+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security": {
+      "processed_at": "2026-12-15T16:55:25.532504+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica": {
+      "processed_at": "2026-12-15T16:55:25.532524+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "EU regulator urges crypto users to avoid unauthorized providers",
+      "source": "Cointelegraph"
     }
   }
 }
