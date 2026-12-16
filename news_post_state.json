@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-15T16:55:25.532526+00:00",
+  "updated_at": "2026-12-16T07:51:45.905846+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13129,6 +13129,111 @@
       "score": 7,
       "title": "EU regulator urges crypto users to avoid unauthorized providers",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-16-bitcoin-worst-bear-market-since-2015-senators-scrutinize-wlfis-bank-charter-more-crypto-news-455704": {
+      "processed_at": "2026-12-16T07:51:45.905252+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin losses point to worst bear market since 2015, senators scrutinize WLFI’s bank charter, and more",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/crypto-insurers-could-scrutinize-post-quantum-plans-at-next-renewals": {
+      "processed_at": "2026-12-16T07:51:45.905302+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Crypto insurers could scrutinize post-quantum plans at next renewals",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/rushing-to-quantum-safe-wallets-isnt-worth-the-risk-ethereum-dev-says": {
+      "processed_at": "2026-12-16T07:51:45.905373+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Rushing to quantum-safe wallets isn’t worth the risk, Ethereum dev says",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-funding/2026-12-15-quantum-sell-off-whats-next-for-crypto-liquid-funds-455072": {
+      "processed_at": "2026-12-16T07:51:45.905409+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "The quantum sell-off and what’s next for crypto liquid funds",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy": {
+      "processed_at": "2026-12-16T07:51:45.905439+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-15-doj-charges-alleged-facilitator-multimillion-dollar-crypto-scam-center-myanmar-455701": {
+      "processed_at": "2026-12-16T07:51:45.905467+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "DOJ charges alleged facilitator of multimillion-dollar crypto scam center in Myanmar",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/aave-proposal-scale-back-token-borrowing-risks-revenue": {
+      "processed_at": "2026-12-16T07:51:45.905527+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Aave proposal seeks to scale back token borrowing as risks outweigh revenue",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins": {
+      "processed_at": "2026-12-16T07:51:45.905555+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bank of England lays out final terms for sterling stablecoins",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-15-senators-press-occ-over-world-liberty-financial-bank-charter-after-wlfi-token-fall-455693": {
+      "processed_at": "2026-12-16T07:51:45.905586+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Senators press OCC over World Liberty Financial bank charter after WLFI token fall",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/google-cloud-shuts-down-blockchain-node-services-institutional-push": {
+      "processed_at": "2026-12-16T07:51:45.905706+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Google Cloud shuts down blockchain node services amid institutional push",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares": {
+      "processed_at": "2026-12-16T07:51:45.905794+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin": {
+      "processed_at": "2026-12-16T07:51:45.905809+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys": {
+      "processed_at": "2026-12-16T07:51:45.905820+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657": {
+      "processed_at": "2026-12-16T07:51:45.905832+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746": {
+      "processed_at": "2026-12-16T07:51:45.905845+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "source": "The Block"
     }
   }
 }
