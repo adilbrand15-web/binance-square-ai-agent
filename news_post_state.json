@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T07:51:45.905846+00:00",
+  "updated_at": "2026-12-16T18:39:02.315984+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13233,6 +13233,83 @@
       "status": "draft_created",
       "score": 6,
       "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax": {
+      "processed_at": "2026-12-16T18:39:02.315251+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-16-stablecoin-supply-lowest-level-since-2025-455785": {
+      "processed_at": "2026-12-16T18:39:02.315377+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Stablecoin Supply Lowest Level Since 2025",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-16-securitize-injective-tokenized-funds-hinc-stac-scope-455710": {
+      "processed_at": "2026-12-16T18:39:02.315547+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Securitize’s tokenized funds can now be used as DeFi collateral on Injective",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792": {
+      "processed_at": "2026-12-16T18:39:02.315604+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "AI-generated research claims new theoretical advance in breaking cryptography used by Bitcoin, but method remains impractical",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns": {
+      "processed_at": "2026-12-16T18:39:02.315801+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo": {
+      "processed_at": "2026-12-16T18:39:02.315837+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs": {
+      "processed_at": "2026-12-16T18:39:02.315916+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-16-bitcoin-stalls-below-44000-etf-outflows-raise-doubts-over-sustained-demand-455803": {
+      "processed_at": "2026-12-16T18:39:02.315934+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin stalls below $44,000 as ETF outflows raise doubts over sustained demand",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714": {
+      "processed_at": "2026-12-16T18:39:02.315954+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Coinbase launches tokens tracking BlackRock’s IBIT and 10 other iShares ETFs on Base",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/macro/2026-12-16-bitcoin-supply-exposed-to-quantum-risk-drops-cryptoquant-455839": {
+      "processed_at": "2026-12-16T18:39:02.315971+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Bitcoin supply exposed to quantum risk drops by 919,000 BTC as coins move: CryptoQuant",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821": {
+      "processed_at": "2026-12-16T18:39:02.315982+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
       "source": "The Block"
     }
   }
