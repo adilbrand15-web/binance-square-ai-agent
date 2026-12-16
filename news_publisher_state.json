@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/binance-fake-job-interviews-compromised-ai-tool-hack",
-      "title": "Binance traces $6.3B hack to fake job interviews, compromised AI tool",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance traces $6.3B hack to fake job interviews, compromised AI tool\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/binance-fake-job-interviews-compromised-ai-tool-hack\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T19:03:37.341627+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/03/binance-s-usd6-3-billion-hack-began-with-a-fake-job-interview-exchange-says",
       "title": "Binance's $6.3 billion hack began with a fake job interview, and a campaign 'built over many months'",
       "source": "CoinDesk",
@@ -3131,6 +3122,51 @@
       "post_text": "📰 Crypto News Update\n\nEU regulator urges crypto users to avoid unauthorized providers\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/esma-urge-avoid-unauthorized-providers-mica\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-15T16:55:41.965091+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+      "title": "WisdomTree secures SEC relief for tokenized ETF shares",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nWisdomTree secures SEC relief for tokenized ETF shares\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares\n\n#CryptoETF #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-16T07:52:00.792210+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin",
+      "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nUS producer prices fall less than expected as Bitcoin slides to $44K\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-16T07:52:00.792221+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
+      "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nUS stablecoin rules could push Circle and SoFi toward Treasurys\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-16T07:52:00.792224+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657",
+      "title": "SEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nSEC no-action letter opens the door for WisdomTree’s tokenized 500-company ETF\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-12-15-sec-no-action-letter-opens-door-wisdomtrees-tokenized-500-company-etf-455657\n\n#CryptoETF #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-16T07:52:00.792227+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
+      "title": "Ark Invest buys Coinbase and Circle shares as both hit fresh 52-week lows",
+      "source": "The Block",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nArk Invest buys Coinbase and Circle shares as both hit fresh 52-week lows\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-16T07:52:00.792229+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4906,10 +4942,19 @@
       "post_id": "399206575507201",
       "post_link": "https://app.binance.com/uni-qr/cpos/399206575507201?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/binance-fake-job-interviews-compromised-ai-tool-hack": {
+      "title": "Binance traces $6.3B hack to fake job interviews, compromised AI tool",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-16T07:52:01.848591+00:00",
+      "post_id": "399426853890946",
+      "post_link": "https://app.binance.com/uni-qr/cpos/399426853890946?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-15T16:55:42.969534+00:00",
+  "last_run_at": "2026-12-16T07:52:01.853268+00:00",
   "last_run_published_count": 1
 }
