@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T18:39:02.315984+00:00",
+  "updated_at": "2026-12-17T00:43:55.500292+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13310,6 +13310,55 @@
       "status": "draft_created",
       "score": 7,
       "title": "Initia hit with $3.5 million exploit in third attack in less than two months",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters": {
+      "processed_at": "2026-12-17T00:43:55.499841+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866": {
+      "processed_at": "2026-12-17T00:43:55.499920+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "SEC clarifies certain lending pools fall outside securities registration requirements",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/interview/bitcoin-mining-comeback-ai-economics-shift-schwab-strategist": {
+      "processed_at": "2026-12-17T00:43:55.499980+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin mining could make a comeback as AI economics shift: Schwab strategist",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/commodity-markets-split-24-trading-crypto-platforms-gain-ground": {
+      "processed_at": "2026-12-17T00:43:55.500031+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Commodity markets split on 24/7 trading as crypto platforms gain ground",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales": {
+      "processed_at": "2026-12-17T00:43:55.500173+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity": {
+      "processed_at": "2026-12-17T00:43:55.500268+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856": {
+      "processed_at": "2026-12-17T00:43:55.500289+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
       "source": "The Block"
     }
   }
