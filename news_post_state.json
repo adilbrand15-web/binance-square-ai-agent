@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T00:43:55.500292+00:00",
+  "updated_at": "2026-12-17T06:52:19.671472+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13360,6 +13360,34 @@
       "score": 6,
       "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/news/justin-drake-urges-tornado-cash-users-to-exit-over-the-coming-days": {
+      "processed_at": "2026-12-17T06:52:19.671318+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Justin Drake urges Tornado Cash users to exit ‘over the coming days’",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-17-nebraska-sues-crypto-com-underdog-prediction-markets-455872": {
+      "processed_at": "2026-12-17T06:52:19.671383+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Nebraska sues Crypto.com and Underdog prediction markets over sports contracts",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-16-btc-holders-reducing-quantum-exposure-ai-research-impractical-break-bitcoin-cryptography-more-crypto-news-455864": {
+      "processed_at": "2026-12-17T06:52:19.671431+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "BTC holders are reducing their quantum exposure, AI research claims impractical way to break Bitcoin’s cryptography, and more",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration": {
+      "processed_at": "2026-12-17T06:52:19.671469+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "source": "Cointelegraph"
     }
   }
 }
