@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next",
-      "title": "What happens if North Korea steals Wall Street's tokenized assets next",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nWhat happens if North Korea steals Wall Street's tokenized assets next\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T00:04:28.425993+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/regulation/2026-11-03-cz-calls-for-crypto-security-alliance-ai-driven-attacks-accelerate-binance-hack-432458",
       "title": "CZ calls for crypto security alliance as AI-driven attacks accelerate after Binance hack",
       "source": "The Block",
@@ -5014,10 +5005,19 @@
       "post_id": "399675602986936",
       "post_link": "https://app.binance.com/uni-qr/cpos/399675602986936?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next": {
+      "title": "What happens if North Korea steals Wall Street's tokenized assets next",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-17T06:52:40.614352+00:00",
+      "post_id": "399766161450521",
+      "post_link": "https://app.binance.com/uni-qr/cpos/399766161450521?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-17T00:44:11.663929+00:00",
+  "last_run_at": "2026-12-17T06:52:40.620287+00:00",
   "last_run_published_count": 1
 }
