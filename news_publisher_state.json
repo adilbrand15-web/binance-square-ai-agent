@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/03/south-korea-asks-its-biggest-banks-how-a-major-crypto-hack-would-hit-them",
-      "title": "South Korea asks its biggest banks how a major crypto hack would hit them",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nSouth Korea asks its biggest banks how a major crypto hack would hit them\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/03/south-korea-asks-its-biggest-banks-how-a-major-crypto-hack-would-hit-them\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-03T19:03:37.341633+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/03/what-happens-if-north-korea-steals-wall-street-s-tokenized-assets-next",
       "title": "What happens if North Korea steals Wall Street's tokenized assets next",
       "source": "CoinDesk",
@@ -3203,6 +3194,24 @@
       "post_text": "📰 Crypto News Update\n\nInitia hit with $3.5 million exploit in third attack in less than two months\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-16-initia-hit-with-3-5-million-exploit-third-attack-in-less-two-months-455821\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-16T18:39:21.673933+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity",
+      "title": "Drift Foundation says recovery efforts will continue despite Velocity closure",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nDrift Foundation says recovery efforts will continue despite Velocity closure\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/drift-frozen-crypto-assets-recovery-efforts-velocity\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T00:44:10.534316+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+      "title": "Robinhood seeks OCC national trust bank charter to provide crypto custody",
+      "source": "The Block",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nRobinhood seeks OCC national trust bank charter to provide crypto custody\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T00:44:10.534330+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -4996,10 +5005,19 @@
       "post_id": "399585946050850",
       "post_link": "https://app.binance.com/uni-qr/cpos/399585946050850?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/03/south-korea-asks-its-biggest-banks-how-a-major-crypto-hack-would-hit-them": {
+      "title": "South Korea asks its biggest banks how a major crypto hack would hit them",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-17T00:44:11.657480+00:00",
+      "post_id": "399675602986936",
+      "post_link": "https://app.binance.com/uni-qr/cpos/399675602986936?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-16T18:39:22.761838+00:00",
+  "last_run_at": "2026-12-17T00:44:11.663929+00:00",
   "last_run_published_count": 1
 }
