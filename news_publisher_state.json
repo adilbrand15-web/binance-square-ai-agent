@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/web3/2026-11-03-french-bank-credit-mutuel-arkea-exploited-zachxbt-432607",
-      "title": "French bank Crédit Mutuel Arkéa exploited for over $133 million, ZachXBT says",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nFrench bank Crédit Mutuel Arkéa exploited for over $133 million, ZachXBT says\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/web3/2026-11-03-french-bank-credit-mutuel-arkea-exploited-zachxbt-432607\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T06:50:46.529974+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/04/u-s-sanctioned-moscow-exchange-to-list-bitcoin-and-tether-s-usdt-in-december",
       "title": "U.S.-sanctioned Moscow Exchange to list bitcoin and Tether’s USDT in December",
       "source": "CoinDesk",
@@ -3239,6 +3230,51 @@
       "post_text": "📰 Crypto News Update\n\nEthereum earns top score in S&P Global blockchain risk report, Base ranks last\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-17T18:54:16.830498+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest",
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nNorth Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T22:39:51.609742+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap",
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBase forms quantum security group with Coinbase, Ledger and Uniswap\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap\n\n#CryptoRegulation #Uniswap #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T22:39:51.609753+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base",
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nS&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base\n\n#Ethereum #Solana #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T22:39:51.609756+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report",
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nJapan’s megabanks near stablecoin trading approval: Report\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T22:39:51.609758+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008",
+      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nBinance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008\n\n#Binance #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T22:39:51.609760+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5068,10 +5104,19 @@
       "post_id": "399943507567824",
       "post_link": "https://app.binance.com/uni-qr/cpos/399943507567824?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/web3/2026-11-03-french-bank-credit-mutuel-arkea-exploited-zachxbt-432607": {
+      "title": "French bank Crédit Mutuel Arkéa exploited for over $133 million, ZachXBT says",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-17T22:39:52.515256+00:00",
+      "post_id": "399998944936994",
+      "post_link": "https://app.binance.com/uni-qr/cpos/399998944936994?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-17T18:54:18.015313+00:00",
+  "last_run_at": "2026-12-17T22:39:52.520353+00:00",
   "last_run_published_count": 1
 }
