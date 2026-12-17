@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/04/jack-dorsey-s-block-faces-usd764-million-doj-settlement-as-bitcoin-profit-plunges-50",
-      "title": "Jack Dorsey's Block faces $764 million DOJ settlement as bitcoin profit plunges 50%",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nJack Dorsey's Block faces $764 million DOJ settlement as bitcoin profit plunges 50%\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/04/jack-dorsey-s-block-faces-usd764-million-doj-settlement-as-bitcoin-profit-plunges-50\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T06:50:46.529956+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/web3/2026-11-03-french-bank-credit-mutuel-arkea-exploited-zachxbt-432607",
       "title": "French bank Crédit Mutuel Arkéa exploited for over $133 million, ZachXBT says",
       "source": "The Block",
@@ -3203,6 +3194,51 @@
       "post_text": "📰 Crypto News Update\n\nCrypto ETFs face uncertain 2027 recovery after billions in US outflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/crypto-etfs-recovery-uncertain-2027\n\n#CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-17T13:58:45.786481+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation",
+      "title": "Russia, Brazil move to close gaps in crypto regulation",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nRussia, Brazil move to close gaps in crypto regulation\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T18:54:16.830471+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T18:54:16.830490+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis",
+      "title": "Crypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCrypto theft hits record $10B in 2026 as AI reshapes security threats: Chainalysis\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/crypto-theft-hits-record-10b-2026-ai-security-threats-chainalysis\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T18:54:16.830494+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates",
+      "title": "Bitcoin holds above $45K as tech stocks rally, ECB raises rates",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBitcoin holds above $45K as tech stocks rally, ECB raises rates\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitcoin-reclaims-45k-tech-stocks-rally-ecb-raises-rates\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T18:54:16.830496+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943",
+      "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nEthereum earns top score in S&P Global blockchain risk report, Base ranks last\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-17-ethereum-earns-top-score-sp-global-blockchain-risk-report-base-ranks-last-455943\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-17T18:54:16.830498+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5023,10 +5059,19 @@
       "post_id": "399870880891477",
       "post_link": "https://app.binance.com/uni-qr/cpos/399870880891477?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/04/jack-dorsey-s-block-faces-usd764-million-doj-settlement-as-bitcoin-profit-plunges-50": {
+      "title": "Jack Dorsey's Block faces $764 million DOJ settlement as bitcoin profit plunges 50%",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-17T18:54:18.009322+00:00",
+      "post_id": "399943507567824",
+      "post_link": "https://app.binance.com/uni-qr/cpos/399943507567824?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-17T13:58:46.904873+00:00",
+  "last_run_at": "2026-12-17T18:54:18.015313+00:00",
   "last_run_published_count": 1
 }
