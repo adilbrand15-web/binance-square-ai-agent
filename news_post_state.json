@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T18:53:49.841429+00:00",
+  "updated_at": "2026-12-17T22:39:36.183384+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13534,6 +13534,48 @@
       "status": "draft_created",
       "score": 7,
       "title": "Ethereum earns top score in S&P Global blockchain risk report, Base ranks last",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018": {
+      "processed_at": "2026-12-17T22:39:36.183079+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "JPMorgan says bitcoin positioning turns ‘extremely bearish’ amid quantum fears",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest": {
+      "processed_at": "2026-12-17T22:39:36.183293+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/base-forms-quantum-security-group-with-coinbase-ledger-and-uniswap": {
+      "processed_at": "2026-12-17T22:39:36.183319+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Base forms quantum security group with Coinbase, Ledger and Uniswap",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/sp-ranks-ethereum-lowest-risk-defi-lending-solana-base": {
+      "processed_at": "2026-12-17T22:39:36.183341+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "S&P ranks Ethereum lowest risk for DeFi lending, ahead of Solana and Base",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/japans-megabanks-stablecoin-trading-approval-report": {
+      "processed_at": "2026-12-17T22:39:36.183363+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Japan’s megabanks near stablecoin trading approval: Report",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008": {
+      "processed_at": "2026-12-17T22:39:36.183382+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
       "source": "The Block"
     }
   }
