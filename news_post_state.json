@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-17T22:39:36.183384+00:00",
+  "updated_at": "2026-12-18T01:56:00.586898+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13577,6 +13577,20 @@
       "score": 7,
       "title": "Binance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia": {
+      "processed_at": "2026-12-18T01:56:00.586740+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures": {
+      "processed_at": "2026-12-18T01:56:00.586893+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "source": "Cointelegraph"
     }
   }
 }
