@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T19:28:41.151126+00:00",
+  "updated_at": "2026-12-18T23:00:18.756618+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13710,6 +13710,55 @@
       "score": 7,
       "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
       "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-18-sec-staff-issues-no-action-letter-letting-equiniti-bullish-convert-shares-tokens-456203": {
+      "processed_at": "2026-12-18T23:00:18.756290+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "SEC staff issues no-action letter letting Equiniti, Bullish convert shares to tokens",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions": {
+      "processed_at": "2026-12-18T23:00:18.756349+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Binance restricts KuCoin transactions following EU sanctions",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch": {
+      "processed_at": "2026-12-18T23:00:18.756401+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-18-binance-adding-usdc-settled-perpetuals-chip-stocks-precious-metals-456186": {
+      "processed_at": "2026-12-18T23:00:18.756436+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Binance adds USDC-settled perpetuals for chip stocks, gold and silver",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers": {
+      "processed_at": "2026-12-18T23:00:18.756472+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations": {
+      "processed_at": "2026-12-18T23:00:18.756509+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization": {
+      "processed_at": "2026-12-18T23:00:18.756616+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
+      "source": "Cointelegraph"
     }
   }
 }
