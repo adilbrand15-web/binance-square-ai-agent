@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T01:56:00.586898+00:00",
+  "updated_at": "2026-12-18T07:48:34.295995+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13590,6 +13590,48 @@
       "status": "draft_created",
       "score": 10,
       "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074": {
+      "processed_at": "2026-12-18T07:48:34.295604+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Jack Dorsey’s Block to pay $964 million to settle DOJ anti-money laundering charges",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053": {
+      "processed_at": "2026-12-18T07:48:34.295736+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin developers publish revised ‘Waystone’ quantum upgrade proposal following community pushback",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-17-coinbase-ceo-brian-armstrong-declares-agentic-finance-456043": {
+      "processed_at": "2026-12-18T07:48:34.295851+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "‘No longer just a crypto company’: Coinbase CEO Brian Armstrong declares agentic finance as new strategy focus",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below": {
+      "processed_at": "2026-12-18T07:48:34.295936+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033": {
+      "processed_at": "2026-12-18T07:48:34.295969+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "JPMorgan says quantum fears turn bitcoin traders ‘extremely bearish’, Justin Drake warns of a more serious cryptographic attack, and more",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade": {
+      "processed_at": "2026-12-18T07:48:34.295992+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "source": "Cointelegraph"
     }
   }
