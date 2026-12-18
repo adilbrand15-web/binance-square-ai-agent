@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/04/u-s-sanctioned-moscow-exchange-to-list-bitcoin-and-tether-s-usdt-in-december",
-      "title": "U.S.-sanctioned Moscow Exchange to list bitcoin and Tether’s USDT in December",
-      "source": "CoinDesk",
-      "importance_score": 7,
-      "post_text": "📰 Crypto News Update\n\nU.S.-sanctioned Moscow Exchange to list bitcoin and Tether’s USDT in December\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/04/u-s-sanctioned-moscow-exchange-to-list-bitcoin-and-tether-s-usdt-in-december\n\n#Bitcoin #Ethereum #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T06:50:46.529981+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/rune-rallies-15-as-thorchain-restarts-most-swaps-after-outage",
       "title": "RUNE rallies 15% as THORChain restarts most swaps after halt",
       "source": "Cointelegraph",
@@ -3275,6 +3266,15 @@
       "post_text": "📰 Crypto News Update\n\nBinance lays out post-quantum plan with infrastructure upgrades, wallet migration and $10M funding\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-17-binance-post-quantum-plan-infrastructure-upgrades-wallet-migration-10m-funding-456008\n\n#Binance #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-17T22:39:51.609760+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures",
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBlock agrees to $964M penalty over Cash App anti-money laundering failures\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-18T01:56:16.991437+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5113,10 +5113,19 @@
       "post_id": "399998944936994",
       "post_link": "https://app.binance.com/uni-qr/cpos/399998944936994?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/04/u-s-sanctioned-moscow-exchange-to-list-bitcoin-and-tether-s-usdt-in-december": {
+      "title": "U.S.-sanctioned Moscow Exchange to list bitcoin and Tether’s USDT in December",
+      "source": "CoinDesk",
+      "importance_score": 7,
+      "published_at": "2026-12-18T01:56:17.887140+00:00",
+      "post_id": "400047217761837",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400047217761837?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-17T22:39:52.520353+00:00",
+  "last_run_at": "2026-12-18T01:56:17.897551+00:00",
   "last_run_published_count": 1
 }
