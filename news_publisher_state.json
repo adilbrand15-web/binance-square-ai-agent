@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/04/thorchain-s-rune-jumps-10-as-north-korean-hackers-resume-laundering-binance-loot",
-      "title": "THORChain's RUNE jumps 10% as North Korean hackers resume laundering Binance loot",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nTHORChain's RUNE jumps 10% as North Korean hackers resume laundering Binance loot\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/04/thorchain-s-rune-jumps-10-as-north-korean-hackers-resume-laundering-binance-loot\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T15:05:38.939319+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/crypto-market-recovery-grayscale-binance-hack-temporary-setback",
       "title": "Binance hack may be ‘temporary setback’ for crypto, Grayscale’s Pandl says",
       "source": "Cointelegraph",
@@ -3293,6 +3284,24 @@
       "post_text": "📰 Crypto News Update\n\nCrypto firms make case for flexibility in Ethereum’s quantum upgrade\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/crypto-firms-make-case-for-flexibility-in-ethereums-quantum-upgrade\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-18T07:48:48.105016+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt",
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nAave weighs $53M treasury contribution to clear Kelp debt on Ethereum\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-18T14:40:31.046976+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nFBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-18T14:40:31.046989+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5149,10 +5158,19 @@
       "post_id": "400133852775739",
       "post_link": "https://app.binance.com/uni-qr/cpos/400133852775739?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/04/thorchain-s-rune-jumps-10-as-north-korean-hackers-resume-laundering-binance-loot": {
+      "title": "THORChain's RUNE jumps 10% as North Korean hackers resume laundering Binance loot",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-18T14:40:32.090586+00:00",
+      "post_id": "400235036542172",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400235036542172?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-18T07:48:49.037988+00:00",
+  "last_run_at": "2026-12-18T14:40:32.098447+00:00",
   "last_run_published_count": 1
 }
