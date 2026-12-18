@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T07:48:34.295995+00:00",
+  "updated_at": "2026-12-18T14:40:09.921675+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13633,6 +13633,55 @@
       "score": 10,
       "title": "Crypto firms make case for flexibility in Ethereum’s quantum upgrade",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-18-standard-chartered-sticks-with-bullish-arbitrum-outlook-despite-crypto-selloff-456108": {
+      "processed_at": "2026-12-18T14:40:09.921267+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Standard Chartered sticks with bullish Arbitrum outlook despite crypto selloff",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-18-japan-tax-reporting-trust-type-stablecoins-456092": {
+      "processed_at": "2026-12-18T14:40:09.921400+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Japan’s ruling parties propose easing tax reporting for trust-type stablecoins, paving the way for open onchain circulation",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/perps-okx-22x-surge-europe-2026": {
+      "processed_at": "2026-12-18T14:40:09.921444+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "OKX credits regulated derivatives for its European volume surge",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093": {
+      "processed_at": "2026-12-18T14:40:09.921483+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Four dormant Bitcoin addresses move nearly $92 million in BTC for the first time in over a decade",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone": {
+      "processed_at": "2026-12-18T14:40:09.921526+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin developers unveil ‘Waystone’ to protect BTC from quantum theft",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/aave-weighs-treasury-contribution-clear-kelp-exploit-debt": {
+      "processed_at": "2026-12-18T14:40:09.921652+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Aave weighs $53M treasury contribution to clear Kelp debt on Ethereum",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080": {
+      "processed_at": "2026-12-18T14:40:09.921673+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "FBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion",
+      "source": "The Block"
     }
   }
 }
