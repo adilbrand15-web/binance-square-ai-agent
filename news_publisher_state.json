@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/crypto-market-recovery-grayscale-binance-hack-temporary-setback",
-      "title": "Binance hack may be ‘temporary setback’ for crypto, Grayscale’s Pandl says",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance hack may be ‘temporary setback’ for crypto, Grayscale’s Pandl says\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/crypto-market-recovery-grayscale-binance-hack-temporary-setback\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T15:05:38.939336+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/binance-hackers-move-81-stolen-solana-route-thorchain",
       "title": "Binance hackers move 81% of stolen Solana, route funds via THORChain",
       "source": "Cointelegraph",
@@ -3302,6 +3293,24 @@
       "post_text": "📰 Crypto News Update\n\nFBI says TraderTraitor used fake company to target crypto firms as North Korean thefts near $8 billion\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-18T14:40:31.046989+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara",
+      "title": "Bitget secures Dubai license for spot and margin crypto trading",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nBitget secures Dubai license for spot and margin crypto trading\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-18T19:29:01.984162+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159",
+      "title": "Ethereum developers dump 20 Hegota proposals to prioritize post-quantum security",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nEthereum developers dump 20 Hegota proposals to prioritize post-quantum security\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-18-ethereum-developers-dump-20-hegota-proposals-prioritize-post-quantum-security-456159\n\n#Ethereum #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-18T19:29:01.984180+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5167,10 +5176,19 @@
       "post_id": "400235036542172",
       "post_link": "https://app.binance.com/uni-qr/cpos/400235036542172?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/crypto-market-recovery-grayscale-binance-hack-temporary-setback": {
+      "title": "Binance hack may be ‘temporary setback’ for crypto, Grayscale’s Pandl says",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-18T19:29:03.006572+00:00",
+      "post_id": "400305942033158",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400305942033158?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-18T14:40:32.098447+00:00",
+  "last_run_at": "2026-12-18T19:29:03.013324+00:00",
   "last_run_published_count": 1
 }
