@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T18:06:06.982761+00:00",
+  "updated_at": "2026-12-19T21:34:42.311181+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13765,6 +13765,13 @@
       "status": "draft_created",
       "score": 6,
       "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215": {
+      "processed_at": "2026-12-19T21:34:42.311167+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
       "source": "The Block"
     }
   }
