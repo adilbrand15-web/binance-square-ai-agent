@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/04/wall-street-cuts-bitcoin-miner-price-targets-after-democrats-texas-win-threatens-ai-data-center-boom",
-      "title": "Wall Street rethinks AI data center boom as Texas election raises new risks",
-      "source": "CoinDesk",
-      "importance_score": 6,
-      "post_text": "📰 Crypto News Update\n\nWall Street rethinks AI data center boom as Texas election raises new risks\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/04/wall-street-cuts-bitcoin-miner-price-targets-after-democrats-texas-win-threatens-ai-data-center-boom\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T21:24:02.719960+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/04/crypto-s-washington-hopes-fade-but-grayscale-and-blackrock-see-growth-ahead",
       "title": "Crypto's Washington hopes fade, but Grayscale and BlackRock see growth ahead",
       "source": "CoinDesk",
@@ -3284,6 +3275,15 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-19T07:42:05.483266+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215",
+      "title": "Gala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nGala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-19T21:34:59.638677+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5203,10 +5203,19 @@
       "post_id": "400639529279726",
       "post_link": "https://app.binance.com/uni-qr/cpos/400639529279726?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/04/wall-street-cuts-bitcoin-miner-price-targets-after-democrats-texas-win-threatens-ai-data-center-boom": {
+      "title": "Wall Street rethinks AI data center boom as Texas election raises new risks",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "published_at": "2026-12-19T21:35:00.707167+00:00",
+      "post_id": "400690792748359",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400690792748359?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-19T18:06:25.210100+00:00",
+  "last_run_at": "2026-12-19T21:35:00.712050+00:00",
   "last_run_published_count": 1
 }
