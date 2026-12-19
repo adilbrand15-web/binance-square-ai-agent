@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/bitcoin-etf-shed-1-16-billion-bitwise-short-term-risk-off",
-      "title": "Bitcoin ETFs lose $1.16B as Bitwise calls selling ‘short-term’",
-      "source": "Cointelegraph",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs lose $1.16B as Bitwise calls selling ‘short-term’\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-etf-shed-1-16-billion-bitwise-short-term-risk-off\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T15:05:38.939350+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/markets/2026-11-04-bitcoin-price-midterm-elections-binance-hack-recovery-433030",
       "title": "Bitcoin rebounds past $80,000 as markets shrug off midterms and Binance hack",
       "source": "The Block",
@@ -3302,6 +3293,15 @@
       "post_text": "📰 Crypto News Update\n\nSEC staff grants relief for Bullish, Equiniti stock tokenization\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-18T23:00:44.033301+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197",
+      "title": "Bitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more",
+      "source": "The Block",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nBitcoin’s ‘Waystone’ quantum plan drops Tripwire, old BTC wallets move $92 million, and more\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/the-daily/2026-12-19-bitcoin-waystone-quantum-plan-drops-tripwireold-btc-wallets-move-92-million-more-crypto-news-456197\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-19T07:42:05.483266+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5194,10 +5194,19 @@
       "post_id": "400401780462135",
       "post_link": "https://app.binance.com/uni-qr/cpos/400401780462135?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/bitcoin-etf-shed-1-16-billion-bitwise-short-term-risk-off": {
+      "title": "Bitcoin ETFs lose $1.16B as Bitwise calls selling ‘short-term’",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "published_at": "2026-12-19T07:42:06.595452+00:00",
+      "post_id": "400486098900278",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400486098900278?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-19T01:59:01.080672+00:00",
+  "last_run_at": "2026-12-19T07:42:06.602855+00:00",
   "last_run_published_count": 1
 }
