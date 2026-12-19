@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/bitcoin-bounces-from-7-week-low-under-76k-as-democrats-eye-congress-sweep",
-      "title": "Bitcoin bounces from 7-week low under $76K as Democrats sweep Congress",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin bounces from 7-week low under $76K as Democrats sweep Congress\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-bounces-from-7-week-low-under-76k-as-democrats-eye-congress-sweep\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T15:05:38.939347+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/bitcoin-etf-shed-1-16-billion-bitwise-short-term-risk-off",
       "title": "Bitcoin ETFs lose $1.16B as Bitwise calls selling ‘short-term’",
       "source": "Cointelegraph",
@@ -5194,10 +5185,19 @@
       "post_id": "400357972080254",
       "post_link": "https://app.binance.com/uni-qr/cpos/400357972080254?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/bitcoin-bounces-from-7-week-low-under-76k-as-democrats-eye-congress-sweep": {
+      "title": "Bitcoin bounces from 7-week low under $76K as Democrats sweep Congress",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-19T01:59:01.044123+00:00",
+      "post_id": "400401780462135",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400401780462135?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-18T23:00:45.642232+00:00",
+  "last_run_at": "2026-12-19T01:59:01.080672+00:00",
   "last_run_published_count": 1
 }
