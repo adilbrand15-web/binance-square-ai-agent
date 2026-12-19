@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-04-coinbase-security-cold-storage-binance-hack-432880",
-      "title": "Coinbase says 99% of customer assets sit in cold storage after Binance’s $6.3 billion breach",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nCoinbase says 99% of customer assets sit in cold storage after Binance’s $6.3 billion breach\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-11-04-coinbase-security-cold-storage-binance-hack-432880\n\n#Binance #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-04T21:24:02.719955+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/04/wall-street-cuts-bitcoin-miner-price-targets-after-democrats-texas-win-threatens-ai-data-center-boom",
       "title": "Wall Street rethinks AI data center boom as Texas election raises new risks",
       "source": "CoinDesk",
@@ -5203,10 +5194,19 @@
       "post_id": "400576923616164",
       "post_link": "https://app.binance.com/uni-qr/cpos/400576923616164?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/ecosystems/2026-11-04-coinbase-security-cold-storage-binance-hack-432880": {
+      "title": "Coinbase says 99% of customer assets sit in cold storage after Binance’s $6.3 billion breach",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-19T18:06:25.203353+00:00",
+      "post_id": "400639529279726",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400639529279726?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-19T13:51:40.615063+00:00",
+  "last_run_at": "2026-12-19T18:06:25.210100+00:00",
   "last_run_published_count": 1
 }
