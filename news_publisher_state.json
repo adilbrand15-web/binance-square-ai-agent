@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/markets/2026-11-04-bitcoin-price-midterm-elections-binance-hack-recovery-433030",
-      "title": "Bitcoin rebounds past $80,000 as markets shrug off midterms and Binance hack",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin rebounds past $80,000 as markets shrug off midterms and Binance hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-11-04-bitcoin-price-midterm-elections-binance-hack-recovery-433030\n\n#Bitcoin #Binance #CryptoSecurity #CryptoNews #Cryptocurrency",
-      "added_at": "2026-11-04T21:24:02.719937+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/ecosystems/2026-11-04-coinbase-security-cold-storage-binance-hack-432880",
       "title": "Coinbase says 99% of customer assets sit in cold storage after Binance’s $6.3 billion breach",
       "source": "The Block",
@@ -5203,10 +5194,19 @@
       "post_id": "400486098900278",
       "post_link": "https://app.binance.com/uni-qr/cpos/400486098900278?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/markets/2026-11-04-bitcoin-price-midterm-elections-binance-hack-recovery-433030": {
+      "title": "Bitcoin rebounds past $80,000 as markets shrug off midterms and Binance hack",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-19T13:51:40.608926+00:00",
+      "post_id": "400576923616164",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400576923616164?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-19T07:42:06.602855+00:00",
+  "last_run_at": "2026-12-19T13:51:40.615063+00:00",
   "last_run_published_count": 1
 }
