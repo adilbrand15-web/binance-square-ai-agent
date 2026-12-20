@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/04/crypto-s-washington-hopes-fade-but-grayscale-and-blackrock-see-growth-ahead",
-      "title": "Crypto's Washington hopes fade, but Grayscale and BlackRock see growth ahead",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nCrypto's Washington hopes fade, but Grayscale and BlackRock see growth ahead\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/04/crypto-s-washington-hopes-fade-but-grayscale-and-blackrock-see-growth-ahead\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T01:38:40.410586+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/bitmart-hack-security-staffing-crypto-exchange-restructuring",
       "title": "BitMart founder says security team ‘severely understaffed’ after new hack",
       "source": "Cointelegraph",
@@ -3284,6 +3275,15 @@
       "post_text": "📰 Crypto News Update\n\nGala Games hacker nets $4.5 million in exploit that researcher links to recent Fusionist attack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-19-gala-games-hacker-nets-4-5-million-in-exploit-that-researcher-links-to-recent-fusionist-attack-456215\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-19T21:34:59.638677+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225",
+      "title": "Audited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nAudited DeFi protocols Panoptic and EVAA lose over $1.5 million in separate exploits\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-19-audited-defi-protocols-panoptic-and-evaa-lose-over-1-5-million-in-separate-exploits-456225\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-20T00:29:13.875006+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5212,10 +5212,19 @@
       "post_id": "400690792748359",
       "post_link": "https://app.binance.com/uni-qr/cpos/400690792748359?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/04/crypto-s-washington-hopes-fade-but-grayscale-and-blackrock-see-growth-ahead": {
+      "title": "Crypto's Washington hopes fade, but Grayscale and BlackRock see growth ahead",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-20T00:29:14.974994+00:00",
+      "post_id": "400733613453700",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400733613453700?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-19T21:35:00.712050+00:00",
+  "last_run_at": "2026-12-20T00:29:14.982946+00:00",
   "last_run_published_count": 1
 }
