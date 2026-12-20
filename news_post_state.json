@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T11:38:51.854407+00:00",
+  "updated_at": "2026-12-20T16:50:11.574510+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13800,6 +13800,27 @@
       "status": "draft_created",
       "score": 6,
       "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-20-senate-confirms-sec-cftc-commissioners-crypto-prediction-markets-oversight-looms-451179": {
+      "processed_at": "2026-12-20T16:50:11.574364+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Senate confirms SEC and CFTC commissioners as crypto, prediction markets oversight looms",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals": {
+      "processed_at": "2026-12-20T16:50:11.574444+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "How the fight against financial crime is helping criminals",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters": {
+      "processed_at": "2026-12-20T16:50:11.574503+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Microsoft accelerates post-quantum encryption development: Reuters",
       "source": "Cointelegraph"
     }
   }
