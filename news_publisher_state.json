@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/india-warns-ai-powered-hackers-targeting-crypto-exchanges-at-machine-speed",
-      "title": "India warns AI-powered hackers targeting crypto exchanges at ‘machine speed’",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nIndia warns AI-powered hackers targeting crypto exchanges at ‘machine speed’\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/india-warns-ai-powered-hackers-targeting-crypto-exchanges-at-machine-speed\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T08:57:43.586143+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/polygon-hard-fork-binance-polymarket-6-8m-hack-recovery",
       "title": "Binance, Polymarket seek Polygon hard fork to recover $6.8M in stolen crypto",
       "source": "Cointelegraph",
@@ -5230,10 +5221,19 @@
       "post_id": "400898253605701",
       "post_link": "https://app.binance.com/uni-qr/cpos/400898253605701?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/india-warns-ai-powered-hackers-targeting-crypto-exchanges-at-machine-speed": {
+      "title": "India warns AI-powered hackers targeting crypto exchanges at ‘machine speed’",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-20T16:50:30.747081+00:00",
+      "post_id": "400974768595482",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400974768595482?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-20T11:39:10.386156+00:00",
+  "last_run_at": "2026-12-20T16:50:30.756766+00:00",
   "last_run_published_count": 1
 }
