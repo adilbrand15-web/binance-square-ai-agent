@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/bitmart-hack-security-staffing-crypto-exchange-restructuring",
-      "title": "BitMart founder says security team ‘severely understaffed’ after new hack",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitMart founder says security team ‘severely understaffed’ after new hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitmart-hack-security-staffing-crypto-exchange-restructuring\n\n#CryptoRegulation #CryptoSecurity #FederalReserve #CryptoNews #Cryptocurrency",
-      "added_at": "2026-11-05T01:38:40.410603+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/policy/2026/11/04/tokenization-and-stablecoins-may-weather-democrats-sweep-as-broader-crypto-rules-face-uncertainty",
       "title": "Tokenization and stablecoins may weather Democrats' sweep as broader crypto rules face uncertainty",
       "source": "CoinDesk",
@@ -5221,10 +5212,19 @@
       "post_id": "400733613453700",
       "post_link": "https://app.binance.com/uni-qr/cpos/400733613453700?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/bitmart-hack-security-staffing-crypto-exchange-restructuring": {
+      "title": "BitMart founder says security team ‘severely understaffed’ after new hack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-20T05:32:41.630836+00:00",
+      "post_id": "400808187901985",
+      "post_link": "https://app.binance.com/uni-qr/cpos/400808187901985?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-20T00:29:14.982946+00:00",
+  "last_run_at": "2026-12-20T05:32:41.638701+00:00",
   "last_run_published_count": 1
 }
