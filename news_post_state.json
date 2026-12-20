@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T16:50:11.574510+00:00",
+  "updated_at": "2026-12-20T20:27:20.441205+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13822,6 +13822,20 @@
       "score": 1,
       "title": "Microsoft accelerates post-quantum encryption development: Reuters",
       "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything": {
+      "processed_at": "2026-12-20T20:27:20.441109+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-20-bitcoin-developers-clash-over-hashstone-quantum-upgrade-as-waystone-co-author-warns-of-systemic-risk-456236": {
+      "processed_at": "2026-12-20T20:27:20.441198+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin developers clash over Hashstone quantum upgrade as Waystone co-author warns of ‘systemic risk’",
+      "source": "The Block"
     }
   }
 }
