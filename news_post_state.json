@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T11:39:45.187898+00:00",
+  "updated_at": "2026-12-21T20:48:19.714453+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13898,6 +13898,111 @@
       "status": "draft_created",
       "score": 10,
       "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders": {
+      "processed_at": "2026-12-21T20:48:19.713659+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "JPMorgan extends blockchain deposit services to Japanese lenders",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-21-house-passes-bill-banning-prediction-market-bets-war-death-trump-desk-456425": {
+      "processed_at": "2026-12-21T20:48:19.713732+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "House passes bill banning prediction market bets on war and death, sending it to Trump’s desk",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses": {
+      "processed_at": "2026-12-21T20:48:19.713837+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/deals/2026-12-21-arch-network-acquires-crypto-quant-trading-firm-velox-35-million-deal-valuing-arch-200-million-456339": {
+      "processed_at": "2026-12-21T20:48:19.713918+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Arch Network acquires crypto quant trading firm Velox for $35 million in deal valuing Arch at $200 million",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-21-tom-lees-bitmine-reaches-5-of-ethereum-supply-goal-after-17-months-of-relentless-buying-456310": {
+      "processed_at": "2026-12-21T20:48:19.714099+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Tom Lee’s Bitmine reaches 5% of Ethereum supply goal after 17 months of relentless buying",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-21-moonpay-visa-stablecoin-debit-cards-hires-former-kulipa-execs-456292": {
+      "processed_at": "2026-12-21T20:48:19.714136+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "MoonPay to roll out stablecoin-linked Visa debit cards in January, hires former Kulipa execs",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support": {
+      "processed_at": "2026-12-21T20:48:19.714173+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Aptos community approves post-quantum signatures with 100% support",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million": {
+      "processed_at": "2026-12-21T20:48:19.714209+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-21-michael-saylor-cracking-bitcoin-keys-takes-4-quadrillion-years-opposes-mandatory-post-quantum-upgrades-456273": {
+      "processed_at": "2026-12-21T20:48:19.714249+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Saylor says cracking Bitcoin keys takes 4 quadrillion years, opposes mandatory post-quantum upgrades",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin": {
+      "processed_at": "2026-12-21T20:48:19.714318+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges": {
+      "processed_at": "2026-12-21T20:48:19.714391+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325": {
+      "processed_at": "2026-12-21T20:48:19.714408+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade": {
+      "processed_at": "2026-12-21T20:48:19.714424+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards": {
+      "processed_at": "2026-12-21T20:48:19.714438+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment": {
+      "processed_at": "2026-12-21T20:48:19.714451+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
       "source": "Cointelegraph"
     }
   }
