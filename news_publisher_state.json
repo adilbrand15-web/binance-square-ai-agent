@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/05/what-is-tradertraitor-the-hacking-squad-behind-the-usd6-3-billion-binance-heist",
-      "title": "What is TraderTraitor, the hacking squad behind the $6.3 billion Binance heist",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nWhat is TraderTraitor, the hacking squad behind the $6.3 billion Binance heist\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/05/what-is-tradertraitor-the-hacking-squad-behind-the-usd6-3-billion-binance-heist\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T17:13:44.390573+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/05/gate-ceo-says-crypto-exchanges-must-prove-they-can-survive-a-hack-like-binance-s",
       "title": "Gate CEO says crypto exchanges must prove they can survive a hack like Binance’s",
       "source": "CoinDesk",
@@ -3257,6 +3248,24 @@
       "post_text": "📰 Crypto News Update\n\nMicrosoft CEO warns AI risks tipping the scales in favor of hackers\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-21T03:59:02.998138+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows",
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin slips below $46k after $900M in weekly ETF outflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T11:40:25.796968+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion",
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitget secures MiCA license in Austria, eyes European expansion\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitget-mica-austria-european-expansion\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T11:40:25.796988+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5248,10 +5257,19 @@
       "post_id": "401139072906870",
       "post_link": "https://app.binance.com/uni-qr/cpos/401139072906870?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/05/what-is-tradertraitor-the-hacking-squad-behind-the-usd6-3-billion-binance-heist": {
+      "title": "What is TraderTraitor, the hacking squad behind the $6.3 billion Binance heist",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-21T11:40:26.782019+00:00",
+      "post_id": "401252461297725",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401252461297725?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-21T03:59:04.096341+00:00",
+  "last_run_at": "2026-12-21T11:40:26.788452+00:00",
   "last_run_published_count": 1
 }
