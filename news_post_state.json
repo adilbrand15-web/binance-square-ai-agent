@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T03:58:39.897918+00:00",
+  "updated_at": "2026-12-21T11:39:45.187898+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -13856,6 +13856,48 @@
       "status": "draft_created",
       "score": 10,
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations": {
+      "processed_at": "2026-12-21T11:39:45.187559+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "US Senate confirms four new SEC, CFTC commissioners",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264": {
+      "processed_at": "2026-12-21T11:39:45.187707+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Ethereum OG moves $152 million in ETH after six years of dormancy",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255": {
+      "processed_at": "2026-12-21T11:39:45.187756+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "South Korea’s Kakao Pay partners with Coinbase on won stablecoin push",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate": {
+      "processed_at": "2026-12-21T11:39:45.187801+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows": {
+      "processed_at": "2026-12-21T11:39:45.187880+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitget-mica-austria-european-expansion": {
+      "processed_at": "2026-12-21T11:39:45.187896+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitget secures MiCA license in Austria, eyes European expansion",
       "source": "Cointelegraph"
     }
   }
