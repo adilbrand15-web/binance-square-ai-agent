@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/05/trump-media-moves-usd434-million-in-bitcoin-to-crypto-com-blockchain-data-show",
-      "title": "Trump Media moves $342 million in bitcoin to Crypto.com, blockchain data show",
-      "source": "CoinDesk",
-      "importance_score": 6,
-      "post_text": "📰 Crypto News Update\n\nTrump Media moves $342 million in bitcoin to Crypto.com, blockchain data show\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/05/trump-media-moves-usd434-million-in-bitcoin-to-crypto-com-blockchain-data-show\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T08:57:43.586166+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/05/what-is-tradertraitor-the-hacking-squad-behind-the-usd6-3-billion-binance-heist",
       "title": "What is TraderTraitor, the hacking squad behind the $6.3 billion Binance heist",
       "source": "CoinDesk",
@@ -3257,6 +3248,15 @@
       "post_text": "📰 Crypto News Update\n\nAttacker mints two septillion fake DOGE on doge.gay bridge, walks off with $5 million\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/defi/2026-12-20-attacker-mints-two-septillion-fake-doge-on-doge-gay-bridge-walks-off-with-5-million-456245\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-20T23:46:45.836445+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers",
+      "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nMicrosoft CEO warns AI risks tipping the scales in favor of hackers\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T03:59:02.998138+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5239,10 +5239,19 @@
       "post_id": "401077071323024",
       "post_link": "https://app.binance.com/uni-qr/cpos/401077071323024?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/05/trump-media-moves-usd434-million-in-bitcoin-to-crypto-com-blockchain-data-show": {
+      "title": "Trump Media moves $342 million in bitcoin to Crypto.com, blockchain data show",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "published_at": "2026-12-21T03:59:04.087405+00:00",
+      "post_id": "401139072906870",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401139072906870?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-20T23:46:46.970057+00:00",
+  "last_run_at": "2026-12-21T03:59:04.096341+00:00",
   "last_run_published_count": 1
 }
