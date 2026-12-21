@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/05/gate-ceo-says-crypto-exchanges-must-prove-they-can-survive-a-hack-like-binance-s",
-      "title": "Gate CEO says crypto exchanges must prove they can survive a hack like Binance’s",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nGate CEO says crypto exchanges must prove they can survive a hack like Binance’s\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/05/gate-ceo-says-crypto-exchanges-must-prove-they-can-survive-a-hack-like-binance-s\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T17:13:44.390593+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/bitcoin-ether-etfs-turn-green-post-election-rebound",
       "title": "Bitcoin, Ether ETFs draw $128M as crypto rebounds after midterms",
       "source": "Cointelegraph",
@@ -3266,6 +3257,51 @@
       "post_text": "📰 Crypto News Update\n\nBitget secures MiCA license in Austria, eyes European expansion\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitget-mica-austria-european-expansion\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-21T11:40:25.796988+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges",
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nTAC bridge suffers 3rd security breach of 2026 as token plunges 88%\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T20:48:57.483949+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325",
+      "title": "Hong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nHong Kong tells crypto brokers to tighten security or halt withdrawals following string of hacks\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-12-21-hong-kong-crypto-brokers-tighten-security-halt-withdrawals-following-string-hacks-456325\n\n#CryptoRegulation #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T20:48:57.483969+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade",
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBitcoin falls toward $45K as Iran vows to break US naval blockade\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T20:48:57.483973+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards",
+      "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nHong Kong tells crypto brokers to halt withdrawals unless they meet safeguards\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T20:48:57.483975+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment",
+      "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nBlackRock, VanEck funds rank highest in Solana token risk assessment\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment\n\n#Solana #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-21T20:48:57.483977+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5266,10 +5302,19 @@
       "post_id": "401252461297725",
       "post_link": "https://app.binance.com/uni-qr/cpos/401252461297725?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/05/gate-ceo-says-crypto-exchanges-must-prove-they-can-survive-a-hack-like-binance-s": {
+      "title": "Gate CEO says crypto exchanges must prove they can survive a hack like Binance’s",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-21T20:48:58.466105+00:00",
+      "post_id": "401387267426853",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401387267426853?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-21T11:40:26.788452+00:00",
+  "last_run_at": "2026-12-21T20:48:58.472251+00:00",
   "last_run_published_count": 1
 }
