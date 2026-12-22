@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T02:33:06.700255+00:00",
+  "updated_at": "2026-12-22T09:50:17.744901+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14045,6 +14045,27 @@
       "status": "draft_created",
       "score": 9,
       "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows": {
+      "processed_at": "2026-12-22T09:50:17.744849+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446": {
+      "processed_at": "2026-12-22T09:50:17.744883+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger": {
+      "processed_at": "2026-12-22T09:50:17.744898+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
       "source": "Cointelegraph"
     }
   }
