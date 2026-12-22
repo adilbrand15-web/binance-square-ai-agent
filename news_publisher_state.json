@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/business/2026/11/05/mercado-bitcoin-hack-continued-hours-after-exchange-said-attack-was-contained-report-finds",
-      "title": "Mercado Bitcoin hack continued hours after exchange said attack was contained, report finds",
-      "source": "CoinDesk",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nMercado Bitcoin hack continued hours after exchange said attack was contained, report finds\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/business/2026/11/05/mercado-bitcoin-hack-continued-hours-after-exchange-said-attack-was-contained-report-finds\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T17:13:44.390603+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/magazine/asian-crypto-exchanges-bunker-down-as-hacks-surge-asia-express",
       "title": "Asian crypto exchanges batten down the hatches as hacks surge: Asia Express",
       "source": "Cointelegraph",
@@ -3338,6 +3329,15 @@
       "post_text": "📰 Crypto News Update\n\nBitGo wins $100M ruling against Galaxy Digital over failed merger\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-22T09:50:38.557141+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027",
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nStacks moves up post-quantum upgrade target to Q1 2027\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-22T17:23:44.384190+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5365,10 +5365,19 @@
       "post_id": "401579374229113",
       "post_link": "https://app.binance.com/uni-qr/cpos/401579374229113?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/business/2026/11/05/mercado-bitcoin-hack-continued-hours-after-exchange-said-attack-was-contained-report-finds": {
+      "title": "Mercado Bitcoin hack continued hours after exchange said attack was contained, report finds",
+      "source": "CoinDesk",
+      "importance_score": 9,
+      "published_at": "2026-12-22T17:23:45.470649+00:00",
+      "post_id": "401690727858880",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401690727858880?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-22T09:50:39.527605+00:00",
+  "last_run_at": "2026-12-22T17:23:45.487714+00:00",
   "last_run_published_count": 1
 }
