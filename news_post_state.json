@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T09:50:17.744901+00:00",
+  "updated_at": "2026-12-22T17:23:23.046890+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14066,6 +14066,69 @@
       "status": "draft_created",
       "score": 6,
       "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-22-cftc-sues-california-rob-bonta-warns-kalshi-crackdown-could-spark-liquidity-crisis-456593": {
+      "processed_at": "2026-12-22T17:23:23.046432+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "CFTC sues California and AG Rob Bonta, warns Kalshi crackdown could ‘spark a liquidity crisis’",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal": {
+      "processed_at": "2026-12-22T17:23:23.046508+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov": {
+      "processed_at": "2026-12-22T17:23:23.046595+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining": {
+      "processed_at": "2026-12-22T17:23:23.046639+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/banks-vs-crypto-ai-quantum-threats": {
+      "processed_at": "2026-12-22T17:23:23.046680+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Banks vs crypto: Who is more resilient to AI and quantum threats?",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/south-korea-bitmax-sell-551-5-btc": {
+      "processed_at": "2026-12-22T17:23:23.046720+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "South Korea’s top Bitcoin treasury firm plans to sell all its Bitcoin",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch": {
+      "processed_at": "2026-12-22T17:23:23.046758+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Eclipse announces wind-down 2 years after mainnet launch",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs": {
+      "processed_at": "2026-12-22T17:23:23.046800+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027": {
+      "processed_at": "2026-12-22T17:23:23.046871+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
       "source": "Cointelegraph"
     }
   }
