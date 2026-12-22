@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T20:48:19.714453+00:00",
+  "updated_at": "2026-12-22T02:33:06.700255+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14003,6 +14003,48 @@
       "status": "draft_created",
       "score": 6,
       "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitcoin-wallet-provider-casa-warns-of-phishing-after-customer-data-breach": {
+      "processed_at": "2026-12-22T02:33:06.699907+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459": {
+      "processed_at": "2026-12-22T02:33:06.700068+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "DOJ shuts down 48 websites allegedly tied to crypto Ponzi-style scheme",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death": {
+      "processed_at": "2026-12-22T02:33:06.700115+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "US Congress passes bill to ban prediction market bets on war, death",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bangladesh-banks-begin-restoring-online-services-after-cyberattack-fears": {
+      "processed_at": "2026-12-22T02:33:06.700223+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bangladesh banks begin restoring online services after cyberattack fears",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks": {
+      "processed_at": "2026-12-22T02:33:06.700238+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade": {
+      "processed_at": "2026-12-22T02:33:06.700253+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
       "source": "Cointelegraph"
     }
   }
