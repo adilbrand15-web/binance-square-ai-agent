@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T17:23:23.046890+00:00",
+  "updated_at": "2026-12-22T22:17:04.858728+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14129,6 +14129,48 @@
       "status": "draft_created",
       "score": 7,
       "title": "Stacks moves up post-quantum upgrade target to Q1 2027",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-22-zcash-surges-25-bitcoin-edges-higher-after-anthropic-publishes-post-quantum-research-notes-456611": {
+      "processed_at": "2026-12-22T22:17:04.858352+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Zcash surges 25%, bitcoin edges higher after Anthropic publishes post-quantum research notes",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows": {
+      "processed_at": "2026-12-22T22:17:04.858428+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report": {
+      "processed_at": "2026-12-22T22:17:04.858489+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover": {
+      "processed_at": "2026-12-22T22:17:04.858539+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act": {
+      "processed_at": "2026-12-22T22:17:04.858586+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data": {
+      "processed_at": "2026-12-22T22:17:04.858723+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
       "source": "Cointelegraph"
     }
   }
