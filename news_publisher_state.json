@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/magazine/asian-crypto-exchanges-bunker-down-as-hacks-surge-asia-express",
-      "title": "Asian crypto exchanges batten down the hatches as hacks surge: Asia Express",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nAsian crypto exchanges batten down the hatches as hacks surge: Asia Express\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/asian-crypto-exchanges-bunker-down-as-hacks-surge-asia-express\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T22:45:51.527939+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/markets/2026-11-05-bitcoin-erases-post-election-gains-wall-street-selloff-liquidations-435434",
       "title": "Bitcoin erases post-election gains as Wall Street selloff triggers over $1 billion in crypto liquidations",
       "source": "The Block",
@@ -3338,6 +3329,15 @@
       "post_text": "📰 Crypto News Update\n\nStacks moves up post-quantum upgrade target to Q1 2027\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/stacks-quantum-resistant-bitcoin-transactions-q1-2027\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-22T17:23:44.384190+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data",
+      "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin holds near $45K as chip stocks fall, investors await US inflation data\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-22T22:17:52.707502+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5374,10 +5374,19 @@
       "post_id": "401690727858880",
       "post_link": "https://app.binance.com/uni-qr/cpos/401690727858880?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/magazine/asian-crypto-exchanges-bunker-down-as-hacks-surge-asia-express": {
+      "title": "Asian crypto exchanges batten down the hatches as hacks surge: Asia Express",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-22T22:17:53.620877+00:00",
+      "post_id": "401763014775208",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401763014775208?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-22T17:23:45.487714+00:00",
+  "last_run_at": "2026-12-22T22:17:53.627607+00:00",
   "last_run_published_count": 1
 }
