@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/business/2026-11-05-anchorage-digital-seeks-cftc-swap-dealer-registration-for-crypto-options-business-434437",
-      "title": "Anchorage Digital seeks CFTC swap dealer registration for crypto options business",
-      "source": "The Block",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nAnchorage Digital seeks CFTC swap dealer registration for crypto options business\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-11-05-anchorage-digital-seeks-cftc-swap-dealer-registration-for-crypto-options-business-434437\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T17:13:44.390601+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/business/2026/11/05/mercado-bitcoin-hack-continued-hours-after-exchange-said-attack-was-contained-report-finds",
       "title": "Mercado Bitcoin hack continued hours after exchange said attack was contained, report finds",
       "source": "CoinDesk",
@@ -3320,6 +3311,33 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin falls toward $45K as Iran vows to break US naval blockade\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-22T02:33:23.550557+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows",
+      "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nEther ETFs notch 3-day inflow streak as Bitcoin outflows resume\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows\n\n#Bitcoin #Ethereum #CryptoETF #CryptoNews #Cryptocurrency",
+      "added_at": "2026-12-22T09:50:38.557124+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446",
+      "title": "Strategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nStrategy’s Saylor warns against rushing Bitcoin’s quantum upgrade, Ethereum OG moves $152 million, and more\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/the-daily/2026-12-21-strategys-saylor-bitcoin-quantum-upgrade-ethereum-og-moves-152-million-more-crypto-news-456446\n\n#Bitcoin #Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-22T09:50:38.557138+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger",
+      "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nBitGo wins $100M ruling against Galaxy Digital over failed merger\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-22T09:50:38.557141+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5338,10 +5356,19 @@
       "post_id": "401471915732033",
       "post_link": "https://app.binance.com/uni-qr/cpos/401471915732033?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/business/2026-11-05-anchorage-digital-seeks-cftc-swap-dealer-registration-for-crypto-options-business-434437": {
+      "title": "Anchorage Digital seeks CFTC swap dealer registration for crypto options business",
+      "source": "The Block",
+      "importance_score": 9,
+      "published_at": "2026-12-22T09:50:39.522426+00:00",
+      "post_id": "401579374229113",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401579374229113?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-22T02:33:24.566293+00:00",
+  "last_run_at": "2026-12-22T09:50:39.527605+00:00",
   "last_run_published_count": 1
 }
