@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/markets/2026-11-05-bitcoin-erases-post-election-gains-wall-street-selloff-liquidations-435434",
-      "title": "Bitcoin erases post-election gains as Wall Street selloff triggers over $1 billion in crypto liquidations",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin erases post-election gains as Wall Street selloff triggers over $1 billion in crypto liquidations\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-11-05-bitcoin-erases-post-election-gains-wall-street-selloff-liquidations-435434\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-05T22:45:51.527955+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/fed-occ-check-us-banks-binance-hack-security-risks",
       "title": "Fed, OCC check US banks after Binance hack as experts flag security risks",
       "source": "Cointelegraph",
@@ -5383,10 +5374,19 @@
       "post_id": "401763014775208",
       "post_link": "https://app.binance.com/uni-qr/cpos/401763014775208?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/markets/2026-11-05-bitcoin-erases-post-election-gains-wall-street-selloff-liquidations-435434": {
+      "title": "Bitcoin erases post-election gains as Wall Street selloff triggers over $1 billion in crypto liquidations",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-23T02:43:15.989244+00:00",
+      "post_id": "401828232599991",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401828232599991?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-22T22:17:53.627607+00:00",
+  "last_run_at": "2026-12-23T02:43:16.000817+00:00",
   "last_run_published_count": 1
 }
