@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T02:42:53.594602+00:00",
+  "updated_at": "2026-12-23T09:34:20.784588+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14185,6 +14185,34 @@
       "status": "ignored_low_importance",
       "score": 1,
       "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/china-hardware-sales-crypto-mining-ban": {
+      "processed_at": "2026-12-23T09:34:20.784340+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "China takes another swing at Bitcoin mining, this time targets rig production",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-23-us-lawmakers-press-financial-firms-quantum-readiness-456632": {
+      "processed_at": "2026-12-23T09:34:20.784413+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "‘No-fail mission’: US lawmakers press financial and crypto firms on quantum readiness",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/newsletters/the-daily/2026-12-23-zcash-bitcoin-jump-anthropic-cryptography-research-circle-300-million-variational-more-crypto-news-456621": {
+      "processed_at": "2026-12-23T09:34:20.784462+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Zcash, bitcoin jump after Anthropic publishes cryptography research, Circle bets $300 million on Variational, and more",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas": {
+      "processed_at": "2026-12-23T09:34:20.784585+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Governments take services offline as AI hackers threaten Christmas",
       "source": "Cointelegraph"
     }
   }
