@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T22:17:04.858728+00:00",
+  "updated_at": "2026-12-23T02:42:53.594602+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14171,6 +14171,20 @@
       "status": "draft_created",
       "score": 10,
       "title": "Bitcoin holds near $45K as chip stocks fall, investors await US inflation data",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/us-lawmakers-urge-crypto-banks-to-go-post-quantum-in-no-fail-mission": {
+      "processed_at": "2026-12-23T02:42:53.594534+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "US lawmakers urge crypto, banks to go post-quantum in ‘no-fail mission’",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident": {
+      "processed_at": "2026-12-23T02:42:53.594596+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
       "source": "Cointelegraph"
     }
   }
