@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T17:00:30.721756+00:00",
+  "updated_at": "2026-12-23T22:01:41.081724+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14256,6 +14256,55 @@
       "score": 6,
       "title": "Ethereum devs back PQ Orbit for post-quantum consensus upgrade",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655": {
+      "processed_at": "2026-12-23T22:01:41.081163+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Crypto inflows to sanctioned entities fell 32% to nearly $60 billion in 2026: TRM Labs",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/crypto-wallet-cielo-shut-down-months-after-trading-bot-acquisition": {
+      "processed_at": "2026-12-23T22:01:41.081291+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Crypto wallet tracker Cielo to shut down five months after trading bot acquisition",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/zelenskyy-signs-ukraines-crypto-regulation-taxation-bill-law": {
+      "processed_at": "2026-12-23T22:01:41.081355+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Zelenskyy signs law regulating Ukraine’s crypto market, taxing profits",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-23-data-insights-predicting-2026-bitcoins-attention-vacuum-456563": {
+      "processed_at": "2026-12-23T22:01:41.081505+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin’s Attention Vacuum",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/occ-weighs-easing-stablecoin-requirements-genius-act-rollout": {
+      "processed_at": "2026-12-23T22:01:41.081562+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "OCC weighs easing stablecoin rules ahead of GENIUS Act rollout",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises": {
+      "processed_at": "2026-12-23T22:01:41.081692+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin trades near $47K as US inflation fuels rate hike expectations",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-23-sec-cftc-face-mounting-political-headwinds-as-they-reshape-crypto-prediction-markets-regulation-456028": {
+      "processed_at": "2026-12-23T22:01:41.081722+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
+      "source": "The Block"
     }
   }
 }
