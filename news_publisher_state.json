@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/fed-occ-check-us-banks-binance-hack-security-risks",
-      "title": "Fed, OCC check US banks after Binance hack as experts flag security risks",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nFed, OCC check US banks after Binance hack as experts flag security risks\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/fed-occ-check-us-banks-binance-hack-security-risks\n\n#Binance #CryptoRegulation #CryptoSecurity #FederalReserve #CryptoNews",
-      "added_at": "2026-11-05T22:45:51.527959+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/ecosystems/2026-11-05-base-deploys-denim-upgrade-on-mainnet-replacing-flashblocks-with-200ms-block-times-434433",
       "title": "Base deploys Denim upgrade on mainnet, replacing Flashblocks with 200ms block times",
       "source": "The Block",
@@ -3329,6 +3320,15 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin holds near $45K as chip stocks fall, investors await US inflation data\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-holds-45k-chip-stocks-fall-investors-us-inflation-data\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-22T22:17:52.707502+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas",
+      "title": "Governments take services offline as AI hackers threaten Christmas",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nGovernments take services offline as AI hackers threaten Christmas\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/governments-take-services-offline-as-ai-hackers-threaten-christmas\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-23T09:34:42.047251+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5383,10 +5383,19 @@
       "post_id": "401828232599991",
       "post_link": "https://app.binance.com/uni-qr/cpos/401828232599991?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/fed-occ-check-us-banks-binance-hack-security-risks": {
+      "title": "Fed, OCC check US banks after Binance hack as experts flag security risks",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-23T09:34:43.112864+00:00",
+      "post_id": "401929351154165",
+      "post_link": "https://app.binance.com/uni-qr/cpos/401929351154165?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-23T02:43:16.000817+00:00",
+  "last_run_at": "2026-12-23T09:34:43.126437+00:00",
   "last_run_published_count": 1
 }
