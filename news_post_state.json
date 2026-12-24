@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:51:07.382942+00:00",
+  "updated_at": "2026-12-24T17:01:13.401142+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14347,6 +14347,41 @@
       "score": 6,
       "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121": {
+      "processed_at": "2026-12-24T17:01:13.401065+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight": {
+      "processed_at": "2026-12-24T17:01:13.401096+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live": {
+      "processed_at": "2026-12-24T17:01:13.401111+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598": {
+      "processed_at": "2026-12-24T17:01:13.401124+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117": {
+      "processed_at": "2026-12-24T17:01:13.401140+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "source": "The Block"
     }
   }
 }
