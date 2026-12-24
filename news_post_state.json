@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T17:01:13.401142+00:00",
+  "updated_at": "2026-12-24T22:05:57.133068+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14381,6 +14381,27 @@
       "status": "draft_created",
       "score": 6,
       "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan": {
+      "processed_at": "2026-12-24T22:05:57.133026+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million": {
+      "processed_at": "2026-12-24T22:05:57.133053+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672": {
+      "processed_at": "2026-12-24T22:05:57.133066+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
       "source": "The Block"
     }
   }
