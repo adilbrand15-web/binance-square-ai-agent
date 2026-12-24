@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T02:51:35.174404+00:00",
+  "updated_at": "2026-12-24T09:51:07.382942+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14318,6 +14318,34 @@
       "status": "draft_created",
       "score": 7,
       "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-asian-stocks-christmas-cheer-us-china-trade-truce": {
+      "processed_at": "2026-12-24T09:51:07.382740+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin, Asian stocks find Christmas cheer in US-China trade truce",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-24-ondo-finance-mizuho-mou-456681": {
+      "processed_at": "2026-12-24T09:51:07.382789+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Ondo Finance and Mizuho affiliate to explore tokenization of Japanese ETFs",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours": {
+      "processed_at": "2026-12-24T09:51:07.382927+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals": {
+      "processed_at": "2026-12-24T09:51:07.382941+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
       "source": "Cointelegraph"
     }
   }
