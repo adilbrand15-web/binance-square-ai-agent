@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/gopax-halts-crypto-trading-withdrawals-cold-storage",
-      "title": "GOPAX halts crypto trading, withdrawals to move all assets to cold storage",
-      "source": "Cointelegraph",
-      "importance_score": 8,
-      "post_text": "📰 Crypto News Update\n\nGOPAX halts crypto trading, withdrawals to move all assets to cold storage\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/gopax-halts-crypto-trading-withdrawals-cold-storage\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T11:19:20.636769+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/greece-approves-10-tax-crypto-gains-2027",
       "title": "Greece approves 10% tax on crypto gains starting in 2027",
       "source": "Cointelegraph",
@@ -3410,6 +3401,33 @@
       "post_text": "📰 Crypto News Update\n\nXRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117\n\n#CryptoETF #XRP #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-24T17:01:32.437258+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan",
+      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nAI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T22:06:19.311874+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million",
+      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nButter Network urges users to revoke token approvals as exploit losses top $3 million\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T22:06:19.311897+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672",
+      "title": "The year in data: 5 charts that show how crypto changed in 2026",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nThe year in data: 5 charts that show how crypto changed in 2026\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T22:06:19.311903+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5518,10 +5536,19 @@
       "post_id": "402393060782941",
       "post_link": "https://app.binance.com/uni-qr/cpos/402393060782941?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/gopax-halts-crypto-trading-withdrawals-cold-storage": {
+      "title": "GOPAX halts crypto trading, withdrawals to move all assets to cold storage",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "published_at": "2026-12-24T22:06:20.513092+00:00",
+      "post_id": "402467964482095",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402467964482095?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-24T17:01:33.500764+00:00",
+  "last_run_at": "2026-12-24T22:06:20.520831+00:00",
   "last_run_published_count": 1
 }
