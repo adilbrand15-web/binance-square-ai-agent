@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/bitcoin-ether-etfs-lose-post-election-gains-erased",
-      "title": "Bitcoin, Ether ETFs post $530M outflows as election gains evaporate",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin, Ether ETFs post $530M outflows as election gains evaporate\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-ether-etfs-lose-post-election-gains-erased\n\n#Bitcoin #Ethereum #CryptoETF #CryptoNews #Cryptocurrency",
-      "added_at": "2026-11-06T11:19:20.636764+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/gopax-halts-crypto-trading-withdrawals-cold-storage",
       "title": "GOPAX halts crypto trading, withdrawals to move all assets to cold storage",
       "source": "Cointelegraph",
@@ -3374,6 +3365,51 @@
       "post_text": "📰 Crypto News Update\n\nOver 70% of surveyed Korean banks, brokers eye stablecoin deals\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-24T09:51:31.516716+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121",
+      "title": "Asia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nAsia’s crypto regulation enters new phase of maturity in 2026 as stablecoins take center stage\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-12-24-asias-crypto-regulation-enters-new-phase-of-maturity-in-2026-as-stablecoins-take-center-stage-455121\n\n#CryptoRegulation #Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T17:01:32.437232+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight",
+      "title": "US Treasury finalizes rules for state oversight of stablecoins",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nUS Treasury finalizes rules for state oversight of stablecoins\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/treasurys-genius-act-rule-stablecoin-issuers-10b-state-oversight\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T17:01:32.437251+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live",
+      "title": "Russia’s largest bank Sberbank rolls out crypto trading",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nRussia’s largest bank Sberbank rolls out crypto trading\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/russia-sberbank-bitcoin-trading-live\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T17:01:32.437254+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598",
+      "title": "One Token Is a Third of Tokenized Commodities",
+      "source": "The Block",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nOne Token Is a Third of Tokenized Commodities\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/tokenization-briefing/2026-12-24-one-token-third-of-tokenized-commodities-456598\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T17:01:32.437256+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117",
+      "title": "XRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders",
+      "source": "The Block",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nXRP and SOL dominate altcoin ETF flows in 2026 as ZEC, HYPE emerge as new contenders\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-24-xrp-sol-dominate-altcoin-etf-flows-2026-zec-hype-emerge-new-contenders-448117\n\n#CryptoETF #XRP #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T17:01:32.437258+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5473,10 +5509,19 @@
       "post_id": "402287381231974",
       "post_link": "https://app.binance.com/uni-qr/cpos/402287381231974?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/bitcoin-ether-etfs-lose-post-election-gains-erased": {
+      "title": "Bitcoin, Ether ETFs post $530M outflows as election gains evaporate",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-24T17:01:33.494254+00:00",
+      "post_id": "402393060782941",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402393060782941?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-24T09:51:32.810821+00:00",
+  "last_run_at": "2026-12-24T17:01:33.500764+00:00",
   "last_run_published_count": 1
 }
