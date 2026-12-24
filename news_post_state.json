@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:01:41.081724+00:00",
+  "updated_at": "2026-12-24T02:51:35.174404+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14305,6 +14305,20 @@
       "score": 9,
       "title": "SEC, CFTC face mounting political headwinds as they reshape crypto, prediction markets regulation",
       "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-23-cz-to-crypto-mom-10-standout-interviews-from-the-block-2026-456017": {
+      "processed_at": "2026-12-24T02:51:35.174372+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "From CZ to Crypto Mom: 10 standout interviews from The Block in 2026",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr": {
+      "processed_at": "2026-12-24T02:51:35.174401+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Evernode to shut down and relaunch after hack, warns against buying EVR",
+      "source": "Cointelegraph"
     }
   }
 }
