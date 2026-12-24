@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/binances-hack-questions-hot-wallet-risk-controls",
-      "title": "Binance’s $6.3B hack leaves questions over hot wallet safeguards",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance’s $6.3B hack leaves questions over hot wallet safeguards\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/binances-hack-questions-hot-wallet-risk-controls\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T11:19:20.636745+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/bitcoin-ether-etfs-lose-post-election-gains-erased",
       "title": "Bitcoin, Ether ETFs post $530M outflows as election gains evaporate",
       "source": "Cointelegraph",
@@ -3365,6 +3356,24 @@
       "post_text": "📰 Crypto News Update\n\nEvernode to shut down and relaunch after hack, warns against buying EVR\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/evernode-to-shut-down-and-relaunch-after-hack-warns-against-buying-evr\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-24T02:52:00.298740+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours",
+      "title": "Singapore police, Tether recover $3.8M in stolen crypto in 6 hours",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nSingapore police, Tether recover $3.8M in stolen crypto in 6 hours\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/singapore-police-tether-recover-38m-in-stolen-crypto-in-6-hours\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T09:51:31.516699+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals",
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nOver 70% of surveyed Korean banks, brokers eye stablecoin deals\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-24T09:51:31.516716+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5455,10 +5464,19 @@
       "post_id": "402184279393117",
       "post_link": "https://app.binance.com/uni-qr/cpos/402184279393117?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/binances-hack-questions-hot-wallet-risk-controls": {
+      "title": "Binance’s $6.3B hack leaves questions over hot wallet safeguards",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-24T09:51:32.802604+00:00",
+      "post_id": "402287381231974",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402287381231974?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-24T02:52:01.451265+00:00",
+  "last_run_at": "2026-12-24T09:51:32.810821+00:00",
   "last_run_published_count": 1
 }
