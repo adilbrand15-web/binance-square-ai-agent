@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T09:53:27.976329+00:00",
+  "updated_at": "2026-12-25T17:03:09.921174+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14430,6 +14430,27 @@
       "status": "draft_created",
       "score": 10,
       "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in": {
+      "processed_at": "2026-12-25T17:03:09.920994+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-25-crypto-dats-in-2026-a-year-of-reckoning-and-changing-business-models-455765": {
+      "processed_at": "2026-12-25T17:03:09.921053+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Crypto DATs in 2026: A year of reckoning and changing business models",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe": {
+      "processed_at": "2026-12-25T17:03:09.921171+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
       "source": "Cointelegraph"
     }
   }
