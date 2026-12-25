@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T22:05:57.133068+00:00",
+  "updated_at": "2026-12-25T02:42:10.940087+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14403,6 +14403,20 @@
       "score": 7,
       "title": "The year in data: 5 charts that show how crypto changed in 2026",
       "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-24-asias-tokenization-push-2026-455761": {
+      "processed_at": "2026-12-25T02:42:10.939945+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Asia’s tokenization push gains momentum in 2026 as Singapore and Hong Kong lead the way",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year": {
+      "processed_at": "2026-12-25T02:42:10.940084+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "6 of the biggest crypto security questions this year",
+      "source": "Cointelegraph"
     }
   }
 }
