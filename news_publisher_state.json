@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/06/bitcoin-recovers-usd76-000-level-as-etfs-shed-usd430-million-after-tech-rout",
-      "title": "Bitcoin recovers $76,000 level as ETFs shed $430 million after tech rout",
-      "source": "CoinDesk",
-      "importance_score": 6,
-      "post_text": "📰 Crypto News Update\n\nBitcoin recovers $76,000 level as ETFs shed $430 million after tech rout\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 6/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/06/bitcoin-recovers-usd76-000-level-as-etfs-shed-usd430-million-after-tech-rout\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T11:19:20.636775+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930",
       "title": "Elliptic says Binance hackers swap stolen tokens for $124M in bitcoin, exchange plans more withdrawal reopenings",
       "source": "The Block",
@@ -3428,6 +3419,15 @@
       "post_text": "📰 Crypto News Update\n\n6 of the biggest crypto security questions this year\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-25T02:42:30.138739+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses",
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-25T09:53:46.028053+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5554,10 +5554,19 @@
       "post_id": "402535837428863",
       "post_link": "https://app.binance.com/uni-qr/cpos/402535837428863?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/06/bitcoin-recovers-usd76-000-level-as-etfs-shed-usd430-million-after-tech-rout": {
+      "title": "Bitcoin recovers $76,000 level as ETFs shed $430 million after tech rout",
+      "source": "CoinDesk",
+      "importance_score": 6,
+      "published_at": "2026-12-25T09:53:47.099256+00:00",
+      "post_id": "402641825712592",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402641825712592?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-25T02:42:31.076653+00:00",
+  "last_run_at": "2026-12-25T09:53:47.104289+00:00",
   "last_run_published_count": 1
 }
