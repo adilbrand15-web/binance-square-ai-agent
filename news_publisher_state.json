@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930",
-      "title": "Elliptic says Binance hackers swap stolen tokens for $124M in bitcoin, exchange plans more withdrawal reopenings",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nElliptic says Binance hackers swap stolen tokens for $124M in bitcoin, exchange plans more withdrawal reopenings\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930\n\n#Bitcoin #Binance #CryptoSecurity #CryptoNews #Cryptocurrency",
-      "added_at": "2026-11-06T18:13:43.388494+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/binance-hackers-8-weeks-access-63b-exploit-security-alliance",
       "title": "Binance hackers had 8-week intrusion window before $6.3B exploit: SEAL",
       "source": "Cointelegraph",
@@ -3428,6 +3419,15 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-25T09:53:46.028053+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe",
+      "title": "Coinbase confirms exploit on Christmas, says user funds safe",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nCoinbase confirms exploit on Christmas, says user funds safe\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-25T17:03:28.430263+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5563,10 +5563,19 @@
       "post_id": "402641825712592",
       "post_link": "https://app.binance.com/uni-qr/cpos/402641825712592?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/markets/2026-11-06-binance-hackers-swap-stolen-tokens-124-million-bitcoin-exchange-plans-withdrawal-reopenings-435930": {
+      "title": "Elliptic says Binance hackers swap stolen tokens for $124M in bitcoin, exchange plans more withdrawal reopenings",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-25T17:03:29.522937+00:00",
+      "post_id": "402747430495649",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402747430495649?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-25T09:53:47.104289+00:00",
+  "last_run_at": "2026-12-25T17:03:29.532085+00:00",
   "last_run_published_count": 1
 }
