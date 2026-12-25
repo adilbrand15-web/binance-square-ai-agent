@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/greece-approves-10-tax-crypto-gains-2027",
-      "title": "Greece approves 10% tax on crypto gains starting in 2027",
-      "source": "Cointelegraph",
-      "importance_score": 6,
-      "post_text": "📰 Crypto News Update\n\nGreece approves 10% tax on crypto gains starting in 2027\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/greece-approves-10-tax-crypto-gains-2027\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T11:19:20.636772+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/06/bitcoin-recovers-usd76-000-level-as-etfs-shed-usd430-million-after-tech-rout",
       "title": "Bitcoin recovers $76,000 level as ETFs shed $430 million after tech rout",
       "source": "CoinDesk",
@@ -3428,6 +3419,15 @@
       "post_text": "📰 Crypto News Update\n\nThe year in data: 5 charts that show how crypto changed in 2026\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-24-the-year-in-data-5-charts-that-show-how-crypto-changed-in-2026-447672\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-24T22:06:19.311903+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year",
+      "title": "6 of the biggest crypto security questions this year",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\n6 of the biggest crypto security questions this year\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/6-of-the-biggest-crypto-security-questions-this-year\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-25T02:42:30.138739+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5545,10 +5545,19 @@
       "post_id": "402467964482095",
       "post_link": "https://app.binance.com/uni-qr/cpos/402467964482095?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/greece-approves-10-tax-crypto-gains-2027": {
+      "title": "Greece approves 10% tax on crypto gains starting in 2027",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "published_at": "2026-12-25T02:42:31.071231+00:00",
+      "post_id": "402535837428863",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402535837428863?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-24T22:06:20.520831+00:00",
+  "last_run_at": "2026-12-25T02:42:31.076653+00:00",
   "last_run_published_count": 1
 }
