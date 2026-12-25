@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T02:42:10.940087+00:00",
+  "updated_at": "2026-12-25T09:53:27.976329+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14416,6 +14416,20 @@
       "status": "draft_created",
       "score": 9,
       "title": "6 of the biggest crypto security questions this year",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-taps-50k-first-time-two-weeks-btc-price-santa-rally-holds": {
+      "processed_at": "2026-12-25T09:53:27.976217+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin taps $50K for first time in two weeks as Santa rally holds",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses": {
+      "processed_at": "2026-12-25T09:53:27.976326+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin ETFs draw $282M on Christmas Eve, reversing weekly outflows",
       "source": "Cointelegraph"
     }
   }
