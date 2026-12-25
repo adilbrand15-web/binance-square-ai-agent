@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/binance-hackers-8-weeks-access-63b-exploit-security-alliance",
-      "title": "Binance hackers had 8-week intrusion window before $6.3B exploit: SEAL",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance hackers had 8-week intrusion window before $6.3B exploit: SEAL\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/binance-hackers-8-weeks-access-63b-exploit-security-alliance\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T18:13:43.388529+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/bitcoin-price-under-75k-crypto-markets-tech-stock",
       "title": "Bitcoin price dips under $75K as crypto markets miss tech-stock rebound",
       "source": "Cointelegraph",
@@ -3428,6 +3419,33 @@
       "post_text": "📰 Crypto News Update\n\nCoinbase confirms exploit on Christmas, says user funds safe\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-25T17:03:28.430263+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach",
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nLido operator Launchnodes to exit Ethereum validators following security breach\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach\n\n#Ethereum #CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-25T22:03:03.282521+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061",
+      "title": "Crypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCrypto’s 12 biggest stories of 2026: From bitcoin’s bear market to Strategy’s BTC sales, tokenized stocks and the $6.3 billion Binance hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-25-cryptos-12-biggest-stories-of-2026-from-bitcoins-bear-market-to-strategys-btc-sales-tokenized-stocks-and-the-6-3-billion-binance-hack-447061\n\n#Bitcoin #Binance #CryptoSecurity #CryptoNews #Cryptocurrency",
+      "added_at": "2026-12-25T22:03:03.282541+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary",
+      "title": "Bitcoin went mainstream, but can it stay revolutionary?",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nBitcoin went mainstream, but can it stay revolutionary?\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-25T22:03:03.282544+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5572,10 +5590,19 @@
       "post_id": "402747430495649",
       "post_link": "https://app.binance.com/uni-qr/cpos/402747430495649?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/binance-hackers-8-weeks-access-63b-exploit-security-alliance": {
+      "title": "Binance hackers had 8-week intrusion window before $6.3B exploit: SEAL",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-25T22:03:04.412390+00:00",
+      "post_id": "402821055642937",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402821055642937?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-25T17:03:29.532085+00:00",
+  "last_run_at": "2026-12-25T22:03:04.437079+00:00",
   "last_run_published_count": 1
 }
