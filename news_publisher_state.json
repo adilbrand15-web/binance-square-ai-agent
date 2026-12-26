@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/interview/trm-labs-binance-hack-interview",
-      "title": "Binance hack is ‘cyber war,’ TRM Labs executive says",
-      "source": "Cointelegraph",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nBinance hack is ‘cyber war,’ TRM Labs executive says\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/interview/trm-labs-binance-hack-interview\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T23:23:53.581157+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/strive-buys-bitcoin-october-top-btc-corporate-holders",
       "title": "Strive buys 15,124 Bitcoin in October, closes in on top treasury holders",
       "source": "Cointelegraph",
@@ -3419,6 +3410,33 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin went mainstream, but can it stay revolutionary?\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/bitcoin-went-mainstream-but-can-it-stay-revolutionary\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-25T22:03:03.282544+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856",
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nNorth Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-26T19:56:18.112500+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852",
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nCoinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-26T19:56:18.112524+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027",
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nUS crypto regulation: The year in review and what’s at stake in 2027\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-26T19:56:18.112529+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5599,10 +5617,19 @@
       "post_id": "403080021054575",
       "post_link": "https://app.binance.com/uni-qr/cpos/403080021054575?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/interview/trm-labs-binance-hack-interview": {
+      "title": "Binance hack is ‘cyber war,’ TRM Labs executive says",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "published_at": "2026-12-26T19:56:19.282386+00:00",
+      "post_id": "403143799400213",
+      "post_link": "https://app.binance.com/uni-qr/cpos/403143799400213?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-26T15:36:48.371933+00:00",
+  "last_run_at": "2026-12-26T19:56:19.294613+00:00",
   "last_run_published_count": 1
 }
