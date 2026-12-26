@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T15:36:10.893239+00:00",
+  "updated_at": "2026-12-26T19:55:52.991379+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14479,6 +14479,27 @@
       "status": "ignored_low_importance",
       "score": 1,
       "title": "EU’s MiCA crypto register shows cracks 2 years after rollout",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-26-north-korean-hackers-breached-two-binance-executives-computers-before-separate-group-stole-6-3-billion-wsj-457856": {
+      "processed_at": "2026-12-26T19:55:52.991336+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "North Korean hackers breached two Binance executives’ computers before separate group stole $6.3 billion: WSJ",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/business/2026-12-26-coinbase-loses-86-million-more-than-last-quarters-operating-income-to-christmas-day-hack-onchain-data-457852": {
+      "processed_at": "2026-12-26T19:55:52.991362+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Coinbase loses $86 million, more than last quarter’s operating income, to Christmas Day hack: onchain data",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027": {
+      "processed_at": "2026-12-26T19:55:52.991377+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
       "source": "Cointelegraph"
     }
   }
