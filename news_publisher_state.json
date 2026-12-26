@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/nigeria-algorithmic-stablecoin-ban-crypto-licensing",
-      "title": "Nigeria sets new crypto licensing rules, bans algorithmic stablecoins",
-      "source": "Cointelegraph",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nNigeria sets new crypto licensing rules, bans algorithmic stablecoins\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/nigeria-algorithmic-stablecoin-ban-crypto-licensing\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T18:13:43.388537+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/06/bitcoin-steadies-near-usd76-000-after-ai-led-selloff",
       "title": "Bitcoin steadies after AI-led selloff as eyes turn to latest U.S. jobs figures",
       "source": "CoinDesk",
@@ -5599,10 +5590,19 @@
       "post_id": "402886742310545",
       "post_link": "https://app.binance.com/uni-qr/cpos/402886742310545?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/nigeria-algorithmic-stablecoin-ban-crypto-licensing": {
+      "title": "Nigeria sets new crypto licensing rules, bans algorithmic stablecoins",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "published_at": "2026-12-26T08:58:34.993818+00:00",
+      "post_id": "402982153664506",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402982153664506?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-26T02:30:21.214296+00:00",
+  "last_run_at": "2026-12-26T08:58:35.002974+00:00",
   "last_run_published_count": 1
 }
