@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/strive-buys-bitcoin-october-top-btc-corporate-holders",
-      "title": "Strive buys 15,124 Bitcoin in October, closes in on top treasury holders",
-      "source": "Cointelegraph",
-      "importance_score": 6,
-      "post_text": "📰 Crypto News Update\n\nStrive buys 15,124 Bitcoin in October, closes in on top treasury holders\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/strive-buys-bitcoin-october-top-btc-corporate-holders\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T23:23:53.581170+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/markets/2026-11-07-bitcoin-etfs-flip-negative-for-2026-after-1-28-billion-outflow-week-worst-since-june-435984",
       "title": "Bitcoin ETFs flip negative for 2026 after $1.28 billion outflow week, worst since June",
       "source": "The Block",
@@ -5626,10 +5617,19 @@
       "post_id": "403143799400213",
       "post_link": "https://app.binance.com/uni-qr/cpos/403143799400213?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/strive-buys-bitcoin-october-top-btc-corporate-holders": {
+      "title": "Strive buys 15,124 Bitcoin in October, closes in on top treasury holders",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "published_at": "2026-12-26T23:24:16.506757+00:00",
+      "post_id": "403194906100208",
+      "post_link": "https://app.binance.com/uni-qr/cpos/403194906100208?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-26T19:56:19.294613+00:00",
+  "last_run_at": "2026-12-26T23:24:16.515446+00:00",
   "last_run_published_count": 1
 }
