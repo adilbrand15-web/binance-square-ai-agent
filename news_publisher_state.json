@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/bitcoin-price-under-75k-crypto-markets-tech-stock",
-      "title": "Bitcoin price dips under $75K as crypto markets miss tech-stock rebound",
-      "source": "Cointelegraph",
-      "importance_score": 9,
-      "post_text": "📰 Crypto News Update\n\nBitcoin price dips under $75K as crypto markets miss tech-stock rebound\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-price-under-75k-crypto-markets-tech-stock\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-06T18:13:43.388534+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/nigeria-algorithmic-stablecoin-ban-crypto-licensing",
       "title": "Nigeria sets new crypto licensing rules, bans algorithmic stablecoins",
       "source": "Cointelegraph",
@@ -5599,10 +5590,19 @@
       "post_id": "402821055642937",
       "post_link": "https://app.binance.com/uni-qr/cpos/402821055642937?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/bitcoin-price-under-75k-crypto-markets-tech-stock": {
+      "title": "Bitcoin price dips under $75K as crypto markets miss tech-stock rebound",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "published_at": "2026-12-26T02:30:21.205991+00:00",
+      "post_id": "402886742310545",
+      "post_link": "https://app.binance.com/uni-qr/cpos/402886742310545?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-25T22:03:04.437079+00:00",
+  "last_run_at": "2026-12-26T02:30:21.214296+00:00",
   "last_run_published_count": 1
 }
