@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:47:17.576788+00:00",
+  "updated_at": "2026-12-27T21:14:52.586717+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14522,6 +14522,20 @@
       "score": 4,
       "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
       "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/the-10b-question-where-crypto-safe-after-2026": {
+      "processed_at": "2026-12-27T21:14:52.586624+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "The $10B question: Where is crypto safe after 2026?",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874": {
+      "processed_at": "2026-12-27T21:14:52.586713+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "source": "The Block"
     }
   }
 }
