@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/magazine/vitaliks-pivots-to-eth-as-a-store-of-value-us-election-weighs-on-crypto-hodlers-digest",
-      "title": "Vitalik ‘pivots’ ETH to store of value, crypto suffers after US midterms: Hodler’s Digest",
-      "source": "Cointelegraph",
-      "importance_score": 7,
-      "post_text": "📰 Crypto News Update\n\nVitalik ‘pivots’ ETH to store of value, crypto suffers after US midterms: Hodler’s Digest\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/vitaliks-pivots-to-eth-as-a-store-of-value-us-election-weighs-on-crypto-hodlers-digest\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-09T02:22:25.127285+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/north-korean-hackers-memecoins-launder-binance-hack-elliptic",
       "title": "North Korean hackers create memecoins to launder funds from Binance hack: Elliptic",
       "source": "Cointelegraph",
@@ -3401,6 +3392,15 @@
       "post_text": "📰 Crypto News Update\n\nUS crypto regulation: The year in review and what’s at stake in 2027\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-26T19:56:18.112529+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874",
+      "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-27T21:15:14.151860+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5626,10 +5626,19 @@
       "post_id": "403451322907142",
       "post_link": "https://app.binance.com/uni-qr/cpos/403451322907142?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/magazine/vitaliks-pivots-to-eth-as-a-store-of-value-us-election-weighs-on-crypto-hodlers-digest": {
+      "title": "Vitalik ‘pivots’ ETH to store of value, crypto suffers after US midterms: Hodler’s Digest",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "published_at": "2026-12-27T21:15:15.315739+00:00",
+      "post_id": "403517092624681",
+      "post_link": "https://app.binance.com/uni-qr/cpos/403517092624681?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-27T16:47:38.244049+00:00",
+  "last_run_at": "2026-12-27T21:15:15.323983+00:00",
   "last_run_published_count": 1
 }
