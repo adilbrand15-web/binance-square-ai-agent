@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:49:45.880338+00:00",
+  "updated_at": "2026-12-27T16:47:17.576788+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14508,6 +14508,20 @@
       "score": 3,
       "title": "UAE ‘spy sheikh’ gives up 49% stakes in Trump-backed World Liberty Financial and its proposed bank: reports",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/opinion/west-is-building-walls-build-your-plan-b-first": {
+      "processed_at": "2026-12-27T16:47:17.576696+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "The West is building walls. Build your plan B first",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/bitcoins-government-adoption-hefty-price-tag-2026": {
+      "processed_at": "2026-12-27T16:47:17.576781+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin’s government adoption came with a hefty price tag in 2026",
+      "source": "Cointelegraph"
     }
   }
 }
