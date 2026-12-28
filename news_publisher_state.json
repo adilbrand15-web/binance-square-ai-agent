@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/ecosystems/2026-11-09-binance-hack-launderers-mint-homemade-elon-musk-animal-memecoins-move-stolen-funds-elliptic-436440",
-      "title": "Binance hack launderers mint homemade Elon Musk, animal memecoins to move stolen funds: Elliptic",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBinance hack launderers mint homemade Elon Musk, animal memecoins to move stolen funds: Elliptic\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-11-09-binance-hack-launderers-mint-homemade-elon-musk-animal-memecoins-move-stolen-funds-elliptic-436440\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-09T20:56:26.738870+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/opinion/285b-binance-hackers-lost-shows-why-uk-needs-stablecoin-freeze-rules",
       "title": "The $2.85B Binance hackers lost shows why the UK needs stablecoin freeze rules",
       "source": "Cointelegraph",
@@ -3401,6 +3392,42 @@
       "post_text": "📰 Crypto News Update\n\nCoinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-28T08:44:00.539786+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses",
+      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nGold faces worst year since 2013, Bitcoin braces for back-to-back annual losses\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-28T19:45:36.152932+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day",
+      "title": "GOPAX partially resumes crypto deposits and withdrawals after 52-day halt",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nGOPAX partially resumes crypto deposits and withdrawals after 52-day halt\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/gopax-resumes-crypto-deposits-withdrawals-52-day\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-28T19:45:36.152953+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks",
+      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBitcoin holds near $48.5K as US strikes on Cuba weigh on stocks\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-28T19:45:36.152958+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base",
+      "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nEthereum L2 HPP to shut down mainnet, migrate to Base\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-28T19:45:36.152961+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5653,10 +5680,19 @@
       "post_id": "403686364490588",
       "post_link": "https://app.binance.com/uni-qr/cpos/403686364490588?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/ecosystems/2026-11-09-binance-hack-launderers-mint-homemade-elon-musk-animal-memecoins-move-stolen-funds-elliptic-436440": {
+      "title": "Binance hack launderers mint homemade Elon Musk, animal memecoins to move stolen funds: Elliptic",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-28T19:45:37.342766+00:00",
+      "post_id": "403848958846980",
+      "post_link": "https://app.binance.com/uni-qr/cpos/403848958846980?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-28T08:44:01.474850+00:00",
+  "last_run_at": "2026-12-28T19:45:37.350629+00:00",
   "last_run_published_count": 1
 }
