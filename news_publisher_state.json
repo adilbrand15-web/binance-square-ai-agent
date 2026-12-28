@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/north-korean-hackers-memecoins-launder-binance-hack-elliptic",
-      "title": "North Korean hackers create memecoins to launder funds from Binance hack: Elliptic",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nNorth Korean hackers create memecoins to launder funds from Binance hack: Elliptic\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/north-korean-hackers-memecoins-launder-binance-hack-elliptic\n\n#Binance #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-09T20:56:26.738856+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/pnc-bank-launches-usdc-payment-pilot-coinbase",
       "title": "PNC Bank tests turning USDC payments into dollar deposits",
       "source": "Cointelegraph",
@@ -5635,10 +5626,19 @@
       "post_id": "403517092624681",
       "post_link": "https://app.binance.com/uni-qr/cpos/403517092624681?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/north-korean-hackers-memecoins-launder-binance-hack-elliptic": {
+      "title": "North Korean hackers create memecoins to launder funds from Binance hack: Elliptic",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-28T01:28:36.950526+00:00",
+      "post_id": "403579358625711",
+      "post_link": "https://app.binance.com/uni-qr/cpos/403579358625711?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-27T21:15:15.323983+00:00",
+  "last_run_at": "2026-12-28T01:28:36.958176+00:00",
   "last_run_published_count": 1
 }
