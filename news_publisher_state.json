@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/pnc-bank-launches-usdc-payment-pilot-coinbase",
-      "title": "PNC Bank tests turning USDC payments into dollar deposits",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nPNC Bank tests turning USDC payments into dollar deposits\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/pnc-bank-launches-usdc-payment-pilot-coinbase\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-09T20:56:26.738867+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/ecosystems/2026-11-09-binance-hack-launderers-mint-homemade-elon-musk-animal-memecoins-move-stolen-funds-elliptic-436440",
       "title": "Binance hack launderers mint homemade Elon Musk, animal memecoins to move stolen funds: Elliptic",
       "source": "The Block",
@@ -3392,6 +3383,24 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-27-bitcoin-etfs-see-282-million-christmas-eve-rebound-while-zcashs-fund-takes-the-crown-457874\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-27T21:15:14.151860+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high",
+      "title": "No ‘Merry Christmas’ for crypto as holiday hacks hit record high",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nNo ‘Merry Christmas’ for crypto as holiday hacks hit record high\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/no-merry-christmas-for-crypto-as-holiday-hacks-hit-record-high\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-28T08:44:00.539765+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest",
+      "title": "Coinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCoinbase’s Christmas exploit, Bitcoin’s Santa rally: Hodler’s Digest\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/coinbases-christmas-exploit-bitcoins-santa-rally-hodlers-digest\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-28T08:44:00.539786+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5635,10 +5644,19 @@
       "post_id": "403579358625711",
       "post_link": "https://app.binance.com/uni-qr/cpos/403579358625711?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/pnc-bank-launches-usdc-payment-pilot-coinbase": {
+      "title": "PNC Bank tests turning USDC payments into dollar deposits",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-28T08:44:01.466382+00:00",
+      "post_id": "403686364490588",
+      "post_link": "https://app.binance.com/uni-qr/cpos/403686364490588?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-28T01:28:36.958176+00:00",
+  "last_run_at": "2026-12-28T08:44:01.474850+00:00",
   "last_run_published_count": 1
 }
