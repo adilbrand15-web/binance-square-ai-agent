@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T21:14:52.586717+00:00",
+  "updated_at": "2026-12-28T01:28:15.039412+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14535,6 +14535,13 @@
       "status": "draft_created",
       "score": 10,
       "title": "Bitcoin ETFs see $282 million Christmas Eve rebound while Zcash’s fund takes the crown",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-27-bitcoin-mining-difficulty-drops-5-9-making-2026-its-first-down-year-ever-457880": {
+      "processed_at": "2026-12-28T01:28:15.039399+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin mining difficulty drops 5.9%, making 2026 its first down year ever",
       "source": "The Block"
     }
   }
