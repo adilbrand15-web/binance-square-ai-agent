@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T10:26:00.989565+00:00",
+  "updated_at": "2026-12-29T18:13:23.207729+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14752,6 +14752,76 @@
       "status": "draft_created",
       "score": 9,
       "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-faces-45k-downside-risk-us-treasury-yields-climb": {
+      "processed_at": "2026-12-29T18:13:23.207174+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin faces $45K downside risk as US Treasury yields climb",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/metaplanet-invests-fintech-nudge-bitcoin-rewards-card": {
+      "processed_at": "2026-12-29T18:13:23.207342+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Metaplanet invests in Japanese fintech Nudge, plans Bitcoin rewards card",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/south-koreas-ftc-plan-crypto-exchanges-hire-market-makers": {
+      "processed_at": "2026-12-29T18:13:23.207398+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "South Korea’s FTC backs plan to let crypto exchanges hire market makers",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/kazakhstan-mined-bitcoin-state-crypto-reserve": {
+      "processed_at": "2026-12-29T18:13:23.207444+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Kazakhstan adds mined Bitcoin to crypto reserve, minister says",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-record-capital-outflows-continue-realized-cap-contracts": {
+      "processed_at": "2026-12-29T18:13:23.207494+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin capital outflows hit ‘record’ pace as realized cap falls 6.6%",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/cryptos-biggest-market-winners-losers-2026": {
+      "processed_at": "2026-12-29T18:13:23.207545+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Crypto’s biggest market winners and losers of 2026",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/putin-law-require-exchanges-withhold-taxes": {
+      "processed_at": "2026-12-29T18:13:23.207597+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Putin signs law requiring crypto exchanges to withhold investor taxes",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack": {
+      "processed_at": "2026-12-29T18:13:23.207679+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994": {
+      "processed_at": "2026-12-29T18:13:23.207701+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo": {
+      "processed_at": "2026-12-29T18:13:23.207726+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
       "source": "Cointelegraph"
     }
   }
