@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/opinion/285b-binance-hackers-lost-shows-why-uk-needs-stablecoin-freeze-rules",
-      "title": "The $2.85B Binance hackers lost shows why the UK needs stablecoin freeze rules",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nThe $2.85B Binance hackers lost shows why the UK needs stablecoin freeze rules\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/opinion/285b-binance-hackers-lost-shows-why-uk-needs-stablecoin-freeze-rules\n\n#Binance #Stablecoin #CryptoSecurity #CryptoNews #Cryptocurrency",
-      "added_at": "2026-11-09T20:56:26.738871+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/markets/2026-11-09-bitcoin-loses-50-week-moving-average-as-24-hour-crypto-long-liquidations-top-1-billion-436102",
       "title": "Bitcoin loses 50-week moving average as 24-hour crypto long liquidations top $1 billion",
       "source": "The Block",
@@ -3428,6 +3419,24 @@
       "post_text": "📰 Crypto News Update\n\nEthereum L2 HPP to shut down mainnet, migrate to Base\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/ethereum-l2-hpp-shut-down-mainnet-migrate-base\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-28T19:45:36.152961+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum",
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nAave approves up to $63M to settle Kelp exploit debt on Ethereum\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum\n\n#Ethereum #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-29T02:45:59.609127+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind",
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nAave proposal seeks to accelerate $477M leveraged ETH unwind\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-29T02:45:59.609148+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5689,10 +5698,19 @@
       "post_id": "403848958846980",
       "post_link": "https://app.binance.com/uni-qr/cpos/403848958846980?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/opinion/285b-binance-hackers-lost-shows-why-uk-needs-stablecoin-freeze-rules": {
+      "title": "The $2.85B Binance hackers lost shows why the UK needs stablecoin freeze rules",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-29T02:46:00.847855+00:00",
+      "post_id": "403952274387372",
+      "post_link": "https://app.binance.com/uni-qr/cpos/403952274387372?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-28T19:45:37.350629+00:00",
+  "last_run_at": "2026-12-29T02:46:00.859545+00:00",
   "last_run_published_count": 1
 }
