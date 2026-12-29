@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.theblock.co/news/markets/2026-11-09-bitcoin-loses-50-week-moving-average-as-24-hour-crypto-long-liquidations-top-1-billion-436102",
-      "title": "Bitcoin loses 50-week moving average as 24-hour crypto long liquidations top $1 billion",
-      "source": "The Block",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin loses 50-week moving average as 24-hour crypto long liquidations top $1 billion\n\nWhy it matters: This market development may be relevant to volatility, liquidity, and trader sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-11-09-bitcoin-loses-50-week-moving-average-as-24-hour-crypto-long-liquidations-top-1-billion-436102\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-09T20:56:26.738873+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/10/live-news-traders-price-in-fed-rate-hike-for-december-as-bitcoin-and-gold-retreat",
       "title": "Live news: Traders price in Fed rate hike for December as bitcoin, gold retreat",
       "source": "CoinDesk",
@@ -3437,6 +3428,24 @@
       "post_text": "📰 Crypto News Update\n\nAave proposal seeks to accelerate $477M leveraged ETH unwind\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-29T02:45:59.609148+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack",
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCoinbase hacker began prepping 19 months before attack: BitOK\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-29T10:26:24.236091+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day",
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs extend Christmas recovery with $449M in 3-day inflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-29T10:26:24.236113+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5707,10 +5716,19 @@
       "post_id": "403952274387372",
       "post_link": "https://app.binance.com/uni-qr/cpos/403952274387372?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.theblock.co/news/markets/2026-11-09-bitcoin-loses-50-week-moving-average-as-24-hour-crypto-long-liquidations-top-1-billion-436102": {
+      "title": "Bitcoin loses 50-week moving average as 24-hour crypto long liquidations top $1 billion",
+      "source": "The Block",
+      "importance_score": 10,
+      "published_at": "2026-12-29T10:26:25.297422+00:00",
+      "post_id": "404065424177261",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404065424177261?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-29T02:46:00.859545+00:00",
+  "last_run_at": "2026-12-29T10:26:25.304920+00:00",
   "last_run_published_count": 1
 }
