@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T18:13:23.207729+00:00",
+  "updated_at": "2026-12-29T23:51:16.031436+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14822,6 +14822,62 @@
       "status": "draft_created",
       "score": 8,
       "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/strategy-bought-2500-bitcoin-but-btc-per-share-fell-5": {
+      "processed_at": "2026-12-29T23:51:16.030959+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Strategy adds 2,500 BTC, but Bitcoin holdings per share fall 5%",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/polygons-1-trillion-stablecoin-year-follows-shift-toward-payments": {
+      "processed_at": "2026-12-29T23:51:16.031029+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Polygon’s $1T stablecoin year follows shift toward payments",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitmart-linked-assets-moved-after-liquidators-flag-unauthorized-transfers": {
+      "processed_at": "2026-12-29T23:51:16.031130+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "BitMart liquidators, founder clash over unauthorized crypto transfers",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/21shares-to-shutter-9-us-crypto-etfs-in-january": {
+      "processed_at": "2026-12-29T23:51:16.031356+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "21Shares to shutter 9 US crypto ETFs in January",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/solana-lender-save-shut-down-exploit-ai-security-risks": {
+      "processed_at": "2026-12-29T23:51:16.031379+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Solana lender Save to shut down after exploit, citing AI security risks",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/ethereum-to-pause-attester-slashing-over-ai-security-concerns": {
+      "processed_at": "2026-12-29T23:51:16.031396+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Ethereum to pause attester slashing amid AI security concerns",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-29-judge-halts-cftc-approval-single-stock-perpetual-futures-says-agency-acted-unlawfully-458004": {
+      "processed_at": "2026-12-29T23:51:16.031416+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Judge halts CFTC approval of single-stock perpetual futures, says agency ‘acted unlawfully’",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession": {
+      "processed_at": "2026-12-29T23:51:16.031434+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Argentina rules out crypto payments for citizenship amid economic recession",
       "source": "Cointelegraph"
     }
   }
