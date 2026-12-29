@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/10/live-news-traders-price-in-fed-rate-hike-for-december-as-bitcoin-and-gold-retreat",
-      "title": "Live news: Traders price in Fed rate hike for December as bitcoin, gold retreat",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nLive news: Traders price in Fed rate hike for December as bitcoin, gold retreat\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/10/live-news-traders-price-in-fed-rate-hike-for-december-as-bitcoin-and-gold-retreat\n\n#Bitcoin #FederalReserve #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T11:30:29.143671+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.theblock.co/news/defi/2026-11-10-near-ai-security-breach-437002",
       "title": "NEAR AI says SGLang vulnerability exposed user account details in security breach",
       "source": "The Block",
@@ -3446,6 +3437,33 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin ETFs extend Christmas recovery with $449M in 3-day inflows\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-29T10:26:24.236113+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack",
+      "title": "Crypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCrypto exchange Brasil Bitcoin halts operations after suspected $6.7M hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/crypto-exchange-brasil-bitcoin-halts-operations-after-suspected-67m-hack\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-29T18:14:06.401785+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994",
+      "title": "Initia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nInitia sunsets blockchain after losing $6.8 million in string of exploits, migrates token to Ethereum\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-29-initia-sunsets-blockchain-losing-6-8-million-string-exploits-migrates-token-ethereum-457994\n\n#Ethereum #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-29T18:14:06.401806+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo",
+      "title": "Stablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nStablecoins are changing Wall Street’s thinking on blockchains: Kraken co-CEO\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/stablecoins-wall-streets-thinking-blockchains-kraken-ceo\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-29T18:14:06.401809+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5725,10 +5743,19 @@
       "post_id": "404065424177261",
       "post_link": "https://app.binance.com/uni-qr/cpos/404065424177261?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/10/live-news-traders-price-in-fed-rate-hike-for-december-as-bitcoin-and-gold-retreat": {
+      "title": "Live news: Traders price in Fed rate hike for December as bitcoin, gold retreat",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-29T18:14:07.423372+00:00",
+      "post_id": "404180366569190",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404180366569190?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-29T10:26:25.304920+00:00",
+  "last_run_at": "2026-12-29T18:14:07.430093+00:00",
   "last_run_published_count": 1
 }
