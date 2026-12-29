@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T19:45:13.079397+00:00",
+  "updated_at": "2026-12-29T02:45:30.157014+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14696,6 +14696,27 @@
       "status": "draft_created",
       "score": 8,
       "title": "Ethereum L2 HPP to shut down mainnet, migrate to Base",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitget-wallet-denies-breach-discovery-fake-ai-agent-tools": {
+      "processed_at": "2026-12-29T02:45:30.156859+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Bitget Wallet denies breach after discovery of fake AI agent tools",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/aave-approves-up-to-63m-settle-kelp-exploit-debt-ethereum": {
+      "processed_at": "2026-12-29T02:45:30.156990+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Aave approves up to $63M to settle Kelp exploit debt on Ethereum",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind": {
+      "processed_at": "2026-12-29T02:45:30.157011+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "source": "Cointelegraph"
     }
   }
