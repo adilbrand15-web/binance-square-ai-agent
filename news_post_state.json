@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T02:45:30.157014+00:00",
+  "updated_at": "2026-12-29T10:26:00.989565+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14717,6 +14717,41 @@
       "status": "draft_created",
       "score": 7,
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/business/2026-12-29-artemis-shuts-down-crypto-business-457964": {
+      "processed_at": "2026-12-29T10:26:00.989296+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Artemis shuts down crypto business following acquisition by Token Terminal",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-29-south-korea-ease-regulations-promote-blockchain-457955": {
+      "processed_at": "2026-12-29T10:26:00.989404+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "South Korea to ease restrictions to promote blockchain adoption among financial institutions",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-28-putin-signs-law-illegal-crypto-mining-457944": {
+      "processed_at": "2026-12-29T10:26:00.989473+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Putin signs law imposing up to five years in prison for illegal crypto mining",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/coinbase-hacker-probed-crypto-exchanges-for-19-months-before-attack": {
+      "processed_at": "2026-12-29T10:26:00.989547+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Coinbase hacker began prepping 19 months before attack: BitOK",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-etf-inflow-streak-449-million-three-day": {
+      "processed_at": "2026-12-29T10:26:00.989563+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bitcoin ETFs extend Christmas recovery with $449M in 3-day inflows",
       "source": "Cointelegraph"
     }
   }
