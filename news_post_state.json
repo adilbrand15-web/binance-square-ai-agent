@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T23:51:16.031436+00:00",
+  "updated_at": "2026-12-30T04:57:28.733134+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14878,6 +14878,20 @@
       "status": "draft_created",
       "score": 6,
       "title": "Argentina rules out crypto payments for citizenship amid economic recession",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-29-massachusetts-judge-firm-denies-kalshis-bid-dismiss-states-sports-betting-lawsuit-458013": {
+      "processed_at": "2026-12-30T04:57:28.733052+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Massachusetts judge holds firm, denies Kalshi’s bid to dismiss state’s sports betting lawsuit",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit": {
+      "processed_at": "2026-12-30T04:57:28.733130+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
       "source": "Cointelegraph"
     }
   }
