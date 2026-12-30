@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/blackrock-ibit-bitcoin-etf-outflows",
-      "title": "BlackRock Bitcoin ETF outflows hit $1.66B over seven trading sessions",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBlackRock Bitcoin ETF outflows hit $1.66B over seven trading sessions\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/blackrock-ibit-bitcoin-etf-outflows\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T11:30:29.143691+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report",
       "title": "Bitcoin lags stock rebound in advance of U.S. inflation report",
       "source": "CoinDesk",
@@ -3500,6 +3491,15 @@
       "post_text": "📰 Crypto News Update\n\nArgentina rules out crypto payments for citizenship amid economic recession\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/argentina-rules-out-crypto-payments-citizenship-economic-recession\n\n#CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-29T23:51:35.386988+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit",
+      "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCoinbase confirms $87.5M loss from Christmas Day exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-30T04:57:47.585102+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5797,10 +5797,19 @@
       "post_id": "404263306450496",
       "post_link": "https://app.binance.com/uni-qr/cpos/404263306450496?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/blackrock-ibit-bitcoin-etf-outflows": {
+      "title": "BlackRock Bitcoin ETF outflows hit $1.66B over seven trading sessions",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-30T04:57:48.693999+00:00",
+      "post_id": "404338559219753",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404338559219753?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-29T23:51:36.435893+00:00",
+  "last_run_at": "2026-12-30T04:57:48.711181+00:00",
   "last_run_published_count": 1
 }
