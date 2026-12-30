@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T12:38:08.743474+00:00",
+  "updated_at": "2026-12-30T20:03:16.444126+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14941,6 +14941,90 @@
       "status": "draft_created",
       "score": 6,
       "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-30-trump-signs-death-bets-act-banning-prediction-market-bets-on-war-and-assassination-458058": {
+      "processed_at": "2026-12-30T20:03:16.443633+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Trump signs DEATH BETS Act, banning prediction market bets on war and assassination",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/newsletters/data-and-insights/2026-12-30-the-trillion-dollar-haircut-etf-carnage-456572": {
+      "processed_at": "2026-12-30T20:03:16.443775+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "The Trillion-Dollar Haircut",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-30-new-york-regulator-aligns-stablecoin-rules-with-genius-act-ahead-of-january-rollout-458052": {
+      "processed_at": "2026-12-30T20:03:16.443813+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "New York regulator aligns stablecoin rules with GENIUS Act ahead of January rollout",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals": {
+      "processed_at": "2026-12-30T20:03:16.443847+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Why Coinbase may need a new clearinghouse for Bitcoin perpetuals",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes": {
+      "processed_at": "2026-12-30T20:03:16.443876+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-30-ethereum-researcher-says-ai-assisted-method-beats-standard-attack-on-two-elliptic-curves-withholds-details-458042": {
+      "processed_at": "2026-12-30T20:03:16.443914+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Ethereum researcher says AI-assisted method beats standard attack on two elliptic curves, withholds details",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-30-satoshis-estimated-bitcoin-fortune-exceeds-public-trackers-by-1-billion-coinbase-director-says-458033": {
+      "processed_at": "2026-12-30T20:03:16.443954+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Satoshi’s estimated Bitcoin fortune exceeds public trackers by $1 billion, Coinbase director says",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks": {
+      "processed_at": "2026-12-30T20:03:16.443991+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/would-bitcoin-survive-a-zombie-apocalypse-big-questions": {
+      "processed_at": "2026-12-30T20:03:16.444022+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Would Bitcoin survive a zombie apocalypse? Big Questions",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/ethereum-foundation-researcher-claims-unverified-advance-in-elliptic-curve-cryptography": {
+      "processed_at": "2026-12-30T20:03:16.444096+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Ethereum researcher claims AI advance that could weaken crypto wallet security",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack": {
+      "processed_at": "2026-12-30T20:03:16.444110+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout": {
+      "processed_at": "2026-12-30T20:03:16.444125+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "source": "Cointelegraph"
     }
   }
