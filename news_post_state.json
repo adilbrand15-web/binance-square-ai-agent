@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T04:57:28.733134+00:00",
+  "updated_at": "2026-12-30T12:38:08.743474+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -14892,6 +14892,55 @@
       "status": "draft_created",
       "score": 10,
       "title": "Coinbase confirms $87.5M loss from Christmas Day exploit",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/eu-crypto-user-jan-1-dac8-tax-deadline": {
+      "processed_at": "2026-12-30T12:38:08.743238+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "What EU crypto users need to know about the Jan. 1 tax deadline",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/south-koreas-ftc-blocks-naver-acquisition-upbit-dunamu": {
+      "processed_at": "2026-12-30T12:38:08.743305+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "South Korea blocks Naver Financial’s bid for Upbit operator Dunamu",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027": {
+      "processed_at": "2026-12-30T12:38:08.743398+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701": {
+      "processed_at": "2026-12-30T12:38:08.743423+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit": {
+      "processed_at": "2026-12-30T12:38:08.743437+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin": {
+      "processed_at": "2026-12-30T12:38:08.743455+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play": {
+      "processed_at": "2026-12-30T12:38:08.743472+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
       "source": "Cointelegraph"
     }
   }
