@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report",
-      "title": "Bitcoin lags stock rebound in advance of U.S. inflation report",
-      "source": "CoinDesk",
-      "importance_score": 8,
-      "post_text": "📰 Crypto News Update\n\nBitcoin lags stock rebound in advance of U.S. inflation report\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 8/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T11:30:29.143693+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/bitcoin-price-eyes-74k-fed-rate-hike-expected-after-waller-speech",
       "title": "Bitcoin price eyes $74K as Fed rate-hike bets hit 96% after Waller speech",
       "source": "Cointelegraph",
@@ -3500,6 +3491,51 @@
       "post_text": "📰 Crypto News Update\n\nCoinbase confirms $87.5M loss from Christmas Day exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-30T04:57:47.585102+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027",
+      "title": "Three ways crypto could deepen its ties with Wall Street in 2027",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nThree ways crypto could deepen its ties with Wall Street in 2027\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/three-ways-crypto-deepen-ties-wall-street-2027\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-30T12:38:30.104569+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701",
+      "title": "Crypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCrypto hack losses hit a record $9 billion in 2026, more than tripling 2025 levels: DefiLlama\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/web3/2026-12-30-record-crypto-hack-in-2026-defillama-454701\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-30T12:38:30.104582+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit",
+      "title": "Bittensor stops producing blocks amid suspected crypto exploit",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nBittensor stops producing blocks amid suspected crypto exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bittensor-halts-block-production-suspected-12m-exploit\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-30T12:38:30.104586+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin",
+      "title": "Coinbase exec links another $1B in Bitcoin to Satoshi Nakamoto",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nCoinbase exec links another $1B in Bitcoin to Satoshi Nakamoto\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/satoshi-nakamoto-extra-20800-bitcoin\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-30T12:38:30.104589+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play",
+      "title": "Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play",
+      "source": "Cointelegraph",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nBitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-buyers-coinbase-binance-focus-50k-breakout-in-play\n\n#Bitcoin #Binance #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-30T12:38:30.104592+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5806,10 +5842,19 @@
       "post_id": "404338559219753",
       "post_link": "https://app.binance.com/uni-qr/cpos/404338559219753?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/10/bitcoin-lags-stock-rebound-in-advance-of-u-s-inflation-report": {
+      "title": "Bitcoin lags stock rebound in advance of U.S. inflation report",
+      "source": "CoinDesk",
+      "importance_score": 8,
+      "published_at": "2026-12-30T12:38:31.063735+00:00",
+      "post_id": "404451782498531",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404451782498531?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-30T04:57:48.711181+00:00",
+  "last_run_at": "2026-12-30T12:38:31.072448+00:00",
   "last_run_published_count": 1
 }
