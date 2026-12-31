@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/pix-withdrawals-resume-mercado-bitcoin-hack",
-      "title": "Mercado Bitcoin to resume cash withdrawals after $49M hack",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nMercado Bitcoin to resume cash withdrawals after $49M hack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/pix-withdrawals-resume-mercado-bitcoin-hack\n\n#Bitcoin #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T19:19:21.023026+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/bitcoin-11-week-low-discouraging-us-cpi-inflation",
       "title": "Bitcoin nears 11-week low after ‘discouraging’ US CPI inflation beat",
       "source": "Cointelegraph",
@@ -3554,6 +3545,42 @@
       "post_text": "📰 Crypto News Update\n\nNew York overhauls stablecoin rules ahead of GENIUS Act rollout\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/new-york-overhauls-stablecoin-rules-genius-act-rollout\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-30T20:03:36.624731+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360",
+      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nCrypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360\n\n#Bitcoin #CryptoRegulation #Stablecoin #CryptoNews #Cryptocurrency",
+      "added_at": "2026-12-31T01:13:45.006667+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls",
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nFed officials float larger rate hikes as inflation progress stalls\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls\n\n#FederalReserve #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T01:13:45.006686+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn",
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nZcash nears $1K, heads for back-to-back annual gains despite crypto downturn\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T01:13:45.006691+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064",
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "source": "The Block",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\n‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T01:13:45.006694+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5878,10 +5905,19 @@
       "post_id": "404561172895289",
       "post_link": "https://app.binance.com/uni-qr/cpos/404561172895289?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/pix-withdrawals-resume-mercado-bitcoin-hack": {
+      "title": "Mercado Bitcoin to resume cash withdrawals after $49M hack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-31T01:13:45.967787+00:00",
+      "post_id": "404637392209407",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404637392209407?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-30T20:03:37.740288+00:00",
+  "last_run_at": "2026-12-31T01:13:46.027006+00:00",
   "last_run_published_count": 1
 }
