@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/bitcoin-11-week-low-discouraging-us-cpi-inflation",
-      "title": "Bitcoin nears 11-week low after ‘discouraging’ US CPI inflation beat",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin nears 11-week low after ‘discouraging’ US CPI inflation beat\n\nWhy it matters: Macroeconomic developments can influence risk appetite across crypto markets.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-11-week-low-discouraging-us-cpi-inflation\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T19:19:21.023042+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://www.coindesk.com/markets/2026/11/10/emb-10-am-et-plume-affiliate-gets-the-legal-green-light-to-trade-regulated-security-entitlements-onchain",
       "title": "Plume affiliate lands broker-dealer license to bring real U.S. assets onchain",
       "source": "CoinDesk",
@@ -3581,6 +3572,15 @@
       "post_text": "📰 Crypto News Update\n\n‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-31T01:13:45.006694+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated",
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nBitcoin briefly tops $51K as $350M in BTC shorts liquidated\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T08:19:34.993608+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5914,10 +5914,19 @@
       "post_id": "404637392209407",
       "post_link": "https://app.binance.com/uni-qr/cpos/404637392209407?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/bitcoin-11-week-low-discouraging-us-cpi-inflation": {
+      "title": "Bitcoin nears 11-week low after ‘discouraging’ US CPI inflation beat",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-31T08:19:36.077983+00:00",
+      "post_id": "404742045461014",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404742045461014?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-31T01:13:46.027006+00:00",
+  "last_run_at": "2026-12-31T08:19:36.089998+00:00",
   "last_run_published_count": 1
 }
