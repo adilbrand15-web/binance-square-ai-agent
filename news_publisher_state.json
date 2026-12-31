@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/magazine/bitcoins-best-buying-opportunity-ever-has-arrived-mark-moss",
-      "title": "Bitcoin’s ‘best buying opportunity ever’ has arrived: Mark Moss",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin’s ‘best buying opportunity ever’ has arrived: Mark Moss\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/bitcoins-best-buying-opportunity-ever-has-arrived-mark-moss\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T19:19:21.023049+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/markets/bitcoin-price-global-tightening-binance-research",
       "title": "Bitcoin may benefit as global tightening slows, Binance Research says",
       "source": "Cointelegraph",
@@ -3608,6 +3599,15 @@
       "post_text": "📰 Crypto News Update\n\nFake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-31T16:38:28.684355+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979",
+      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+      "source": "The Block",
+      "importance_score": 6,
+      "post_text": "📰 Crypto News Update\n\nEthereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T22:28:50.718674+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5959,10 +5959,19 @@
       "post_id": "404864653464405",
       "post_link": "https://app.binance.com/uni-qr/cpos/404864653464405?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/magazine/bitcoins-best-buying-opportunity-ever-has-arrived-mark-moss": {
+      "title": "Bitcoin’s ‘best buying opportunity ever’ has arrived: Mark Moss",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2026-12-31T22:28:51.959835+00:00",
+      "post_id": "404950760818537",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404950760818537?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-31T16:38:29.676394+00:00",
+  "last_run_at": "2026-12-31T22:28:51.968496+00:00",
   "last_run_published_count": 1
 }
