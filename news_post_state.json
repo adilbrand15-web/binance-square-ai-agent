@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T01:13:24.086904+00:00",
+  "updated_at": "2026-12-31T08:19:18.282504+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15068,6 +15068,20 @@
       "score": 9,
       "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning": {
+      "processed_at": "2026-12-31T08:19:18.282330+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "Bitcoin dev stands by Waystone compromise despite NSA warning",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated": {
+      "processed_at": "2026-12-31T08:19:18.282498+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+      "source": "Cointelegraph"
     }
   }
 }
