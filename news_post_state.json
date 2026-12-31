@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T16:37:49.111763+00:00",
+  "updated_at": "2026-12-31T22:28:32.400562+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15130,6 +15130,48 @@
       "status": "draft_created",
       "score": 8,
       "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-31-cryptoquant-says-bitcoin-price-could-hit-99000-in-2027-depending-on-fed-and-quantum-developments-458106": {
+      "processed_at": "2026-12-31T22:28:32.400220+00:00",
+      "status": "ignored_low_importance",
+      "score": 5,
+      "title": "CryptoQuant says bitcoin price could hit $99,000 in 2027 depending on Fed and quantum developments",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/cryptos-new-years-resolutions-what-industry-leaders-want-2027": {
+      "processed_at": "2026-12-31T22:28:32.400290+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Crypto’s New Year’s resolutions: What industry leaders want to see in 2027",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2026-12-31-sen-blumenthal-presses-polymarket-ceo-over-suspicious-bets-ahead-of-us-strikes-on-cuba-458102": {
+      "processed_at": "2026-12-31T22:28:32.400353+00:00",
+      "status": "ignored_low_importance",
+      "score": 0,
+      "title": "Sen. Blumenthal presses Polymarket CEO over suspicious bets ahead of US strikes on Cuba",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-battles-50k-us-stocks-fall-last-2026-trading-session": {
+      "processed_at": "2026-12-31T22:28:32.400396+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin battles for $50K as US stocks fall in last 2026 trading session",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk": {
+      "processed_at": "2026-12-31T22:28:32.400483+00:00",
+      "status": "ignored_low_importance",
+      "score": 4,
+      "title": "Ethereum researcher urges privacy protocol withdrawals, warns $500M at risk",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979": {
+      "processed_at": "2026-12-31T22:28:32.400560+00:00",
+      "status": "draft_created",
+      "score": 6,
+      "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
       "source": "The Block"
     }
   }
