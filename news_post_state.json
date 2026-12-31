@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:03:16.444126+00:00",
+  "updated_at": "2026-12-31T01:13:24.086904+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15026,6 +15026,48 @@
       "score": 7,
       "title": "New York overhauls stablecoin rules ahead of GENIUS Act rollout",
       "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances": {
+      "processed_at": "2026-12-31T01:13:24.086542+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "US agencies name cryptographic algorithms at risk from AI advances",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/trump-signs-law-banning-war-death-bets-on-us-prediction-markets-report": {
+      "processed_at": "2026-12-31T01:13:24.086654+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Trump signs law banning war, death bets on US prediction markets: Report",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/markets/2026-12-30-bitcoin-recovery-quantum-security-600-billion-stablecoin-market-cryptos-2027-outlook-455360": {
+      "processed_at": "2026-12-31T01:13:24.086851+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Crypto’s 2027 outlook: Bitcoin’s recovery, quantum security and a $600 billion stablecoin market",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/news/fed-officials-float-larger-rate-hikes-asinflation-progress-stalls": {
+      "processed_at": "2026-12-31T01:13:24.086869+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Fed officials float larger rate hikes as inflation progress stalls",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/zcash-nears-1k-back-to-back-annual-gains-despite-crypto-downturn": {
+      "processed_at": "2026-12-31T01:13:24.086884+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "Zcash nears $1K, heads for back-to-back annual gains despite crypto downturn",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/ecosystems/2026-12-30-all-done-behind-the-scenes-vitalik-buterin-details-ethereums-planned-switch-to-quantum-safe-wallets-458064": {
+      "processed_at": "2026-12-31T01:13:24.086903+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "‘All done behind the scenes’: Vitalik Buterin details Ethereum’s planned switch to quantum-safe wallets",
+      "source": "The Block"
     }
   }
 }
