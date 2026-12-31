@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://www.coindesk.com/markets/2026/11/10/emb-10-am-et-plume-affiliate-gets-the-legal-green-light-to-trade-regulated-security-entitlements-onchain",
-      "title": "Plume affiliate lands broker-dealer license to bring real U.S. assets onchain",
-      "source": "CoinDesk",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nPlume affiliate lands broker-dealer license to bring real U.S. assets onchain\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: CoinDesk\nRead the original report: https://www.coindesk.com/markets/2026/11/10/emb-10-am-et-plume-affiliate-gets-the-legal-green-light-to-trade-regulated-security-entitlements-onchain\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T19:19:21.023046+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/magazine/bitcoins-best-buying-opportunity-ever-has-arrived-mark-moss",
       "title": "Bitcoin’s ‘best buying opportunity ever’ has arrived: Mark Moss",
       "source": "Cointelegraph",
@@ -3581,6 +3572,42 @@
       "post_text": "📰 Crypto News Update\n\nBitcoin briefly tops $51K as $350M in BTC shorts liquidated\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated\n\n#Bitcoin #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-31T08:19:34.993608+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084",
+      "title": "Bittensor developers failed to apply security fix before 229,000 TAO theft, foundation says",
+      "source": "The Block",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBittensor developers failed to apply security fix before 229,000 TAO theft, foundation says\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-31-bittensor-developers-failed-to-apply-security-fix-before-229000-tao-theft-foundation-says-458084\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T16:38:28.684331+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents",
+      "title": "A serial hacker? Bittensor attacker’s wallets linked to 19 incidents",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nA serial hacker? Bittensor attacker’s wallets linked to 19 incidents\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bittensor-exploit-points-serial-hacker-19-incidents\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T16:38:28.684349+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026",
+      "title": "Bitcoin ETFs draw $53M in inflows on penultimate trading day of 2026",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nBitcoin ETFs draw $53M in inflows on penultimate trading day of 2026\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitcoin-etfs-53m-inflows-final-trading-2026\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T16:38:28.684353+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087",
+      "title": "Fake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky",
+      "source": "The Block",
+      "importance_score": 8,
+      "post_text": "📰 Crypto News Update\n\nFake Android VPN app gives hackers access to crypto wallet private keys: Kaspersky\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 8/10\nSource: The Block\nRead the original report: https://www.theblock.co/news/ecosystems/2026-12-31-fake-android-vpn-app-gives-hackers-access-to-crypto-wallet-private-keys-kaspersky-458087\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2026-12-31T16:38:28.684355+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5923,10 +5950,19 @@
       "post_id": "404742045461014",
       "post_link": "https://app.binance.com/uni-qr/cpos/404742045461014?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://www.coindesk.com/markets/2026/11/10/emb-10-am-et-plume-affiliate-gets-the-legal-green-light-to-trade-regulated-security-entitlements-onchain": {
+      "title": "Plume affiliate lands broker-dealer license to bring real U.S. assets onchain",
+      "source": "CoinDesk",
+      "importance_score": 10,
+      "published_at": "2026-12-31T16:38:29.669493+00:00",
+      "post_id": "404864653464405",
+      "post_link": "https://app.binance.com/uni-qr/cpos/404864653464405?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-31T08:19:36.089998+00:00",
+  "last_run_at": "2026-12-31T16:38:29.676394+00:00",
   "last_run_published_count": 1
 }
