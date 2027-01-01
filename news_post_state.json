@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:28:32.400562+00:00",
+  "updated_at": "2027-01-01T03:04:39.481034+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15172,6 +15172,20 @@
       "status": "draft_created",
       "score": 6,
       "title": "Ethereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/deals/2026-12-31-crypto-vc-funding-fell-40-in-2026-with-fewer-but-larger-deals-458118": {
+      "processed_at": "2027-01-01T03:04:39.480954+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "Crypto VC funding fell 40% in 2026, with fewer but larger deals",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/markets/2026-12-31-best-worst-crypto-stocks-2026-strategy-riot-coinbase-456332": {
+      "processed_at": "2027-01-01T03:04:39.481028+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
       "source": "The Block"
     }
   }
