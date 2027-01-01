@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/markets/bitcoin-price-global-tightening-binance-research",
-      "title": "Bitcoin may benefit as global tightening slows, Binance Research says",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nBitcoin may benefit as global tightening slows, Binance Research says\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/markets/bitcoin-price-global-tightening-binance-research\n\n#Bitcoin #Binance #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-10T19:19:21.023051+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/crypto-trust-firms-compete-banks-us-derivatives-settlements",
       "title": "Can crypto trust firms compete with banks in US derivatives settlements?",
       "source": "Cointelegraph",
@@ -5968,10 +5959,19 @@
       "post_id": "404950760818537",
       "post_link": "https://app.binance.com/uni-qr/cpos/404950760818537?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/markets/bitcoin-price-global-tightening-binance-research": {
+      "title": "Bitcoin may benefit as global tightening slows, Binance Research says",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2027-01-01T03:04:54.131248+00:00",
+      "post_id": "405018599393867",
+      "post_link": "https://app.binance.com/uni-qr/cpos/405018599393867?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2026-12-31T22:28:51.968496+00:00",
+  "last_run_at": "2027-01-01T03:04:54.140486+00:00",
   "last_run_published_count": 1
 }
