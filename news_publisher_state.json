@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/crypto-trust-firms-compete-banks-us-derivatives-settlements",
-      "title": "Can crypto trust firms compete with banks in US derivatives settlements?",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nCan crypto trust firms compete with banks in US derivatives settlements?\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/crypto-trust-firms-compete-banks-us-derivatives-settlements\n\n#CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-11T00:09:29.415706+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/banks-270m-project-faro-stablecoin-2027",
       "title": "Global banks commit $270M to stablecoin venture targeting 2027 launch",
       "source": "Cointelegraph",
@@ -5968,10 +5959,19 @@
       "post_id": "405018599393867",
       "post_link": "https://app.binance.com/uni-qr/cpos/405018599393867?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/crypto-trust-firms-compete-banks-us-derivatives-settlements": {
+      "title": "Can crypto trust firms compete with banks in US derivatives settlements?",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2027-01-01T11:39:01.964721+00:00",
+      "post_id": "405144952263984",
+      "post_link": "https://app.binance.com/uni-qr/cpos/405144952263984?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2027-01-01T03:04:54.140486+00:00",
+  "last_run_at": "2027-01-01T11:39:01.971671+00:00",
   "last_run_published_count": 1
 }
