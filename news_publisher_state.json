@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/banks-270m-project-faro-stablecoin-2027",
-      "title": "Global banks commit $270M to stablecoin venture targeting 2027 launch",
-      "source": "Cointelegraph",
-      "importance_score": 8,
-      "post_text": "📰 Crypto News Update\n\nGlobal banks commit $270M to stablecoin venture targeting 2027 launch\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 8/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/banks-270m-project-faro-stablecoin-2027\n\n#Stablecoin #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-11T00:09:29.415724+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization",
       "title": "Kimber Digital Securities gains broker-dealer status for tokenized assets",
       "source": "Cointelegraph",
@@ -3590,6 +3581,33 @@
       "post_text": "📰 Crypto News Update\n\nEthereum Fell From 80% of RWA Volume to 14%. Here’s Who Took It\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 6/10\nSource: The Block\nRead the original report: https://www.theblock.co/newsletters/tokenization-briefing/2026-12-31-ethereum-fell-from-80-of-rwa-volume-to-14-457979\n\n#Ethereum #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2026-12-31T22:28:50.718674+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales",
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "source": "Cointelegraph",
+      "importance_score": 9,
+      "post_text": "📰 Crypto News Update\n\nUS Bitcoin ETFs post first annual net outflows as investors pull $7.3B\n\nWhy it matters: Institutional activity and fund flows can provide useful context about crypto-market participation.\n\nImportance score: 9/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales\n\n#Bitcoin #CryptoETF #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2027-01-01T19:28:01.195032+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026",
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nWhere crypto’s biggest predictions went wrong in 2026\n\nWhy it matters: This development may be relevant to crypto-market participants.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026\n\n#CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2027-01-01T19:28:01.195053+00:00",
+      "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit",
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "post_text": "📰 Crypto News Update\n\nRelay halts services as 2027 kicks off with suspected $11M exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2027-01-01T19:28:01.195057+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5968,10 +5986,19 @@
       "post_id": "405144952263984",
       "post_link": "https://app.binance.com/uni-qr/cpos/405144952263984?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/banks-270m-project-faro-stablecoin-2027": {
+      "title": "Global banks commit $270M to stablecoin venture targeting 2027 launch",
+      "source": "Cointelegraph",
+      "importance_score": 8,
+      "published_at": "2027-01-01T19:28:02.126556+00:00",
+      "post_id": "405260214310394",
+      "post_link": "https://app.binance.com/uni-qr/cpos/405260214310394?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2027-01-01T11:39:01.971671+00:00",
+  "last_run_at": "2027-01-01T19:28:02.133131+00:00",
   "last_run_published_count": 1
 }
