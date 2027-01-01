@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T11:38:27.430170+00:00",
+  "updated_at": "2027-01-01T19:27:24.878746+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15187,6 +15187,55 @@
       "score": 3,
       "title": "Best and worst crypto stocks of 2026: Riot Platforms bucks trend as Coinbase, Strategy and more slide",
       "source": "The Block"
+    },
+    "https://www.theblock.co/news/regulation/2027-01-01-new-year-new-congress-crash-cryptos-party-warren-waters-brown-take-charge-455986": {
+      "processed_at": "2027-01-01T19:27:24.878359+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "New year, new Congress poised to crash crypto’s party as Warren, Waters and Brown take charge",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/magazine/bitcoin-mining-difficulty-posts-first-annual-decline-ai-reshapes-industry": {
+      "processed_at": "2027-01-01T19:27:24.878477+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin mining difficulty posts first annual decline as AI reshapes the industry",
+      "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2027-01-01-prediction-market-mania-where-do-they-go-from-here-455911": {
+      "processed_at": "2027-01-01T19:27:24.878516+00:00",
+      "status": "ignored_low_importance",
+      "score": 3,
+      "title": "Prediction market mania: Where do they go from here?",
+      "source": "The Block"
+    },
+    "https://cointelegraph.com/markets/bitcoin-starts-2027-50k-analyst-warns-old-macro-risks": {
+      "processed_at": "2027-01-01T19:27:24.878596+00:00",
+      "status": "ignored_low_importance",
+      "score": 2,
+      "title": "Bitcoin starts 2027 below $50K as economist warns of familiar risks",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales": {
+      "processed_at": "2027-01-01T19:27:24.878711+00:00",
+      "status": "draft_created",
+      "score": 9,
+      "title": "US Bitcoin ETFs post first annual net outflows as investors pull $7.3B",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/where-cryptos-biggest-predictions-went-wrong-2026": {
+      "processed_at": "2027-01-01T19:27:24.878733+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Where crypto’s biggest predictions went wrong in 2026",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit": {
+      "processed_at": "2027-01-01T19:27:24.878745+00:00",
+      "status": "draft_created",
+      "score": 7,
+      "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
+      "source": "Cointelegraph"
     }
   }
 }
