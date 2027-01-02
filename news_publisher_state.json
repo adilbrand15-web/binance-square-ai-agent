@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/across-protocol-restores-website-after-hackers-hijack-domain",
-      "title": "Across Protocol restores website after hackers hijack domain",
-      "source": "Cointelegraph",
-      "importance_score": 7,
-      "post_text": "📰 Crypto News Update\n\nAcross Protocol restores website after hackers hijack domain\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/across-protocol-restores-website-after-hackers-hijack-domain\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-11T06:55:06.160396+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/deutsche-bank-debuts-digital-asset-custody-services-eu",
       "title": "Deutsche Bank launches crypto custody for companies and institutions",
       "source": "Cointelegraph",
@@ -3590,6 +3581,15 @@
       "post_text": "📰 Crypto News Update\n\nRelay halts services as 2027 kicks off with suspected $11M exploit\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/relay-protocol-halts-services-zachxbt-11m-exploit\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
       "added_at": "2027-01-01T19:28:01.195057+00:00",
       "attempts": 0
+    },
+    {
+      "link": "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says",
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "post_text": "📰 Crypto News Update\n\nDecember crypto hack losses fall 25% to $206M, PeckShield says\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says\n\n#CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
+      "added_at": "2027-01-02T14:46:13.984576+00:00",
+      "attempts": 0
     }
   ],
   "published": {
@@ -5995,10 +5995,19 @@
       "post_id": "405437790484390",
       "post_link": "https://app.binance.com/uni-qr/cpos/405437790484390?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/across-protocol-restores-website-after-hackers-hijack-domain": {
+      "title": "Across Protocol restores website after hackers hijack domain",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "published_at": "2027-01-02T14:46:14.689854+00:00",
+      "post_id": "405544855832266",
+      "post_link": "https://app.binance.com/uni-qr/cpos/405544855832266?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2027-01-02T07:30:35.682000+00:00",
+  "last_run_at": "2027-01-02T14:46:14.697513+00:00",
   "last_run_published_count": 1
 }
