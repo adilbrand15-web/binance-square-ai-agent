@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T07:30:05.014121+00:00",
+  "updated_at": "2027-01-02T14:46:00.440002+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15250,6 +15250,13 @@
       "score": 1,
       "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
       "source": "The Block"
+    },
+    "https://cointelegraph.com/news/december-crypto-hack-losses-fall-25-to-206m-peckshield-says": {
+      "processed_at": "2027-01-02T14:46:00.439989+00:00",
+      "status": "draft_created",
+      "score": 10,
+      "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "source": "Cointelegraph"
     }
   }
 }
