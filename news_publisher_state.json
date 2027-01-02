@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/initia-second-crypto-exploit-three-weeks",
-      "title": "Initia confirms second exploit in 3 weeks, $3.27M stolen in latest attack",
-      "source": "Cointelegraph",
-      "importance_score": 10,
-      "post_text": "📰 Crypto News Update\n\nInitia confirms second exploit in 3 weeks, $3.27M stolen in latest attack\n\nWhy it matters: This security incident may affect users, platforms, fund safety, and market confidence.\n\nImportance score: 10/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/initia-second-crypto-exploit-three-weeks\n\n#CryptoRegulation #CryptoSecurity #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-11T06:55:06.160380+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/across-protocol-restores-website-after-hackers-hijack-domain",
       "title": "Across Protocol restores website after hackers hijack domain",
       "source": "Cointelegraph",
@@ -5995,10 +5986,19 @@
       "post_id": "405340156899891",
       "post_link": "https://app.binance.com/uni-qr/cpos/405340156899891?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/initia-second-crypto-exploit-three-weeks": {
+      "title": "Initia confirms second exploit in 3 weeks, $3.27M stolen in latest attack",
+      "source": "Cointelegraph",
+      "importance_score": 10,
+      "published_at": "2027-01-02T07:30:35.674821+00:00",
+      "post_id": "405437790484390",
+      "post_link": "https://app.binance.com/uni-qr/cpos/405437790484390?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2027-01-02T00:53:19.371836+00:00",
+  "last_run_at": "2027-01-02T07:30:35.682000+00:00",
   "last_run_published_count": 1
 }
