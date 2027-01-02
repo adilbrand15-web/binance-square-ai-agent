@@ -1,15 +1,6 @@
 {
   "queue": [
     {
-      "link": "https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization",
-      "title": "Kimber Digital Securities gains broker-dealer status for tokenized assets",
-      "source": "Cointelegraph",
-      "importance_score": 7,
-      "post_text": "📰 Crypto News Update\n\nKimber Digital Securities gains broker-dealer status for tokenized assets\n\nWhy it matters: This legal or regulatory development may influence market access, compliance, and investor sentiment.\n\nImportance score: 7/10\nSource: Cointelegraph\nRead the original report: https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization\n\n#CryptoRegulation #CryptoNews #Cryptocurrency #Blockchain",
-      "added_at": "2026-11-11T00:09:29.415729+00:00",
-      "attempts": 0
-    },
-    {
       "link": "https://cointelegraph.com/news/initia-second-crypto-exploit-three-weeks",
       "title": "Initia confirms second exploit in 3 weeks, $3.27M stolen in latest attack",
       "source": "Cointelegraph",
@@ -5995,10 +5986,19 @@
       "post_id": "405260214310394",
       "post_link": "https://app.binance.com/uni-qr/cpos/405260214310394?r=NMTJ4ZM4&l=en",
       "attempts": 1
+    },
+    "https://cointelegraph.com/news/kimber-digital-securities-broker-dealer-tokenization": {
+      "title": "Kimber Digital Securities gains broker-dealer status for tokenized assets",
+      "source": "Cointelegraph",
+      "importance_score": 7,
+      "published_at": "2027-01-02T00:53:19.365608+00:00",
+      "post_id": "405340156899891",
+      "post_link": "https://app.binance.com/uni-qr/cpos/405340156899891?r=NMTJ4ZM4&l=en",
+      "attempts": 1
     }
   },
   "failed": {},
   "uncertain": {},
-  "last_run_at": "2027-01-01T19:28:02.133131+00:00",
+  "last_run_at": "2027-01-02T00:53:19.371836+00:00",
   "last_run_published_count": 1
 }
