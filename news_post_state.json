@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:46:00.440002+00:00",
+  "updated_at": "2027-01-02T19:51:54.685858+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15256,6 +15256,13 @@
       "status": "draft_created",
       "score": 10,
       "title": "December crypto hack losses fall 25% to $206M, PeckShield says",
+      "source": "Cointelegraph"
+    },
+    "https://cointelegraph.com/magazine/ai-crypto-2027-what-works-beyond-hype": {
+      "processed_at": "2027-01-02T19:51:54.685844+00:00",
+      "status": "draft_created",
+      "score": 8,
+      "title": "AI meets crypto in 2027: Beyond the hype, where is the demand?",
       "source": "Cointelegraph"
     }
   }
