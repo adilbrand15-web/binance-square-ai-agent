@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T19:27:24.878746+00:00",
+  "updated_at": "2027-01-02T00:53:03.446878+00:00",
   "processed_urls": {
     "https://www.coindesk.com/markets/2026/10/16/altcoins-outpace-bitcoin-as-celestia-jumps-16-warsh-silent-on-interest-rate-plans": {
       "processed_at": "2026-10-16T10:45:46.956086+00:00",
@@ -15236,6 +15236,20 @@
       "score": 7,
       "title": "Relay halts services as 2027 kicks off with suspected $11M exploit",
       "source": "Cointelegraph"
+    },
+    "https://www.theblock.co/news/regulation/2027-01-01-south-koreas-landmark-crypto-bill-stuck-in-limbo-456105": {
+      "processed_at": "2027-01-02T00:53:03.446796+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "South Korea’s landmark crypto bill stuck in limbo over two major sticking points",
+      "source": "The Block"
+    },
+    "https://www.theblock.co/news/deals/2027-01-01-how-crypto-vc-changed-in-2026-and-how-liquid-funds-traded-in-a-bear-market-458126": {
+      "processed_at": "2027-01-02T00:53:03.446870+00:00",
+      "status": "ignored_low_importance",
+      "score": 1,
+      "title": "How crypto VC changed in 2026 and how liquid funds traded in a bear market",
+      "source": "The Block"
     }
   }
 }
